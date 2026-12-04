@@ -1,0 +1,34 @@
+{
+  "model_version": "dinov2-collection-a73710edfb6b",
+  "config_sha256": "59c048233f14187d25d39b0fc4ba5b33705b5e791dd452a6134fba576d715d3e",
+  "rejection_policy": "legacy",
+  "evaluation_manifest_sha256": "9ecfacee4de982f3a678e2b2b30ea79f9f56eacbb9e52cc93ed8444f25aa201c",
+  "metrics": {
+    "validation": {
+      "known_images": 3,
+      "known_correctly_accepted": 2,
+      "known_rejected": 1,
+      "known_wrongly_accepted": 0,
+      "unknown_images": 18,
+      "unknown_correctly_rejected": 18,
+      "unknown_false_matches": 0
+    },
+    "test": {
+      "known_images": 10,
+      "known_correctly_accepted": 10,
+      "known_rejected": 0,
+      "known_wrongly_accepted": 0,
+      "unknown_images": 43,
+      "unknown_correctly_rejected": 41,
+      "unknown_false_matches": 2
+    }
+  },
+  "errors": 0,
+  "indexed_ids_missing_from_rag": [],
+  "total_images": 74,
+  "failed_cases": 3,
+  "seconds": 171.05,
+  "status": "needs_review",
+  "scope": "Previously used small known-image pilot plus museum-sourced category images screened for identity overlap. Not a fresh independent benchmark. Three known validation photos are insufficient for robust production rejection calibration. Source labels are assistant-reviewed, not expert annotations.",
+  "rejection_tuned": false
+}

@@ -1,0 +1,22 @@
+import test, { after } from 'node:test';
+import assert from 'node:assert/strict';
+import { setMusicEnabled, duckMusic, stopSoundscape } from '../src/audio/soundscape.ts';
+const prior = { Audio:globalThis.Audio, requestAnimationFrame:globalThis.requestAnimationFrame, cancelAnimationFrame:globalThis.cancelAnimationFrame, performance:globalThis.performance };
+let time=0, next=0, players=[]; const frames=new Map();
+globalThis.performance={now:()=>time};
+globalThis.requestAnimationFrame=fn=>{frames.set(++next,fn);return next;};
+globalThis.cancelAnimationFrame=id=>frames.delete(id);
+globalThis.Audio=class {volume=1;paused=true;constructor(src){this.src=src;players.push(this);}async play(){this.paused=false;}pause(){this.paused=true;}};
+const settle=()=>{time+=500;const callbacks=[...frames.values()];frames.clear();callbacks.forEach(f=>f());};
+after(()=>{stopSoundscape();Object.assign(globalThis,prior);});
+test('music waits for interaction, reuses one player, ducks under multiple narrators, and respects mute',async()=>{
+  assert.equal(players.length,0);
+  await setMusicEnabled(true);settle();
+  assert.equal(players.length,1);assert.equal(players[0].volume,.2);assert.equal(players[0].loop,true);
+  duckMusic('introduction',true);settle();assert.ok(Math.abs(players[0].volume-.045)<.0001);
+  duckMusic('guide',true);duckMusic('introduction',false);settle();assert.ok(Math.abs(players[0].volume-.045)<.0001);
+  await setMusicEnabled(false);settle();assert.equal(players[0].volume,0);assert.equal(players[0].paused,true);
+  duckMusic('guide',false);settle();assert.equal(players[0].volume,0);
+  await setMusicEnabled(true);settle();assert.equal(players.length,1);assert.equal(players[0].volume,.2);
+  stopSoundscape();assert.equal(players[0].paused,true);
+});

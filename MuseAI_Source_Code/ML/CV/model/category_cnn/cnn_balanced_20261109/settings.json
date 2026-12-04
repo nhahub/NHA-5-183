@@ -1,0 +1,46 @@
+{
+  "architecture": "ArtifactCNN_v2",
+  "classes": [
+    "Coffins",
+    "Documents and Texts",
+    "Statues",
+    "Stelae"
+  ],
+  "image_size": 128,
+  "batch_size": 32,
+  "epochs": 12,
+  "min_epochs": 12,
+  "patience": 8,
+  "seed": 42,
+  "device": "cpu",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "samples_per_epoch": 2400,
+  "sampler": "uniform_category_then_uniform_object",
+  "loss": "unweighted_cross_entropy",
+  "scheduler": "ReduceLROnPlateau_validation_object_macro_f1",
+  "weight_initialization": "random",
+  "selection_metric": "validation_object_macro_f1",
+  "normalization": "(RGB / 255 - 0.5) / 0.5",
+  "data_signature": "f13ff69febaed939fecf3508b434af7d179ba3416821add5ac89cb7a08a8296e",
+  "torch_version": "2.8.0+cpu",
+  "test_used_for_selection": false,
+  "baseline_data_signature": "4cd8489f36981863773a6b7a6bd0439d79306778e06e34d6f39a229a7c2b22e8",
+  "label_corrections": {
+    "MET_66.99.94": {
+      "category_group": "Statues",
+      "previous_category_group": "Stelae",
+      "source_url": "https://www.metmuseum.org/art/collection/search/554769",
+      "reason": "The museum identifies the main object as a statuette holding a stela.",
+      "review_date": "2026-11-09",
+      "human_review": false
+    }
+  },
+  "development_target": {
+    "validation_object_macro_f1": 0.75,
+    "minimum_object_class_f1": 0.65
+  },
+  "initial_epoch_limit": 30,
+  "stop_reason": "Development experiment capped at 12 epochs after the frozen-feature classifier won validation selection.",
+  "model_selected_for_deployment": false
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 7,
+  "mode": "fully_local",
+  "collection_status": "not_found",
+  "visual_matches": {
+    "model_version": "dinov2-collection-8e4ab1a61976-en-photo-v1",
+    "catalog_size": 10568,
+    "score_is_probability": false,
+    "universal_recognition": false,
+    "rejection_policy": "dual_ranking",
+    "suggested_category": {},
+    "related_ids": [],
+    "status": "unknown",
+    "identity_confirmed": false,
+    "artifact": null,
+    "candidates": [],
+    "reason": "No sufficiently similar catalog reference. This does not prove the image is not Egyptian."
+  },
+  "story": {
+    "kind": "not_found",
+    "title": "Not found in our museum collection",
+    "artifact_id": null,
+    "identity_status": "unknown",
+    "notice": "We couldn't find a matching piece in our collection. Explore the museum to discover the artifacts available.",
+    "paragraphs": [],
+    "facts": [],
+    "sources": [],
+    "background": null
+  },
+  "actions": [
+    {
+      "type": "explore_museum",
+      "label": "Explore Museum"
+    }
+  ],
+  "category_analysis": {
+    "status": "not_used",
+    "candidates": []
+  },
+  "related_museum_records": [],
+  "scope": {
+    "visual_reference_identities": 10568,
+    "metadata_records": 11157,
+    "universal_identity_guarantee": false
+  },
+  "notice": "Stories describe collection matches only. A new photo gives a possible match, not authentication of an object.",
+  "display": {
+    "notice": "Stories describe collection matches only. A new photo gives a possible match, not authentication of an object.",
+    "story": {
+      "kind": "not_found",
+      "title": "Not found in our museum collection",
+      "artifact_id": null,
+      "identity_status": "unknown",
+      "notice": "We couldn't find a matching piece in our collection. Explore the museum to discover the artifacts available.",
+      "paragraphs": [],
+      "facts": [],
+      "sources": [],
+      "background": null
+    },
+    "status": "not_found"
+  },
+  "language": "en",
+  "translation": {
+    "method": "original",
+    "source_language": "en",
+    "verified_by_human": false,
+    "original_fields_preserved": true
+  }
+}

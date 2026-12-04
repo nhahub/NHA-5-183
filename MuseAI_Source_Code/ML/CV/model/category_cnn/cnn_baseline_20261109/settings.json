@@ -1,0 +1,21 @@
+{
+  "architecture": "ArtifactCNN_v1",
+  "classes": [
+    "Coffins",
+    "Documents and Texts",
+    "Statues",
+    "Stelae"
+  ],
+  "image_size": 96,
+  "batch_size": 32,
+  "epochs": 8,
+  "learning_rate": 0.001,
+  "patience": 3,
+  "seed": 42,
+  "device": "cpu",
+  "normalization": "(RGB / 255 - 0.5) / 0.5",
+  "data_signature": "4cd8489f36981863773a6b7a6bd0439d79306778e06e34d6f39a229a7c2b22e8",
+  "weight_initialization": "random",
+  "selection_metric": "validation_object_macro_f1",
+  "torch_version": "2.8.0+cpu"
+}

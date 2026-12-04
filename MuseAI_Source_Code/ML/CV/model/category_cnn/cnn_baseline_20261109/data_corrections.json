@@ -1,0 +1,32 @@
+{
+  "changes": [
+    {
+      "file": "CV\\dataset\\manifests\\validation.json",
+      "image_id": "6446676e18cbfb87",
+      "before_sha256": "29d3789fcf262e9bf376090da60480d234754f9368638824b5c60595fa106e67",
+      "after_sha256": "d81538fd274321154af7edf4e6eb3e2ff96a8084ace173ff2be8c33de6ddb4cc",
+      "date": "2026-11-09",
+      "previous_artifact_id": null,
+      "artifact_id": "MET_28.3.38a, b",
+      "reason": "Source-image accession 28.3.38a,b matches the objectNumber in the expanded authoritative RAG catalog.",
+      "catalog_source": "https://www.metmuseum.org/art/collection/search/559932",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Canopic_Coffin_in_the_Form_of_Duamutef_MET_28.3.38a_b_EGDP021546.jpg",
+      "human_review": false
+    },
+    {
+      "file": "CV\\dataset\\provenance\\image-attribution.json",
+      "image_id": "6446676e18cbfb87",
+      "before_sha256": "3cb6407f061ddc5531351b40b7d796d238769763d64f11f55a46a3a0ac1e0ed5",
+      "after_sha256": "2b891153a90a626c5500b8317ce13cb73dc022be1417a934d289e3af089c9335",
+      "date": "2026-11-09",
+      "previous_artifact_id": null,
+      "artifact_id": "MET_28.3.38a, b",
+      "reason": "Source-image accession 28.3.38a,b matches the objectNumber in the expanded authoritative RAG catalog.",
+      "catalog_source": "https://www.metmuseum.org/art/collection/search/559932",
+      "image_source": "https://commons.wikimedia.org/wiki/File:Canopic_Coffin_in_the_Form_of_Duamutef_MET_28.3.38a_b_EGDP021546.jpg",
+      "human_review": false
+    }
+  ],
+  "unknown_jar_11454f374ce31695": "Unchanged: source accession 28.3.56a,b is different from predicted gem_7886 accession 1976/114/a/1871.",
+  "previous_test_reports": "Historical outputs are preserved; they were generated before this label correction."
+}

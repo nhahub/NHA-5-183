@@ -1,0 +1,22 @@
+CURRENT MUSEUM MUSIC
+Ancient Rite — Kevin MacLeod (incompetech.com)
+Source: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900048
+Licensed under Creative Commons Attribution 4.0:
+https://creativecommons.org/licenses/by/4.0/
+Changes: loudness normalization and MP3 encoding at 128 kbps for web delivery.
+File: ancient-rite.mp3
+A contemporary ceremonial soundtrack; not a reconstruction of historical Egyptian music.
+Attribution is also available in the museum's navigation help panel.
+
+PREVIOUS SOUNDTRACK (no longer used by the museum)
+Nile at Dusk — original Musi Ai soundscape
+Created for this project on 2026-10-24 using mathematical synthesis.
+No samples, recordings, or melodies from third-party music were used.
+
+To the extent any rights apply, this composition and recording are dedicated
+to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The editable source is scripts/create-soundscape.py.
+This is modern music inspired by an Egyptian atmosphere, not a reconstruction
+of historically documented Ancient Egyptian music.

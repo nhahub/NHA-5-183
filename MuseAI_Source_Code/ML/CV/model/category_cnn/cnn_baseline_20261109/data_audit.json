@@ -1,0 +1,58 @@
+{
+  "reference_images_checked": 15716,
+  "invalid_images": [],
+  "catalog_label_conflicts": [],
+  "conflicting_duplicate_groups": [],
+  "eligible_images_before_deduplication": 7844,
+  "eligible_images_after_deduplication": 7844,
+  "selected_images": 7388,
+  "max_images_per_object": 4,
+  "excluded_categories": [
+    "Other"
+  ],
+  "source_hashes": {
+    "RAG\\Dataset.csv": "ccb58e6b035e39f8ed88f9fbb81b182e17d1a0d5438746dc22a9e8a80b3137d7",
+    "CV\\model\\references.json": "6e6fb8bba77f87543439a2d3a1231e23cbd09bd78402869f63fb0012b09bb010",
+    "CV\\dataset\\id_mapping.json": "fa5aebc61c23dae2dda30415ec12ad2ae56bd57046381693561c2f38ab670f3e"
+  },
+  "image_digest": "794f1c67179a5163ff01f18e3803a5d12bbf9371ea37710e34a7fd3bbfc2e716",
+  "limitations": [
+    "Catalog labels have not all been independently reviewed.",
+    "Exact duplicates and declared original-image duplicates are grouped.",
+    "Undeclared same-object aliases and near-duplicate images may remain.",
+    "Category classification does not authenticate an artifact or detect unknown objects."
+  ],
+  "data_signature": "4cd8489f36981863773a6b7a6bd0439d79306778e06e34d6f39a229a7c2b22e8",
+  "splits": {
+    "train": {
+      "images": 5215,
+      "object_groups": 3263,
+      "categories": {
+        "Coffins": 380,
+        "Statues": 4077,
+        "Stelae": 487,
+        "Documents and Texts": 271
+      }
+    },
+    "validation": {
+      "images": 1109,
+      "object_groups": 701,
+      "categories": {
+        "Statues": 886,
+        "Stelae": 99,
+        "Documents and Texts": 51,
+        "Coffins": 73
+      }
+    },
+    "test": {
+      "images": 1064,
+      "object_groups": 701,
+      "categories": {
+        "Coffins": 73,
+        "Statues": 845,
+        "Stelae": 96,
+        "Documents and Texts": 50
+      }
+    }
+  }
+}

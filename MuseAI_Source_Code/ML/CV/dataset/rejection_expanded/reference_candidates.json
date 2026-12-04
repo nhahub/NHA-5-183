@@ -1,0 +1,2702 @@
+[
+  {
+    "artifact_id": "MET_X.609.6",
+    "object_id": 571375,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-x_609_6_EGDP034125.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/571375",
+    "accession": "X.609.6",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "d07fbce46b07db51",
+    "path": "images/d07fbce46b07db51.jpg",
+    "sha256": "020390b307a14c08234daee3d9c5e68ae38984185737558231bd058d80b1e567",
+    "original_sha256": "d8d643a2122a9a425dca2d50aa68245e3e5d5b2cf89d7627c88148c3705b7c6d",
+    "pixel_sha256": "a9c4335f6d7fd33ff9662d24d14f85a1223779bc83e87b8f6eab63e173de8b3a",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 880882,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_X.609.6",
+    "object_id": 571375,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-x_609_6_EGDP034129.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/571375",
+    "accession": "X.609.6",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "75e45cbe3165ad99",
+    "path": "images/75e45cbe3165ad99.jpg",
+    "sha256": "d2a9cc51c2746ea84f8b83526a155359f18440125cfd716c83f07df7226e7a35",
+    "original_sha256": "b6bd2f4431515ac4f7d3961616e7f0a9f67122bd21b4e36fdb82a7c0f9a00613",
+    "pixel_sha256": "1e75dee829a6506bdd3bbb5d800dad79a921aaf45d10953dd9e37d6d1dbd7cdb",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 805610,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_20.2.29",
+    "object_id": 544273,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/20.2.29.JPG",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544273",
+    "accession": "20.2.29",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "1877c379d483ff4c",
+    "path": "images/1877c379d483ff4c.jpg",
+    "sha256": "f736de3e60af31cd9fc608d3ad34e813dca49371b5185dc70f4c3c61c76d39ec",
+    "original_sha256": "fd33cfbe63d3457b81a28b22352ac4a3aaa3cc382b80d85ff52207f04f7a94c3",
+    "pixel_sha256": "16740a044f2c691978b0599281ea00905c624fbe8aa4b55d4b1a38bb74162861",
+    "original_size": [
+      1868,
+      2492
+    ],
+    "size": [
+      959,
+      1280
+    ],
+    "source_bytes": 1702505,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_15.4.1",
+    "object_id": 544167,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/15.4.1_04.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544167",
+    "accession": "15.4.1",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "12afe43c2f88d5c6",
+    "path": "images/12afe43c2f88d5c6.jpg",
+    "sha256": "80f34b868c636b332e801278d75dab375b723ab5ec8a29e43f731a11c2d10349",
+    "original_sha256": "3b6b37f2061c6235b955f96b752f047dfcce58a2f3e4722c5f0967d3b4256f91",
+    "pixel_sha256": "7f5802027b503cfda62a250d6f40e53591fcca6fd638d8f81c03638d8b3de531",
+    "original_size": [
+      1226,
+      2000
+    ],
+    "size": [
+      785,
+      1280
+    ],
+    "source_bytes": 380718,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_15.4.1",
+    "object_id": 544167,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/15.4.1_02.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544167",
+    "accession": "15.4.1",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "61489d7ff3ce1095",
+    "path": "images/61489d7ff3ce1095.jpg",
+    "sha256": "0e76c599dce24a9ad3b002f10c9c615d3c07a7314291135cdea4e5476fb8c0ea",
+    "original_sha256": "9441aa866361c14f1e18b82bae84311dbadcae89ccbd15956859151dd9730cef",
+    "pixel_sha256": "011a8ad2adba2623506be19967215a7320acc368dc086707384cb9294a445967",
+    "original_size": [
+      960,
+      2000
+    ],
+    "size": [
+      614,
+      1280
+    ],
+    "source_bytes": 249993,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_26.3.317",
+    "object_id": 556647,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/26.3.317_EGDP015983.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/556647",
+    "accession": "26.3.317",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "46d74a0fda0b3381",
+    "path": "images/46d74a0fda0b3381.jpg",
+    "sha256": "92db505ec864e65eb38bd8d2aa6e441cab4c594ca33a812073d7e15a747080be",
+    "original_sha256": "a7c0d72e51d76e23c21657cbae0a7a05de205c7b151c9caa12ece499a5336f3b",
+    "pixel_sha256": "3ac39db8bc247a1e92dc63a800c3eefda2ff73253b8cdbe0bb638db3de352f14",
+    "original_size": [
+      4000,
+      2359
+    ],
+    "size": [
+      1280,
+      755
+    ],
+    "source_bytes": 2780728,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.417",
+    "object_id": 570671,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/04.2.417_002.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570671",
+    "accession": "04.2.417",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "29e667db09e1ceb4",
+    "path": "images/29e667db09e1ceb4.jpg",
+    "sha256": "6920c7221aaeb3722db9f31655a1345a2e314bbae2aa5dbaa77a8ae398656bec",
+    "original_sha256": "6483f513c1c5c2159cd2b8972fd7eec35a408a87a3ea7a1ff04b1a75bff811d0",
+    "pixel_sha256": "5354e6236858652e0945651251cd69f5963119d846c20d1919d24b0c7bec5de4",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1080187,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.417",
+    "object_id": 570671,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/04.2.417_004.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570671",
+    "accession": "04.2.417",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "6247afdbf09674b2",
+    "path": "images/6247afdbf09674b2.jpg",
+    "sha256": "123666a970c0c253d521916c83f0a503dc77024869764b6b0f91a25d97995110",
+    "original_sha256": "23cdf8c6e0a0afbf6833a7b92c1a7aadfd60d6dff522f93132a1d0c43f7efd71",
+    "pixel_sha256": "9b9e829266176b48c2981a9cc6f27a05d0d57c299a0492b802ccc66b3f4c4876",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1031219,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_28.3.39",
+    "object_id": 559933,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/28.3.39_EGDP021561.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/559933",
+    "accession": "28.3.39",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "6945911ba2a9a9e9",
+    "path": "images/6945911ba2a9a9e9.jpg",
+    "sha256": "61f953e4917d33eba64f09278faef4d16cd8747ad0ac7f578f1b80116f448bb9",
+    "original_sha256": "81da2d8e73fb727734636745c9e31bd6b09966ddd2286fe670669cf835d99c29",
+    "pixel_sha256": "65d3e5e448fb95bf4eed12905c5b768f2b974ccdbd8514fdc403cafc0efe4c9f",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 817420,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_28.3.39",
+    "object_id": 559933,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/28.3.39_EGDP021559.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/559933",
+    "accession": "28.3.39",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "133358b1a469add6",
+    "path": "images/133358b1a469add6.jpg",
+    "sha256": "1267c20fbe88174af37b6bb1309756fc4fc7a7a1c15ed41ec14f68c1ed6d4f30",
+    "original_sha256": "6e13e3dad7e028ecdd5effc5f2fc2554dcc599017e406c68dee791db515d1bc1",
+    "pixel_sha256": "c3eeae712d6435375699abcbaf8e628435393abd4e73d553851aaffcf3869ac6",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1074718,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_89.2.574",
+    "object_id": 552464,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/89.2.574_005.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552464",
+    "accession": "89.2.574",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "546610ae1fd60c44",
+    "path": "images/546610ae1fd60c44.jpg",
+    "sha256": "4fa3eba48a21c987c7bc370ca72904ea2ab4847180a3173a484c0a531f683701",
+    "original_sha256": "458f1e720609c66c863b00105756e50798fbbc745f6eb560ccc36218dd11d064",
+    "pixel_sha256": "064d28ea2963b5b87ae810427ec50bda4e40da431be4cdb2b110079eb243e364",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1891446,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_89.2.574",
+    "object_id": 552464,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/89.2.574_002.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552464",
+    "accession": "89.2.574",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "b144c9994a79723b",
+    "path": "images/b144c9994a79723b.jpg",
+    "sha256": "85e7f2f7389a93bbe9661d8c1b6ccb408715c07afd06bced5e481893ae84c1c6",
+    "original_sha256": "46b11248d5ca52e62e3746edf3dd85a2f13cfb6bcb77c2ce72e4987d75a8f71e",
+    "pixel_sha256": "7c8e98bd8778472bfa4c9fd4996907f0b5d98e2fb8e984ec65d1414f54e47348",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1740308,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_51.37",
+    "object_id": 543902,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/51.37_02.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543902",
+    "accession": "51.37",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "6d98bf1321d87f3e",
+    "path": "images/6d98bf1321d87f3e.jpg",
+    "sha256": "e752e0696241bd10940e2b222376bfffbc69bd38fcf4c21e25a0cccd5d4986f5",
+    "original_sha256": "8c0c68549dc0b36ffe9a9b9d9a94305354653181fdd17138d740f476d4fee92b",
+    "pixel_sha256": "fbc8bf2c5cf24148e5ec082b848d8b5b4b008d9bf6dc598ae68dc56013c2d215",
+    "original_size": [
+      1483,
+      2000
+    ],
+    "size": [
+      949,
+      1280
+    ],
+    "source_bytes": 452506,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_51.37",
+    "object_id": 543902,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/51.37_03.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543902",
+    "accession": "51.37",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "7e4376e058ececa0",
+    "path": "images/7e4376e058ececa0.jpg",
+    "sha256": "4194a9f90b42fdc7e610ffcc1acd7ea92fe06427fb20163fd3e5af03ca708fc3",
+    "original_sha256": "0b215196b354437f8dc2a1a402860b0158007e05041a88c0fe1b2dea225832cf",
+    "pixel_sha256": "0b3e3c49ce9754dfef881e5667fbe6a74c5c6fa40dd95668cc4b6b72dc936c3a",
+    "original_size": [
+      1496,
+      2000
+    ],
+    "size": [
+      957,
+      1280
+    ],
+    "source_bytes": 521139,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_26.2.3",
+    "object_id": 543874,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/26.2.3.JPG",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543874",
+    "accession": "26.2.3",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "42d9ee01ce893305",
+    "path": "images/42d9ee01ce893305.jpg",
+    "sha256": "ec2d78728dbacd5327b9d8bc28d3220997a44a7ab5fb8d8c604168d8ada0cfe6",
+    "original_sha256": "1b43423eb35f9f65c083b25e7ab32c24244e6c3df1e7fe912e54baf9c3303d59",
+    "pixel_sha256": "8007280e0f03ef71d16c5f3525dc9020381c453c354266b9f0af129176ae9ecf",
+    "original_size": [
+      417,
+      1364
+    ],
+    "size": [
+      391,
+      1280
+    ],
+    "source_bytes": 571862,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_15.3.229",
+    "object_id": 546662,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/15.3.229_04.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546662",
+    "accession": "15.3.229",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "26ec22a5f66886d4",
+    "path": "images/26ec22a5f66886d4.jpg",
+    "sha256": "111b09da634bba2e1dfbc9b413a9870759684e09b58bc30db4f80ffa9ed86b2c",
+    "original_sha256": "e54d8faf542de61e9533c52c64837b8aa95e0bb38b0770f767b7787a75553bc7",
+    "pixel_sha256": "658b3af5b41fc07eb82812f2c549ac00f5c018fee9b6cb9448bc3c8fdf631e0c",
+    "original_size": [
+      1160,
+      2000
+    ],
+    "size": [
+      742,
+      1280
+    ],
+    "source_bytes": 407660,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_62.201.1",
+    "object_id": 545820,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/62.201.1_02.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545820",
+    "accession": "62.201.1",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "f64295d588fb151e",
+    "path": "images/f64295d588fb151e.jpg",
+    "sha256": "9979ec74970a29927dc63cd4dae2c907d7738da2eaba7a979458c7f1f7aa54d6",
+    "original_sha256": "4c26aef283197377b523fca73f8d89007a90a505c6e2d902dd976fdb795821fa",
+    "pixel_sha256": "db0f848d0b8fba01a03f5f20f4e335fe8a5a16b8733f2f0490a2b96a79f2452d",
+    "original_size": [
+      1323,
+      2000
+    ],
+    "size": [
+      847,
+      1280
+    ],
+    "source_bytes": 314522,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_2010.52",
+    "object_id": 587745,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/2010.52_back.JPG",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/587745",
+    "accession": "2010.52",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "1d33fe9dd37ffabf",
+    "path": "images/1d33fe9dd37ffabf.jpg",
+    "sha256": "51877ad7a62197df6743768a943fe6b0a664130c49aa62d3fa1f607ab0bdde5f",
+    "original_sha256": "4b894aaf75dd629b76656bb3c4a19742809ed25cb261a89666c3b3632ad85af3",
+    "pixel_sha256": "a70f9d4a972774d0650312b7350bee32b03df96931ab0c91b76c27b0fd28c017",
+    "original_size": [
+      1010,
+      2000
+    ],
+    "size": [
+      646,
+      1280
+    ],
+    "source_bytes": 871874,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_59.93",
+    "object_id": 549536,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/59.93_EGDP010148.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/549536",
+    "accession": "59.93",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "322680dee6f45601",
+    "path": "images/322680dee6f45601.jpg",
+    "sha256": "ae73ee463ac1724f21c763da3e860ebc09d2a657c40441cfb54b524dd2d50f40",
+    "original_sha256": "22892c00f40eb8e9120f9d601c1df62a0df5cfb03b35cf3d3189e313f125e57c",
+    "pixel_sha256": "c63e042ab2efabb3816499225ada3b5baa062577184990907dbaf17bbb541231",
+    "original_size": [
+      3067,
+      4000
+    ],
+    "size": [
+      981,
+      1280
+    ],
+    "source_bytes": 2934988,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_22.9.4",
+    "object_id": 554490,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-22_9_4_EGDP028556.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/554490",
+    "accession": "22.9.4",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "9ffc0832bd65731e",
+    "path": "images/9ffc0832bd65731e.jpg",
+    "sha256": "61621c99982b8a2805314c39669a130a4b3fc17e335607d5131895f8738f8d87",
+    "original_sha256": "40a7ef61bf2c39b8fb8eadd5bc10374b1fcfa0671cfefe5948b2dedd47a282fc",
+    "pixel_sha256": "071c2d8ea146a38b59d09d187db838bb8ae33028ab831e89817f2252a624507d",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 943388,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_22.9.4",
+    "object_id": 554490,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-22_9_4_EGDP028557.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/554490",
+    "accession": "22.9.4",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "8dd824f418bc68af",
+    "path": "images/8dd824f418bc68af.jpg",
+    "sha256": "4cb1172df41f14cad79993af057851a98e54196086e62a5ce2896b6bdadb0a4a",
+    "original_sha256": "e480a4455a0e0d65a4f60eb8db36f7d85960555611618d68034e4541ec317098",
+    "pixel_sha256": "6e30fb77915de4bcab3016aca49d0b1544d1ad75fffd84b866f088d3b2767150",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 911977,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_89.2.526",
+    "object_id": 570651,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/89.2.526_008.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570651",
+    "accession": "89.2.526",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "2e73f482e765dc0d",
+    "path": "images/2e73f482e765dc0d.jpg",
+    "sha256": "69960c2853c04b2588012e1b17c7c15cd839a3f31a1e54cfb7743d1a778b1e37",
+    "original_sha256": "2a6d81464963d03c3091632e78f38587390970bc6a596f9e1c36884489409200",
+    "pixel_sha256": "feddaeb319bec586080dbc7ead2afcbb0b34bdf906dd139fdd70295f14abef6c",
+    "original_size": [
+      2666,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1343819,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_89.2.526",
+    "object_id": 570651,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/89.2.526_010.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570651",
+    "accession": "89.2.526",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "a0d75b02c32b692e",
+    "path": "images/a0d75b02c32b692e.jpg",
+    "sha256": "dc00215527e0571447b71c4589364dc1f6ca90a41e6a6703f1f5119eae8ff9ad",
+    "original_sha256": "747add7eb56e3ddc8a25fdc38093307338298f40e9f6ef71bfe094f31056f1bc",
+    "pixel_sha256": "86d0e819152de50072865e37de8120c5af508e2304f81094f268e65882840264",
+    "original_size": [
+      2666,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1185018,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_34.1.127",
+    "object_id": 546437,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-39666-004.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546437",
+    "accession": "34.1.127",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "553feb164f20b90f",
+    "path": "images/553feb164f20b90f.jpg",
+    "sha256": "ab03bd3c0f96619e19046762cafe953656e5036501427a993ea55ca6b23749bc",
+    "original_sha256": "1cb591be329f02d300d993ccc950b545bd5a9b19734b5e86e7720f89888a9eb8",
+    "pixel_sha256": "041af6b23ae876e50b728a13c1c12ba0fd044af2a23e5ce0ce0d6bbbea529106",
+    "original_size": [
+      3013,
+      4000
+    ],
+    "size": [
+      964,
+      1280
+    ],
+    "source_bytes": 1670203,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_34.1.127",
+    "object_id": 546437,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/34.1.127_back.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546437",
+    "accession": "34.1.127",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "da054697a2e839d0",
+    "path": "images/da054697a2e839d0.jpg",
+    "sha256": "9f17796a52197ac6b98e8ffe5c4219808497b7837f49a05a58562ff6dd3495c2",
+    "original_sha256": "01e5ee6c14b82d14c1ff782d0a479f3cd3d0d948779dfbd10db7ae9abf98dbda",
+    "pixel_sha256": "23f9866a1127c98b23885a5b0d86a43dab11cfe66a6a77233d442392b4efdd42",
+    "original_size": [
+      1390,
+      2000
+    ],
+    "size": [
+      890,
+      1280
+    ],
+    "source_bytes": 1628775,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_68.17",
+    "object_id": 551364,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP241034.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/551364",
+    "accession": "68.17",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "355e8b5872d084a4",
+    "path": "images/355e8b5872d084a4.jpg",
+    "sha256": "d6a502bdca4a3d9cc4e541863797119f792dff7d27158ed3dfe2b1d31a83bb94",
+    "original_sha256": "ff66233f19b9cc91fe04d17e204276b488dc5bea4dec9066249031186f3088aa",
+    "pixel_sha256": "6e1c828ad0986e69ca648bb43a8566cb4787d3f2cff7065aae72ef5432a98f52",
+    "original_size": [
+      4000,
+      3001
+    ],
+    "size": [
+      1280,
+      960
+    ],
+    "source_bytes": 3297104,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_37.2.2",
+    "object_id": 543999,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-16960-02.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543999",
+    "accession": "37.2.2",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "27da047c35853139",
+    "path": "images/27da047c35853139.jpg",
+    "sha256": "361e949d0141b6b35e39b0bdf0369bb7088bec1d89ec572575256ff1694a3760",
+    "original_sha256": "43b9d0038c332298f61e1daa0751170eec924e13e9792f13e3c7feb34d4626eb",
+    "pixel_sha256": "cd2114f4c9837c416a026744687e03970baab10d01ddc92015716fcb8dd6e128",
+    "original_size": [
+      2953,
+      4000
+    ],
+    "size": [
+      945,
+      1280
+    ],
+    "source_bytes": 1724837,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_37.2.2",
+    "object_id": 543999,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-16960-03.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/543999",
+    "accession": "37.2.2",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "567d30e0eef94ecc",
+    "path": "images/567d30e0eef94ecc.jpg",
+    "sha256": "f4495f3520f9af4d78448d1ab92e1c4e70d99c3d2a5c88a5060828edfd0ff910",
+    "original_sha256": "9e3870d1180aa37887760a0f957c85e24d8e1c79e4dc787718cad6a573d75131",
+    "pixel_sha256": "dec48f27d92cfd3e40f8b5f7fbdd27a90b6827073baf562cc4f91f3a3c2f7d9c",
+    "original_size": [
+      2953,
+      4000
+    ],
+    "size": [
+      945,
+      1280
+    ],
+    "source_bytes": 1590975,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_45.4.3a, b",
+    "object_id": 545968,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/45.4.3_front.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545968",
+    "accession": "45.4.3a, b",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "ac51b9c51bc40b57",
+    "path": "images/ac51b9c51bc40b57.jpg",
+    "sha256": "8258913e7069a60a1d6fab2d280a64c8e88be3c58a8b3bab4b90aca585322947",
+    "original_sha256": "4ef5195d5fc8a5905013c8c9d3560bc179be1f8ddec0a8cef15a27b76c18c1c0",
+    "pixel_sha256": "723f62980cfea4fb3154330baef8f865e46782a18bb2eff48a9d6211e2cbc60e",
+    "original_size": [
+      1131,
+      2000
+    ],
+    "size": [
+      724,
+      1280
+    ],
+    "source_bytes": 1095969,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_45.4.3a, b",
+    "object_id": 545968,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/45.4.3_lp.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545968",
+    "accession": "45.4.3a, b",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "881a3c5fe0b92b4a",
+    "path": "images/881a3c5fe0b92b4a.jpg",
+    "sha256": "276d2abc523e29361d0029812a0c64af9e2d0ae91201499850221af4be38b3dd",
+    "original_sha256": "186b576a12f9ec4c2109d283b19630ec0bd2cb524df50678f97169ff09d1818c",
+    "pixel_sha256": "ea5f49f9e27af2b3addb6b58bd1be36c5a466fe998057d7dd42c9275f56532a8",
+    "original_size": [
+      1208,
+      2000
+    ],
+    "size": [
+      773,
+      1280
+    ],
+    "source_bytes": 1244909,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_48.97",
+    "object_id": 546005,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/48.97_005.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546005",
+    "accession": "48.97",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "7e9eacf0468abc50",
+    "path": "images/7e9eacf0468abc50.jpg",
+    "sha256": "5397c07dda5eab0df542d59d15cd053d59b6c17207b7511805a3ea742d5724d7",
+    "original_sha256": "c615a1f23680867ec5e355ceb67304025f376fb13ef92cea1bc318bb6d070787",
+    "pixel_sha256": "83f86e46aec79b9c891e592a0560bba3332c677eb845b4833ed5a32e9891374b",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 2236529,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_48.97",
+    "object_id": 546005,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/48.97_007.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546005",
+    "accession": "48.97",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "ab2dc6437b0f670c",
+    "path": "images/ab2dc6437b0f670c.jpg",
+    "sha256": "76f8bded95afc1fdfa0ec286aee89b2fa8b24e9d87b9170e155fdc6fd54038f0",
+    "original_sha256": "1e34c4b8f022975e5c7bf1da43fb3556f859decb337193c378377f205603651b",
+    "pixel_sha256": "3983ece4205a10d1f4f2d04e6ed4dad35262518aa664c10d68d6ee172fcf8be4",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 2245259,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_89.2.512",
+    "object_id": 570712,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/89.2.512_EGDP014633.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570712",
+    "accession": "89.2.512",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "32a504b87d1cb7db",
+    "path": "images/32a504b87d1cb7db.jpg",
+    "sha256": "eb4144bf2376796e96a3830b65a1e73085c476d6906bec57bef584d217d9541d",
+    "original_sha256": "6461c4bfb74756176212755ec243044c84755352da0a2e5af4946f73f4a79f9b",
+    "pixel_sha256": "b8375a95b57fa73c5ff4558eb3a799c0c0d06313499c00a2b162cd9157023938",
+    "original_size": [
+      3200,
+      4000
+    ],
+    "size": [
+      1024,
+      1280
+    ],
+    "source_bytes": 2538461,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_89.2.512",
+    "object_id": 570712,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/89.2.512_EGDP014632.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570712",
+    "accession": "89.2.512",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "f74b442301c76d8e",
+    "path": "images/f74b442301c76d8e.jpg",
+    "sha256": "922cf908329aa404b4fbc9dc27d2fb1577b7b986871bee7bbcf48dc55bf07203",
+    "original_sha256": "5282ad4ff33f447c35fbebbafdebb427f8f5413a6566dff1c5b4f495adb54178",
+    "pixel_sha256": "a91175bc7813e63e0887762e3f1646081d04a2c6c7a2a5c47678a7b7c29958aa",
+    "original_size": [
+      3200,
+      4000
+    ],
+    "size": [
+      1024,
+      1280
+    ],
+    "source_bytes": 2745193,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_2021.41.149",
+    "object_id": 329929,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-2021_41_149_EGDP032862.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/329929",
+    "accession": "2021.41.149",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "b5cbfb003c228a3b",
+    "path": "images/b5cbfb003c228a3b.jpg",
+    "sha256": "70bba391ee4de1661c13ebcabdcbe285c6e9245be0642e0534c18b47d8378302",
+    "original_sha256": "4e69d1420459bbf704214ff0c615708b220edf9eac06bd216d2826f4ffe2d94d",
+    "pixel_sha256": "4fd5e57cc3faf8eb615a43ed4769e38c294697ba8e3ead4b6caeb751a375e731",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1643064,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_2021.41.149",
+    "object_id": 329929,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-2021_41_149_EGDP032863.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/329929",
+    "accession": "2021.41.149",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "c5cba83b2474e5f0",
+    "path": "images/c5cba83b2474e5f0.jpg",
+    "sha256": "c93cea290870493783dcd77c5bc1355b540332f11ad29486d7f9a6b3f1b63fc9",
+    "original_sha256": "51a12dde232b07e81bbc7b8cf01dddd1aeba78cced463148ca1c4c35f4a1d916",
+    "pixel_sha256": "af34dd392635d7cd2d32c89ecdad3d24b17f3328a092014116f99dfb5e1ee21b",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1758962,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.575",
+    "object_id": 570656,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/04.2.575_002.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570656",
+    "accession": "04.2.575",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "25575be5a5b8047d",
+    "path": "images/25575be5a5b8047d.jpg",
+    "sha256": "7c12412c7885174052bee1640b86d3a50cd5e37b7b1c23f53b3dadd0090e8fef",
+    "original_sha256": "6aa177a9336f45b93183680b8a640df1fd33091aee98e8385e72e78fdfbe5ffc",
+    "pixel_sha256": "4bd69266f07a7b665bdb9bf65ea7d402507a2360d817923f49e5ccb92cddb2f3",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1222810,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.575",
+    "object_id": 570656,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/04.2.575_003.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570656",
+    "accession": "04.2.575",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "22858b6f541a5eb4",
+    "path": "images/22858b6f541a5eb4.jpg",
+    "sha256": "e14b4d990a04beab72847c4f0516c1895b2d10a495ab66b9faf49877990c5fe0",
+    "original_sha256": "a02c134799338385fcbc3686dc52af3645cfe8cb5c45e46a4641896901214e0e",
+    "pixel_sha256": "2beacf7d280bfc60feb922615ba27f18fdb90e51492e7547602358de16d46fb0",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1194215,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_58.125.3",
+    "object_id": 548486,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/58.125.3_03.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548486",
+    "accession": "58.125.3",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "7915d08d53dba72b",
+    "path": "images/7915d08d53dba72b.jpg",
+    "sha256": "29ba1830742a2a591d1a93d1544de3319b913dcb0720a7e571de98f93f1c379e",
+    "original_sha256": "793ca788aeba69cd084e7488039be46c05629f1afc7a5c497ca24a3755fa0fdc",
+    "pixel_sha256": "37290648e54fdc8c1ac0c610151128d61b3fc81f93dc6f2fbdf8d2958541a956",
+    "original_size": [
+      1116,
+      2000
+    ],
+    "size": [
+      714,
+      1280
+    ],
+    "source_bytes": 273772,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_58.125.3",
+    "object_id": 548486,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/58.125.3_05.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548486",
+    "accession": "58.125.3",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "3c0237a93c7ad955",
+    "path": "images/3c0237a93c7ad955.jpg",
+    "sha256": "aacc32430e039088eb3323311f6e4df7863a38135cd8e9ac048ce39203dad225",
+    "original_sha256": "d2e404c1f1eaf3434088be39ccd423b942bf2e6a98c6000f7c0e21c9da5209e6",
+    "pixel_sha256": "54d5de69267923006ddd8f1337071829b3c2fe41b7dfc52205f186c83c926a97",
+    "original_size": [
+      1086,
+      2000
+    ],
+    "size": [
+      695,
+      1280
+    ],
+    "source_bytes": 233500,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_65.119",
+    "object_id": 545872,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-65_119_EGDP024372.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545872",
+    "accession": "65.119",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "7623a198b9317083",
+    "path": "images/7623a198b9317083.jpg",
+    "sha256": "627784b734838f05f1ec319ce742c23a221653e2f1891cf86ebd776c443bdb31",
+    "original_sha256": "b13616838a715ba7d4c53889a59484aad1b1060e418901bdf0ba6d8044ab38d0",
+    "pixel_sha256": "380e92ea8a751b7ec8cf7a263555c2f6473e4ce044b123c6c98e9ba336e6c494",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 2518753,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_14.6.15",
+    "object_id": 553626,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-36869-002.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/553626",
+    "accession": "14.6.15",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "d05b2cbd16d39527",
+    "path": "images/d05b2cbd16d39527.jpg",
+    "sha256": "b9e64365517390ca9cd281cc5e032da27f06b891c76564f41e61f101be6ec9d4",
+    "original_sha256": "d8bd2f41dcfbfa3f29fd47e5c1b5ac6f5e87b5543d0531a0bbcd56e6cda85f96",
+    "pixel_sha256": "aa58939a2d18d8876c98ef3c35210e701d13d1a17604f795121d828a9570dfa5",
+    "original_size": [
+      4000,
+      3598
+    ],
+    "size": [
+      1280,
+      1151
+    ],
+    "source_bytes": 4296779,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_03.4.11a\u2013d",
+    "object_id": 547898,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/03.4.11a_d_EGDP018866.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/547898",
+    "accession": "03.4.11a\u2013d",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "cff9d8143302a93a",
+    "path": "images/cff9d8143302a93a.jpg",
+    "sha256": "2874578bd9bcc3df15f2411dccc408f63843a3873e2075b4eabda6321dc0a0ae",
+    "original_sha256": "f13803b7dae1ec29766408a2be638404cde9a208ca56477e31841a0448262c37",
+    "pixel_sha256": "098cd1a1d09c3ca027216792ca130e82330331a603a1dff7f9da88042509b87e",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1209588,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_03.4.11a\u2013d",
+    "object_id": 547898,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/03.4.11a_d_EGDP018862.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/547898",
+    "accession": "03.4.11a\u2013d",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "77c9d3d76de7acc4",
+    "path": "images/77c9d3d76de7acc4.jpg",
+    "sha256": "fe9f196d0c0edc6723cb0cbf432f89b17bfe9c2f25b475c0b6a2e1d22218bd37",
+    "original_sha256": "5b9b6a522e8322d2044567399e351027ce2d43eeda4761cd8efbaeef76eab2ed",
+    "pixel_sha256": "aa60b388caed55858583d8eb01346543cb07efb2aeb462ddbc48a48a292dd462",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1064458,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_11.155.1",
+    "object_id": 544347,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-11_155_1_EGDP029179.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544347",
+    "accession": "11.155.1",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "21d867ff74c51c2e",
+    "path": "images/21d867ff74c51c2e.jpg",
+    "sha256": "7fbc5a5f11b99c1db885ed92e6327312ea92b8b0beb3e0d8f5a6d582d9deb3ad",
+    "original_sha256": "f5c9560c46464061e94296dfa17ccf7075b2cf382bae72de5117062dcc116069",
+    "pixel_sha256": "815968406e902a6c3104831300d96c95e5b4d3ddf22edd13e8459ab487b7cac2",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 2039400,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_89.2.519",
+    "object_id": 570648,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/89.2.519_003.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570648",
+    "accession": "89.2.519",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "5f267f7263c5f11a",
+    "path": "images/5f267f7263c5f11a.jpg",
+    "sha256": "3b8c6356cf4f5b44de234941c538d4e025a82e985a0ba50ffdefac4ace71cc90",
+    "original_sha256": "a19d0aa5a21ff4f5a5e580c05874c3f2291bf500affac935a988c2fa29ddde5d",
+    "pixel_sha256": "04200dc8ae14a0ec88fb360c743db56a5262da199c218dc7c0fef8cadb447854",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1859660,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_89.2.519",
+    "object_id": 570648,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/89.2.519_004.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570648",
+    "accession": "89.2.519",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "209fef3acd2d3c55",
+    "path": "images/209fef3acd2d3c55.jpg",
+    "sha256": "39b40f55e4b200539919a7db086b593c4f0f8e9997342aa05c2f3c8107bc8f8d",
+    "original_sha256": "4955836ee30f6f30bb1f6e75689082286cd24b9566506e76e2e54354f5c02b50",
+    "pixel_sha256": "48aadf79a432804e4c71b5960cdffae8e0f4fb9941fe0e00d3dc96ef5c2123af",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1877531,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_2007.24",
+    "object_id": 549169,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-39614-005.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/549169",
+    "accession": "2007.24",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "1ac3dc5844919e2c",
+    "path": "images/1ac3dc5844919e2c.jpg",
+    "sha256": "5b6fbe297e7feb46fb9a361f9e6a7eafe4c9b8ae6413110b956fca7a97a7e741",
+    "original_sha256": "aecad9b5b444c024b08a44ebb6d4e9d6f1d7da277ddcf8d3b7c417e13e22dd41",
+    "pixel_sha256": "05feb788b59c41c474f84d21df7f2381faadab9a3e3e7cd4bcd98f6072c7e4e8",
+    "original_size": [
+      3087,
+      4000
+    ],
+    "size": [
+      988,
+      1280
+    ],
+    "source_bytes": 1051930,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_2007.24",
+    "object_id": 549169,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-39614-002.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/549169",
+    "accession": "2007.24",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "d683cea3661fe686",
+    "path": "images/d683cea3661fe686.jpg",
+    "sha256": "215a4c40d07277ed419acab142c058b522792af33b12187631a067295913aaa0",
+    "original_sha256": "5c8292ba98fbaa0d0ff2b003e3f10bbda87f8c8203dfeac6d2233f641b5a40bd",
+    "pixel_sha256": "22af2a0ce599257a089451206a14cbe56669b343e710351770edf6a1e1895be8",
+    "original_size": [
+      3482,
+      4000
+    ],
+    "size": [
+      1114,
+      1280
+    ],
+    "source_bytes": 1304306,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_X.352.3",
+    "object_id": 566082,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/X.352.3_001002.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/566082",
+    "accession": "X.352.3",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "4088e26151b763f5",
+    "path": "images/4088e26151b763f5.jpg",
+    "sha256": "999e594dc2fd309cc7864a60ab31e7d8ed55d5a0a9bdfa98475a8ba2a8cf3738",
+    "original_sha256": "b8fcd1db2530eb01df352803ee7ca0a75a722b19b56db1fa2a2761328dda0843",
+    "pixel_sha256": "404a12c4eab12e60f769ebe3c2174938d3075cee9b3da084d4de1793e5e5d953",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1372615,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_X.352.3",
+    "object_id": 566082,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/X.352.3_001003.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/566082",
+    "accession": "X.352.3",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "0deaa3cdac915c90",
+    "path": "images/0deaa3cdac915c90.jpg",
+    "sha256": "95b7cda66c9cdcea38abf09603fb261b75e7f4ce9917f62deae203c409a9eaeb",
+    "original_sha256": "4b1cf6a75d865454373352c6caf61b7714283592d269bfe645ba737389ccc995",
+    "pixel_sha256": "aa70ec102fb27ee8c93566b8aebf42fb7d221ec33024828889341b1b149e2c87",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1343329,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_26.7.1398b",
+    "object_id": 554647,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-26_7_1398b_EGDP037336.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/554647",
+    "accession": "26.7.1398b",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "617b9bdfc958e098",
+    "path": "images/617b9bdfc958e098.jpg",
+    "sha256": "39fe989799f4e40f7a45711f7814ce6714f5afcdbc6ac526e953c0b579877acb",
+    "original_sha256": "43288cd451b1b6c7c61c4a8d5e6d62763bfe6ac820d592c3919b104ce8771b2c",
+    "pixel_sha256": "b305ac55b6d8a7026855ba5a72ff0506984f046e84229d95fdffd938516a1249",
+    "original_size": [
+      4000,
+      2668
+    ],
+    "size": [
+      1280,
+      854
+    ],
+    "source_bytes": 492164,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_26.7.1398b",
+    "object_id": 554647,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-26_7_1398b_EGDP037337.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/554647",
+    "accession": "26.7.1398b",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "1afb4feb8caf27f4",
+    "path": "images/1afb4feb8caf27f4.jpg",
+    "sha256": "5dafb58c588206c887cca942396e52dce0ffeb37cb9eb7fe5a6b6a4cb656fdbf",
+    "original_sha256": "e2defdf1eba6392b92580e59fe3b415632db07d0434b2991c7cf17a799d97517",
+    "pixel_sha256": "7b994699b2b50bfd4e525aff9e3bb78de27109bb2b638c16055e704439e2b493",
+    "original_size": [
+      4000,
+      2668
+    ],
+    "size": [
+      1280,
+      854
+    ],
+    "source_bytes": 604174,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.426",
+    "object_id": 570674,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/04.2.426_006.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570674",
+    "accession": "04.2.426",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "b0a75a10db665e4b",
+    "path": "images/b0a75a10db665e4b.jpg",
+    "sha256": "6997368631a74c1e851fcc25002797f26b10318578e72d123b381869cccf5f90",
+    "original_sha256": "ae1b014ad7bd5c690b7ae5ac850eb85b63bf11051fda27927cd050596b45ac34",
+    "pixel_sha256": "35e846c2d9e160977c05568fd1cf83f698e65f0c6f0816e65107126d97059cef",
+    "original_size": [
+      2666,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 2278088,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.426",
+    "object_id": 570674,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/04.2.426_003.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570674",
+    "accession": "04.2.426",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "2113341e63ef84a7",
+    "path": "images/2113341e63ef84a7.jpg",
+    "sha256": "ee0b53a2e7e38176990c17d089148fc89ecb0610fce2815329fb995ef67b677f",
+    "original_sha256": "0096a06295558c868f6fd4307c4f8cb9c437a94f8905ba94ea4e8fb152eea614",
+    "pixel_sha256": "ea53bca0233a366893bf0c9ecb58ce55a9823c6f7040f2a22ab65704a9938e35",
+    "original_size": [
+      2666,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 2188898,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.621",
+    "object_id": 570688,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/04.2.621_002.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570688",
+    "accession": "04.2.621",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "73804298cee45d6e",
+    "path": "images/73804298cee45d6e.jpg",
+    "sha256": "30dc7ebb557fbeec659ea0f2185188cfa527f23d357d3190b8911ecde7ee8e2c",
+    "original_sha256": "63744b7ea9d5309f458a3417ca2908db62d41602e5fbd39b4950067fcfc780c7",
+    "pixel_sha256": "9b6719cac84f9f9bde121ed752a5d71863e3d91873e2d626ed2671400850149f",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1907025,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.621",
+    "object_id": 570688,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/04.2.621_005.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570688",
+    "accession": "04.2.621",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "57f7c80195d55d28",
+    "path": "images/57f7c80195d55d28.jpg",
+    "sha256": "bfccdbb8d9d7161a2069a93dd0a60f4d2a0f3297f75297d3a71e3c3691c8665f",
+    "original_sha256": "a035ad3ec24609367ac93a63da2d9a75ed4c048ec989144fb19d4c7343545719",
+    "pixel_sha256": "507199e6de8ab91c08141068fb9eb67a9a31ebd97209d632b0e4d8325d6e20fd",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 2182783,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_X.609.13",
+    "object_id": 571382,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-x_609_13_EGDP034064.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/571382",
+    "accession": "X.609.13",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "167ec96432bc1db2",
+    "path": "images/167ec96432bc1db2.jpg",
+    "sha256": "7557d72a6e5eda0c5991ac28f715da46c4610c2258ad1e8db53b60ca7161733b",
+    "original_sha256": "f7126a2871dffaf27a4c8db615fbe248d177471d33badb14e216c04fc4ffd027",
+    "pixel_sha256": "e2d2f215e4a5176117602003799f9af0f0b7737d297312bd757f0a9045dd3be5",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 401412,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_X.609.13",
+    "object_id": 571382,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-x_609_13_EGDP034062.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/571382",
+    "accession": "X.609.13",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "ca7f1ad7ba7b72f0",
+    "path": "images/ca7f1ad7ba7b72f0.jpg",
+    "sha256": "ef2d3743c3653c4072883722ffb36f3733a50bc07571aead8240f993b2ec2d22",
+    "original_sha256": "f19fd36af6cd762e4e09b02c9631b95ec18216dc70ece444c3ad1b8ec88ea447",
+    "pixel_sha256": "b24e9e0e2e411a2b0db8e98c62b5b2f3677e33fdf2542b3ef6ad555ca3226310",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 408730,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_10.130.1365",
+    "object_id": 570261,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-10_130_1365_EGDP033939.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570261",
+    "accession": "10.130.1365",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "ec2fc1d095f0c039",
+    "path": "images/ec2fc1d095f0c039.jpg",
+    "sha256": "ae7e60cb828f82a69a94526e406a1eb7d77f04684c8b655a967e689d9d3278b2",
+    "original_sha256": "091455fa53223e3ad6395fb3d73348a3669402c357368a58a370f5def1fa0ebb",
+    "pixel_sha256": "8324622861d0d967be08970156a6b67d99817ce10c62b5bf97cd6e78f6af3af1",
+    "original_size": [
+      3200,
+      4000
+    ],
+    "size": [
+      1024,
+      1280
+    ],
+    "source_bytes": 1402496,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_10.130.1365",
+    "object_id": 570261,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-10_130_1365_EGDP033937.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570261",
+    "accession": "10.130.1365",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "7dc4d13c8448ef1d",
+    "path": "images/7dc4d13c8448ef1d.jpg",
+    "sha256": "f52f08c26c942873ad8cd5670cb08c6635f02e0966db3827b36fbfed9f4f2a3a",
+    "original_sha256": "18dee55d1ba8f11546a36b8295adf08a1e165c93f5e3f647a6070873817eae67",
+    "pixel_sha256": "031c120bca8dbc5ee5e75269700a2f7f279f7be149e17c128d4e4213c6fbff81",
+    "original_size": [
+      3200,
+      4000
+    ],
+    "size": [
+      1024,
+      1280
+    ],
+    "source_bytes": 1408497,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_2009.86",
+    "object_id": 576499,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-37919-006.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/576499",
+    "accession": "2009.86",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "ee0d11c624c3e9c6",
+    "path": "images/ee0d11c624c3e9c6.jpg",
+    "sha256": "3cbe209120423f3214ca0da23b4e1ec22e535f9002ebc3ecc9f5923fa4efa3f7",
+    "original_sha256": "5e27b4de0a7beb2133621c9ac63decd8511f400aa051867248a581939d42abf2",
+    "pixel_sha256": "e6cc62b4eaa8b7fffbd256f9ee08fa6c89622466415eda8997c9618b2c8fa47f",
+    "original_size": [
+      3561,
+      4000
+    ],
+    "size": [
+      1140,
+      1280
+    ],
+    "source_bytes": 2224103,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_2009.86",
+    "object_id": 576499,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-37919-001.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/576499",
+    "accession": "2009.86",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "ea44ce0a7f37601f",
+    "path": "images/ea44ce0a7f37601f.jpg",
+    "sha256": "5baf99270bd23735a3c9dd6544a1f85cc0c095f9154f63ad5c6c9612f1e4fad5",
+    "original_sha256": "e8ebfb2bfd6ccea80c60ccfb16380492103c9e95125e92d5af0b5991d7736023",
+    "pixel_sha256": "f09d9d1c023574b6ff192368265a4a754a90d7e96da8a10875cfd6a3c3dfba01",
+    "original_size": [
+      3574,
+      4000
+    ],
+    "size": [
+      1144,
+      1280
+    ],
+    "source_bytes": 2555169,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_56.17",
+    "object_id": 550780,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-34604-004.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/550780",
+    "accession": "56.17",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "db5afae1ca0d904b",
+    "path": "images/db5afae1ca0d904b.jpg",
+    "sha256": "7066bb22e273309bb749b7f4a456be56c37e90ea884d62eb4aee8671af7a953f",
+    "original_sha256": "6284dee24ddfc12e6134b087024a92bdcd972f00adcf027af5044289d03029cb",
+    "pixel_sha256": "80329f4e1dc9b75162a54ffaf4196ca7db1631f7d6a6682208c991e264ca509a",
+    "original_size": [
+      2377,
+      4000
+    ],
+    "size": [
+      761,
+      1280
+    ],
+    "source_bytes": 1720083,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_56.17",
+    "object_id": 550780,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-34604-006.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/550780",
+    "accession": "56.17",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "827588886615540d",
+    "path": "images/827588886615540d.jpg",
+    "sha256": "247569f94362b107bc5a225e247b5b5e212185037d9a9ebaf8c1f4e1513023d4",
+    "original_sha256": "d24a0744368acc9bfabec63b6471d617061fd787ddb9431d101ea03102ea3440",
+    "pixel_sha256": "bf0485ec2836505918b24a39538a35d53fe342477c7d29fe6084c0b80ad38370",
+    "original_size": [
+      2132,
+      4000
+    ],
+    "size": [
+      682,
+      1280
+    ],
+    "source_bytes": 1584914,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_42.4.1",
+    "object_id": 546179,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-42_4_1_EGDP041355.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546179",
+    "accession": "42.4.1",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "f03db2bfc972d98a",
+    "path": "images/f03db2bfc972d98a.jpg",
+    "sha256": "5bc9ca3962d733ddd0a6f48521a6909e707df2595d40b6f93b337095d4db09e2",
+    "original_sha256": "329cf1468249edd7cd61d3f161f2f12bb085c8706201b79f47dd8252c6545fce",
+    "pixel_sha256": "671f71859d406a3663a7675088fc57454208e57f64125c1e5211a9d202bc5c8d",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1276541,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_42.4.1",
+    "object_id": 546179,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-42_4_1_EGDP041358.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546179",
+    "accession": "42.4.1",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "1f5c83c8b95f816c",
+    "path": "images/1f5c83c8b95f816c.jpg",
+    "sha256": "f90c2ce6e2f351810ece5451f5644d650a0a35fc4fe39927642ff67c2ad39427",
+    "original_sha256": "d00e290e90ef5701baf08afbe21bc7bd7f4d281f8c3aa0b1e6c80d512201488c",
+    "pixel_sha256": "e0b5c24ff1a8f6c7bd6bbd42d7025b116faa6da0dedcd152ed77fe839e5e1f15",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1052478,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_66.195",
+    "object_id": 552614,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/186305.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552614",
+    "accession": "66.195",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "566ad7ddb4798cd7",
+    "path": "images/566ad7ddb4798cd7.jpg",
+    "sha256": "547e0170d400576dbc1c79cd32281478d2703f27e4177a0966f1af6faae0064f",
+    "original_sha256": "b24027c51caa983d3d1901fcabb03c6c1f0b1a15589fa999c1fbadb9bdf63257",
+    "pixel_sha256": "4746777b89f39d10a733d871c8bbc1789b1b01cec8c1ad98f5925c2440a57ae4",
+    "original_size": [
+      2978,
+      3722
+    ],
+    "size": [
+      1024,
+      1280
+    ],
+    "source_bytes": 3852857,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.425",
+    "object_id": 552685,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-04_2_425_EGDP037152.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552685",
+    "accession": "04.2.425",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "7eadb59a43b1f5cf",
+    "path": "images/7eadb59a43b1f5cf.jpg",
+    "sha256": "0e71b9e544e4d992aa2af11e88e0223194f03d7977e16b3869ffb54340873cf9",
+    "original_sha256": "2aad8bb83701a3e504ccc79324c6a3b3b2e03c50c9ee3a5516e9fed278ccbfbc",
+    "pixel_sha256": "630043201a4bc21ac5e9da7278015753d4500b1fc2d91218ab63b72f0c595f32",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1127277,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.425",
+    "object_id": 552685,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-04_2_425_EGDP037156.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552685",
+    "accession": "04.2.425",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "c36c6122229f263b",
+    "path": "images/c36c6122229f263b.jpg",
+    "sha256": "4413dfd682628bfd94fe84eec41cae3ce2dcdbdb7bef68eae08cde8e05b906d7",
+    "original_sha256": "0c94e4ea680de7953540c0dba507f10cda511b80c75c1e738b1c18bd0303c882",
+    "pixel_sha256": "2b9dd4088a9e52afc4231db26d52f9db6e760c2ab58983df8d835dc4d2e0a689",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1207223,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_1976.383",
+    "object_id": 555934,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/1976.383_01.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555934",
+    "accession": "1976.383",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "8609ad61ac98d2a1",
+    "path": "images/8609ad61ac98d2a1.jpg",
+    "sha256": "98da849dbbb14efbf66e0ce2cd101ca3bfb8ccef0d50c7bf3ebd46ffbb77b45f",
+    "original_sha256": "7e989325e4767234d604e77faf7da6e77652cd05642a7bd460856b16fe8360f9",
+    "pixel_sha256": "a690dfe5d33f941b707694fa1113e5b5d5c1c4c4587d996cba5817b51bc3945b",
+    "original_size": [
+      1337,
+      2000
+    ],
+    "size": [
+      856,
+      1280
+    ],
+    "source_bytes": 442202,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_14.2.6",
+    "object_id": 544007,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/14.2.6_detail.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544007",
+    "accession": "14.2.6",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "49c469a357235081",
+    "path": "images/49c469a357235081.jpg",
+    "sha256": "adba88fa3cfa2022099046da98dfbc180016f1cbb27ba4cb2925ab21fde6c38e",
+    "original_sha256": "f277c6e29f00f73d1b903da01135a561aba427f6874a144d74abd2255604968e",
+    "pixel_sha256": "60c874e1b53b41e3aba494b3694744d3a56fdaaac8140e58ca79ce3af411afcd",
+    "original_size": [
+      2580,
+      2044
+    ],
+    "size": [
+      1280,
+      1014
+    ],
+    "source_bytes": 1833548,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.422",
+    "object_id": 555558,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-04_2_422_EGDP030686.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555558",
+    "accession": "04.2.422",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "a9232efc3559eecc",
+    "path": "images/a9232efc3559eecc.jpg",
+    "sha256": "347beb0016ba17c47439ee6beec99dd94b28a164e38b671f637b54ed344ab5ea",
+    "original_sha256": "e3f57df06581118f2af64421e8b9911a4ca5a90945d95e8492856f232e3c27d9",
+    "pixel_sha256": "f5996d505fe65e8cfc3592355caab4ee982518020ceacb68d57c87deb5921dec",
+    "original_size": [
+      3000,
+      4000
+    ],
+    "size": [
+      960,
+      1280
+    ],
+    "source_bytes": 1447580,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_04.2.422",
+    "object_id": 555558,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-04_2_422_EGDP030684.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555558",
+    "accession": "04.2.422",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "814f1b63ae83337b",
+    "path": "images/814f1b63ae83337b.jpg",
+    "sha256": "68ee05446508315a2364ad0ef6998c0cdefaeb83a93b660698c6eccc75f3f886",
+    "original_sha256": "ea800b7eb5f5f772d02b55b65e74627bd369dbb102c4856f5f67dd04dd36814e",
+    "pixel_sha256": "b13caf5248f609cc3f4db85524016fcdcb2c153045b9f745c102ce834028c1a0",
+    "original_size": [
+      3000,
+      4000
+    ],
+    "size": [
+      960,
+      1280
+    ],
+    "source_bytes": 1453592,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_69.105",
+    "object_id": 544075,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/69.105_rp.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544075",
+    "accession": "69.105",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "2aeba5297be24ba5",
+    "path": "images/2aeba5297be24ba5.jpg",
+    "sha256": "02317160f822c910b91dd776ae9ce1b1c1b94a7c8463d179cc5bf1b0a645f5c6",
+    "original_sha256": "e6694be6160876adc5f613d8bd4388f0e6495dd3f747b51c37c4dfad5a624cb6",
+    "pixel_sha256": "3d094f8d1aed42d464d13be6076b00f363eec5692cd9b1d653bcaf7a6470bd68",
+    "original_size": [
+      2000,
+      1289
+    ],
+    "size": [
+      1280,
+      825
+    ],
+    "source_bytes": 1271815,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_15.43.9",
+    "object_id": 570303,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-15_43_9_EGDP031709.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570303",
+    "accession": "15.43.9",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "5f4a147afd6a13d4",
+    "path": "images/5f4a147afd6a13d4.jpg",
+    "sha256": "e8de9ea5b15a9ae0a12e7b233bf157dc29e3a2c2c937ab77aa376fa28653f214",
+    "original_sha256": "fa3692385c730a63e43e261829478941eb855c09cb3ca24a6fa0a3c1eddc9ab4",
+    "pixel_sha256": "8e7faafa7fd426598806d574eddb760b089774883bb2e97c26f8f11c5dee4975",
+    "original_size": [
+      2857,
+      4000
+    ],
+    "size": [
+      914,
+      1280
+    ],
+    "source_bytes": 955502,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_15.43.9",
+    "object_id": 570303,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-15_43_9_EGDP031705.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570303",
+    "accession": "15.43.9",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "712c7e3f668bed74",
+    "path": "images/712c7e3f668bed74.jpg",
+    "sha256": "6a6149271d3e24833192ccef9632ff69ba888f085e597ee51fdf815401b8c46d",
+    "original_sha256": "f218f8a312a9290178a3d21d07c0b974f8c45f6649ca662362a4c8325785578f",
+    "pixel_sha256": "5a62b9d8f493e4e27c13fd2d1936295cd643e6fd35307845e3a624b1531935cd",
+    "original_size": [
+      2857,
+      4000
+    ],
+    "size": [
+      914,
+      1280
+    ],
+    "source_bytes": 911465,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_1971.272.15",
+    "object_id": 548421,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/1971.272.15_008.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548421",
+    "accession": "1971.272.15",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "b4da8348b2320323",
+    "path": "images/b4da8348b2320323.jpg",
+    "sha256": "037b496912a77c84eb339c360ca42953f78686ff4dd3dfd9cf9d4803fe09f270",
+    "original_sha256": "729ea8d540175dbfe2b39e43c5e1a08adff5b59727a0242287cfbfe7701f18cf",
+    "pixel_sha256": "de2a726642291eff03c1e547a1645306c8461d10922c21c398b9855006bfdd48",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1518787,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_1971.272.15",
+    "object_id": 548421,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/1971.272.15_007.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548421",
+    "accession": "1971.272.15",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "494bba06651eff29",
+    "path": "images/494bba06651eff29.jpg",
+    "sha256": "98d4a134f828a93de47981c7db8b55f8f5768c26c8d05c97c5ae0407b874fd7b",
+    "original_sha256": "713af192611a54ed6143332918cf4350d802db80e38bca4e6b3940670b9f219a",
+    "pixel_sha256": "a486d07e3824f06817ba74453829af09edb158e3fcc4c426aad19a14fae1dd44",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1482203,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_34.2.1",
+    "object_id": 544887,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/34.2.1_front.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544887",
+    "accession": "34.2.1",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "9592bf00073b3528",
+    "path": "images/9592bf00073b3528.jpg",
+    "sha256": "19bc0ac984bdb1d0ad0b594b731930f19a2ff9944ceb6a431093f646571701be",
+    "original_sha256": "84c27eff978c3193bb4c09fd11236855f62cd7eedee14b32b4c8d8ac0ad7ca40",
+    "pixel_sha256": "8514484173ab126461449e74b36069bd6e6b75d01fd4953894dfc7852f386816",
+    "original_size": [
+      866,
+      2000
+    ],
+    "size": [
+      554,
+      1280
+    ],
+    "source_bytes": 815272,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_34.2.1",
+    "object_id": 544887,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP152085.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544887",
+    "accession": "34.2.1",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "ff42199d1fc9d45c",
+    "path": "images/ff42199d1fc9d45c.jpg",
+    "sha256": "7b44cac79ea63f58d29f6f9e034ec3dc1ba45c606960bc87148e1795fc596d02",
+    "original_sha256": "e215abaa0da82eb4b08d50bb81b3c106a615446a58475b7ba18a603edbc9a8ea",
+    "pixel_sha256": "ca4955a184e436bbc1ea2f91ffb19d00ba9e0d86ebb8414c083edce4175dba90",
+    "original_size": [
+      2882,
+      3842
+    ],
+    "size": [
+      960,
+      1280
+    ],
+    "source_bytes": 939308,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_42.5.21",
+    "object_id": 546191,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-26608-004.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546191",
+    "accession": "42.5.21",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "ca8d902f2fc7d431",
+    "path": "images/ca8d902f2fc7d431.jpg",
+    "sha256": "48a91817431cb4a2206081fcc51ee57e4a3f32b6e589965cc57997a2e1f2b2d5",
+    "original_sha256": "5636021ea5bd4759f6926be7193f698cdb7e0d3f839a3fa8afbab1ca23781260",
+    "pixel_sha256": "ba98e3107716e317944475fa13ca5e012b8b4acddf9e58758593a274ad539e0f",
+    "original_size": [
+      3220,
+      4000
+    ],
+    "size": [
+      1030,
+      1280
+    ],
+    "source_bytes": 2129096,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_42.5.21",
+    "object_id": 546191,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-26608-002.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546191",
+    "accession": "42.5.21",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "6d69673778316f20",
+    "path": "images/6d69673778316f20.jpg",
+    "sha256": "69859e432cf08dcc51be447a22a3368c8b3ae9ffcadbf8a65f474e77360d130e",
+    "original_sha256": "bdc6834869a201713414c7ca335add46fa99972db810dbd8e3ff925f629650e1",
+    "pixel_sha256": "892937982d3b60b5cc9bea1296a02cfe6e62784f6de798955942d8c4e8f56b0b",
+    "original_size": [
+      3220,
+      4000
+    ],
+    "size": [
+      1030,
+      1280
+    ],
+    "source_bytes": 2142269,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_03.4.14",
+    "object_id": 547477,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP249995.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/547477",
+    "accession": "03.4.14",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "eab3c2b49f3cb4e0",
+    "path": "images/eab3c2b49f3cb4e0.jpg",
+    "sha256": "28e7c41e18f24dc3c6056f49c167d44e2270609707dc7afe7af77e9f5917a9c6",
+    "original_sha256": "ce536e6e50242e566f43739de252dc4586d83ad8ef56f8426f8618238bf18777",
+    "pixel_sha256": "29717514b99fe5676b0396cd9651923d51c30653b352d7fe6406dd5e7242ce9c",
+    "original_size": [
+      2898,
+      3870
+    ],
+    "size": [
+      959,
+      1280
+    ],
+    "source_bytes": 802431,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_1982.318",
+    "object_id": 550755,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/1982.318_05.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/550755",
+    "accession": "1982.318",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "a7c7630d09709cf4",
+    "path": "images/a7c7630d09709cf4.jpg",
+    "sha256": "7e374ab84722abc02b9d15949a2b2e86706c1085628499c371265bfc54e99528",
+    "original_sha256": "b3b226b73d0d00eb280b501933a59a6eaad2828659ad041877bd7332e15cbb26",
+    "pixel_sha256": "5174d2bce9a630d7a7153f62b39534434a87636bc3900c8f7ce9779934d1a20e",
+    "original_size": [
+      1353,
+      2000
+    ],
+    "size": [
+      866,
+      1280
+    ],
+    "source_bytes": 323591,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_1982.318",
+    "object_id": 550755,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/1982.318_01.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/550755",
+    "accession": "1982.318",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "c03db6700bcef162",
+    "path": "images/c03db6700bcef162.jpg",
+    "sha256": "eba9ab5a36722bce4c4c7cb3e90f058681e20e7ab6c8908b6475008b8080f9b9",
+    "original_sha256": "0e73f5b2dc9029a72c5b6a9d3d2cddc343336bf7214efb5e1e674d0ca2205cee",
+    "pixel_sha256": "4bec1984bb5cd6e09ebdf8eda07cd521b2c2f199f67de7846b19df11fa88a936",
+    "original_size": [
+      1485,
+      2000
+    ],
+    "size": [
+      950,
+      1280
+    ],
+    "source_bytes": 292723,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_23.6.8",
+    "object_id": 570699,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/23.6.8_EGDP014343.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570699",
+    "accession": "23.6.8",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "a81517b483c61944",
+    "path": "images/a81517b483c61944.jpg",
+    "sha256": "4f857115ac5a296be513c41c4d3a7ae503a9cff5dfd798a383432addd08ed570",
+    "original_sha256": "83c6a8fe428385bb5e562215589bb67a8314ef1e59878fe6e0ed1dfb1d804c10",
+    "pixel_sha256": "5934d4ee1ed2f53498ccf6a8620ac61151224768444fb8a5498051ff47da39d8",
+    "original_size": [
+      1333,
+      2000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1573636,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_23.6.8",
+    "object_id": 570699,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/23.6.8_EGDP014341.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/570699",
+    "accession": "23.6.8",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "3ae71c864185b6f7",
+    "path": "images/3ae71c864185b6f7.jpg",
+    "sha256": "dc1d5e0e2d50def65cbd796cc1e067e9dc396d69fc71cac5ee3ccfef1bab6384",
+    "original_sha256": "9c8cde03b9b6d347b67900d9e41fe956a6a1eb9b8f164ac6f51c814262d39a7d",
+    "pixel_sha256": "ac1f819a982e517064dc3ec1b4c241f5c33469ec4fd688bffc9a4aed16ad5e73",
+    "original_size": [
+      1333,
+      2000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1609739,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_10.130.1362",
+    "object_id": 555621,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-10_130_1362_EGDP033954.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555621",
+    "accession": "10.130.1362",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "56c8efdd8bff1a2f",
+    "path": "images/56c8efdd8bff1a2f.jpg",
+    "sha256": "9e917d27dd17206b5f9c350564ff5bd5be82a4f9f6dbce64126a6f44cd720aaf",
+    "original_sha256": "ae23cf36723f873c316cf0e3016859f18419ffdbca666f7592fc6b333a8ae802",
+    "pixel_sha256": "33f19e79d4ea283aa5bbf306b7e7fc13f2b5bf4e19a68b149a616d3b00a02084",
+    "original_size": [
+      2666,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1459998,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_10.130.1362",
+    "object_id": 555621,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-10_130_1362_EGDP033952.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555621",
+    "accession": "10.130.1362",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "ff53241d232098b2",
+    "path": "images/ff53241d232098b2.jpg",
+    "sha256": "6b1de560223e4476dea8605f65b805d405c6b110122487b9a877f0a18744c1a3",
+    "original_sha256": "08229422ef80cc1dd6e0a9b40d0bc5a1f060d1b79d476bfd7f2a7df0cd10eb29",
+    "pixel_sha256": "4469573e3f103acf5f4a0edfa5ed319a44f9d7d82cfd3cc4f2052669e7111ac1",
+    "original_size": [
+      2666,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1291004,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_56.136",
+    "object_id": 544181,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/56.136_EGDP019574.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544181",
+    "accession": "56.136",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "b56ebbf8fa21cf69",
+    "path": "images/b56ebbf8fa21cf69.jpg",
+    "sha256": "e06faaefe5748dbc43c42046242f90017b6f75a7cd5fbdcd8234179a78a4da0e",
+    "original_sha256": "2bf309d3bfb7b39ce0a66255926d5d90138d590ef560895a9a1621a513f0099e",
+    "pixel_sha256": "6e1fce517147ff6f03cde12d0573af6ef4892711390e981af07c16295ef9416e",
+    "original_size": [
+      4000,
+      2667
+    ],
+    "size": [
+      1280,
+      853
+    ],
+    "source_bytes": 2112546,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_30.3.4a, b",
+    "object_id": 546957,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/SC-EG_MMA229896.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546957",
+    "accession": "30.3.4a, b",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "2f7f6a2fae105a1f",
+    "path": "images/2f7f6a2fae105a1f.jpg",
+    "sha256": "a177ebc7ba967aa7701a96e42002ce5d14905cc0b48881ebf65cc1acfde718b2",
+    "original_sha256": "6b82bde401eeee11a6aa516a17e303157628b8c4644d38989cb3a3551b0754f1",
+    "pixel_sha256": "07635f150124f2eb15accec1c8c0efe92d429d7ce9c5bb52b5904bd7bfc57fb5",
+    "original_size": [
+      3318,
+      3966
+    ],
+    "size": [
+      1071,
+      1280
+    ],
+    "source_bytes": 2539756,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_30.3.4a, b",
+    "object_id": 546957,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/SC-EG_MMA229898.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546957",
+    "accession": "30.3.4a, b",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "e932071fbce20819",
+    "path": "images/e932071fbce20819.jpg",
+    "sha256": "14b852cefdac9f7dde630f7e2f3b65078581138c42761c29b4464301ebb12c78",
+    "original_sha256": "04fd01de49c84f62746fe1f83d06058a14731ba86e71ea4e8c87d816feae2a07",
+    "pixel_sha256": "30e445d028f52fa4d9335027aa1f80311756540dae57ec7b1e2af39cf6c42700",
+    "original_size": [
+      1520,
+      4000
+    ],
+    "size": [
+      486,
+      1280
+    ],
+    "source_bytes": 1147428,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_86.1.2a, b",
+    "object_id": 544705,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-86_1_2_EGDP026800.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544705",
+    "accession": "86.1.2a, b",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "df7d549ae71e2c5b",
+    "path": "images/df7d549ae71e2c5b.jpg",
+    "sha256": "7c1bad1687b53e1490d37e33bd3f68768285bdeaff616982da5622147e272500",
+    "original_sha256": "32b42c9455efdfd6ac02e7ff986275ee31578a3bebb0c47d72642626616d5722",
+    "pixel_sha256": "2572584231461b39f2b33511f1037d74d48b8d7ad254d79cc51084a895b4bc51",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 2127420,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_66.123.3",
+    "object_id": 552462,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/66.123.3_002.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552462",
+    "accession": "66.123.3",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "991a1a26bc17847d",
+    "path": "images/991a1a26bc17847d.jpg",
+    "sha256": "023c550f6aa6c7d78cd9d13bfa89b0abf03fd55d89c327c4bee7592d17a04a9b",
+    "original_sha256": "0d19e45b525e4057064bd71f22cf9feaedc504c0165d1d82e7b5411fc9e139cc",
+    "pixel_sha256": "021726b328ae8effb418c55a42f2051b999fca9b24525b1d84626e6ad9782932",
+    "original_size": [
+      2669,
+      4000
+    ],
+    "size": [
+      854,
+      1280
+    ],
+    "source_bytes": 1731294,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_66.123.3",
+    "object_id": 552462,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/66.123.3_004.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552462",
+    "accession": "66.123.3",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "0437d7de7dbe2bd9",
+    "path": "images/0437d7de7dbe2bd9.jpg",
+    "sha256": "0de38634c33e448a5143a970556d9bf3e1cb52e2263c95cc1e560216f39c5b9e",
+    "original_sha256": "54957998a432ddd87872745de180fa6278f848ce13531438d4125482f11cd411",
+    "pixel_sha256": "a1243352edb959e637850f896b0af0277900f1df295d04c982c637250fb5d5ea",
+    "original_size": [
+      2669,
+      4000
+    ],
+    "size": [
+      854,
+      1280
+    ],
+    "source_bytes": 1728518,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_41.6.4",
+    "object_id": 546112,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/41.6.4_EGDP015861.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546112",
+    "accession": "41.6.4",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "790b1a414d863b9b",
+    "path": "images/790b1a414d863b9b.jpg",
+    "sha256": "f5e2ed047952e877a22f959739caedac7fc5cb4f5d9332b5769934c1925f0b22",
+    "original_sha256": "b0c12a0f3e2fb114bffcf5d6b68a7bb134a983aa479aa1902d705634bb845b81",
+    "pixel_sha256": "a376d0984cc8ca5fced01f4dcf46cd22b922d2676182e36518839b00e32a4004",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1902353,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_41.6.4",
+    "object_id": 546112,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/41.6.4_EGDP015855.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546112",
+    "accession": "41.6.4",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "4d3a8da14355a6f5",
+    "path": "images/4d3a8da14355a6f5.jpg",
+    "sha256": "6634cf57bb5fd47cf57fb04cc243319852115e4041f37aceb75ec2d37abedf07",
+    "original_sha256": "2e653e9ca70480d9eca1f6636d6f4e81d63cbe6a47fe689398a4758156f78fb2",
+    "pixel_sha256": "43ada19ca1db4c2157f08f18dbe2848eeb243219a30e66c9043c2905cb7b3653",
+    "original_size": [
+      2667,
+      4000
+    ],
+    "size": [
+      853,
+      1280
+    ],
+    "source_bytes": 1096536,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_59.26.2",
+    "object_id": 545106,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/59.26.2_01.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545106",
+    "accession": "59.26.2",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "649e539e6f9c4263",
+    "path": "images/649e539e6f9c4263.jpg",
+    "sha256": "d2adc7b411a0dc88ffadeb288044fda31fef3f96f3668a92eb154de866eccebb",
+    "original_sha256": "9600c27da1479326facdf01dda99939b7eb24e9d705523dc2f591870a6cae991",
+    "pixel_sha256": "15df170c3831133e99a6bf4f0c7c2ab697065bb34e45579e47691e1ebf187683",
+    "original_size": [
+      2000,
+      1848
+    ],
+    "size": [
+      1280,
+      1183
+    ],
+    "source_bytes": 438526,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_59.26.2",
+    "object_id": 545106,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/59.26.2_03.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/545106",
+    "accession": "59.26.2",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "d64e585cb2fadc2a",
+    "path": "images/d64e585cb2fadc2a.jpg",
+    "sha256": "6ec38e045543543976c3367be7dd385a0a8aab2727e80227015a4fdb5ef8fb95",
+    "original_sha256": "fa86e9befa4d156e4ae95fc5e9fb8b69c9419f2f9b8ea43486c6d261528d4c93",
+    "pixel_sha256": "fd0bdba9e18faa6638d77dd79cd7aa2fdf4cc8f51042e6f2496e882c6aa9b907",
+    "original_size": [
+      2000,
+      1948
+    ],
+    "size": [
+      1280,
+      1247
+    ],
+    "source_bytes": 453932,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_58.125.4a\u2013c",
+    "object_id": 552857,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-37031-006.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552857",
+    "accession": "58.125.4a\u2013c",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "1d4ac45b0bcdce5e",
+    "path": "images/1d4ac45b0bcdce5e.jpg",
+    "sha256": "ac8598f8044488d0be29d174ec9a91654a0db75eade9a75ccab2619e010c97dd",
+    "original_sha256": "6cac0fa3dedda83a00787f827010c19bf6c77e2fed3a76ff7d1690ccbbc059b5",
+    "pixel_sha256": "9308637a836e645e8ea9df209c3f43821ac306fe4d6dba7a285a20b204652a78",
+    "original_size": [
+      4000,
+      3795
+    ],
+    "size": [
+      1280,
+      1214
+    ],
+    "source_bytes": 1660541,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_58.125.4a\u2013c",
+    "object_id": 552857,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-58_125_4_EGDP029837.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552857",
+    "accession": "58.125.4a\u2013c",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "1b8b9a807cae8a33",
+    "path": "images/1b8b9a807cae8a33.jpg",
+    "sha256": "db2488ba68615491f748ec3412474873a2f3a743505d513a96a98a8eb1a1f60f",
+    "original_sha256": "0138152fb23538bdb83c79ecee4ac398af79bd7f71abb13b8c6df643bee4a55e",
+    "pixel_sha256": "ca07164c68968af53b27c9f2d5bf27e004709b5bbe0d8abcf63f30bb71d1e654",
+    "original_size": [
+      4000,
+      3200
+    ],
+    "size": [
+      1280,
+      1024
+    ],
+    "source_bytes": 1812270,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_548837",
+    "object_id": 548837,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP226086.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548837",
+    "accession": "09.184.693",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "2a389e43dba8edcd",
+    "path": "images/2a389e43dba8edcd.jpg",
+    "sha256": "251bc4a75594bb84cf27295abffb76af179d6ced1032536a4c34f27c0cc9522e",
+    "original_sha256": "89b7b426f5ab8da6c078f83742f43dc756d8a62142d085405fa8d14cb0a9e7ec",
+    "pixel_sha256": "5f1ddca2e907b39e7734fa7b2288cfda6a355a6079d500186278112c2c665b2d",
+    "original_size": [
+      4000,
+      2995
+    ],
+    "size": [
+      1280,
+      958
+    ],
+    "source_bytes": 5528695,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_548837",
+    "object_id": 548837,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP226088.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548837",
+    "accession": "09.184.693",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "ada8fdf431d7c47d",
+    "path": "images/ada8fdf431d7c47d.jpg",
+    "sha256": "cd7104fecfdafd27ff480806eb0615e7f6310ce2d1d9eb527f3f236cb6dcd15a",
+    "original_sha256": "86ff090b0dc1028fc6d0e8aa2d6ff5b9f4077782c3726ead260a96e5027792f8",
+    "pixel_sha256": "4afb14261484da75ebfa91ce9f1eb13102cec12a6836b79bf39f940a0011e746",
+    "original_size": [
+      4000,
+      2995
+    ],
+    "size": [
+      1280,
+      958
+    ],
+    "source_bytes": 5378868,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_32.3.427a, b",
+    "object_id": 555882,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/M6A_311.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/555882",
+    "accession": "32.3.427a, b",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "be3f9851bcf4dbde",
+    "path": "images/be3f9851bcf4dbde.jpg",
+    "sha256": "88ad439b3fc2f01eb8f1f8dfe2b77f0cd02ad7df862faf762dd4ba511eab4e26",
+    "original_sha256": "4bde323c2f58c1fa05261a35790e87e8ba1c79bc9308e718f10a19cf9a86e2a4",
+    "pixel_sha256": "a3bfc6a0500faa39c226fa937a8e2e8cae2a360d7607b9b19b0a1b098a7891ac",
+    "original_size": [
+      2307,
+      1416
+    ],
+    "size": [
+      1280,
+      786
+    ],
+    "source_bytes": 1051656,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_13.182.6",
+    "object_id": 546745,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-17700-002.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546745",
+    "accession": "13.182.6",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "a704d8e46c15d4ee",
+    "path": "images/a704d8e46c15d4ee.jpg",
+    "sha256": "1a68fa0a3aaf38a8d2db08d6222fe780d8cffc73c2a14d7e45d42adfb2acded4",
+    "original_sha256": "6ec6f60d602007ad1d34a4629bc8d7748a29439e9fd543b101ac8283619027ab",
+    "pixel_sha256": "b985763b8384680fa5e8a163b83c469ce54a9da828b6903093b24a02cd0f8786",
+    "original_size": [
+      2901,
+      4000
+    ],
+    "size": [
+      928,
+      1280
+    ],
+    "source_bytes": 1779015,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_13.182.6",
+    "object_id": 546745,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP-17700-003.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/546745",
+    "accession": "13.182.6",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "dccdc02af9b08975",
+    "path": "images/dccdc02af9b08975.jpg",
+    "sha256": "b549fe20d263e42c0d868bcee681d0aee71d90043bb592f568d69f969710f40f",
+    "original_sha256": "b8b9af49ea46b9422de8ee0100041b9789b857d552a7179dbf55609603a05df4",
+    "pixel_sha256": "cba74f6974412940a740ae14f263615898f2bcd991f00533c8a9272fd8b9a875",
+    "original_size": [
+      2901,
+      4000
+    ],
+    "size": [
+      928,
+      1280
+    ],
+    "source_bytes": 1516442,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  },
+  {
+    "artifact_id": "MET_2007.363",
+    "object_id": 566835,
+    "url": "https://images.metmuseum.org/CRDImages/eg/original/DP161797.jpg",
+    "split": "reference",
+    "source_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/566835",
+    "accession": "2007.363",
+    "license": "CC0 / Public Domain",
+    "status": "downloaded",
+    "image_id": "5f06eb7b8de63141",
+    "path": "images/5f06eb7b8de63141.jpg",
+    "sha256": "cb1aa608855a0ffbdbf01f5f146dab2d5b48262d4819170cd0ac07904ca404da",
+    "original_sha256": "4b3177f5ff02c9e6368c462d3618a810e800acadbac40baead17f07062b58020",
+    "pixel_sha256": "aa0bfbd99216786e06131039964efa196ace9cdba927006b1da1bc64f44e3f27",
+    "original_size": [
+      2995,
+      4000
+    ],
+    "size": [
+      958,
+      1280
+    ],
+    "source_bytes": 1597516,
+    "identity_evidence": "Met objectID and accession matched the authoritative catalog. Content review still required."
+  }
+]

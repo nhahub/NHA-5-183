@@ -1,0 +1,5 @@
+{
+  "enabled": false,
+  "reason": "Improved 44/100 to 60/100 on prospective catalog missing-view retrieval. Still below the requested >80% top-1 target, and no rejection rule has been calibrated for this representation.",
+  "scope": "Catalog missing-view holdout; source-correlated photographs and simulated unknowns. Query and near-duplicate references removed. This is not a phone-photo benchmark."
+}

@@ -1,0 +1,11 @@
+{
+  "selected_category_model": "embedding_mlp",
+  "criterion": "Validation object macro F1, with inspection of per-category F1",
+  "validation_object_macro_f1": 0.900178301412665,
+  "test_used_for_selection": false,
+  "cnn_experiment_epoch_cap": 12,
+  "cnn_cap_reason": "Retain an improved from-scratch baseline; the frozen-feature classifier is already substantially stronger on validation and trains much faster on the local CPU.",
+  "encoder_fine_tuned": false,
+  "head_trained": true,
+  "category_scope": ["Coffins", "Documents and Texts", "Statues", "Stelae"]
+}

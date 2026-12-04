@@ -1,0 +1,68 @@
+﻿artifact_id,name,hall,category,source,source_url,model_url,license,date,object_number
+BONN_GV175,Painted Wooden Coffin Lid,sarcophagi,Sarcophagi/Coffins,Egyptian Museum Bonn · Grevenbroich loan,https://doi.org/10.60507/FK2/E64TPM,/models/coffin-gv175/coffin.glb,CC BY-NC 4.0,c. 300–100 BCE,GV 175
+NEFERTITI_REPLICA,Nefertiti — Replica Bust,lobby,Statues,Fraunhofer IGD · CultLab3D,https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/Nefertiti,/models/nefertiti/Nefertiti.glb,CC BY-NC,A modern replica of the ancient portrait,3D replica
+BM_AMUN_RAM,Ram of Amun,sculptures,Statues,British Museum,https://github.com/BritishMuseumDH/amunRam,/models/amunRam/model.glb,CC BY-NC-SA 4.0,,
+BM_AMENHOTEP_HEAD,Colossal Head of Amenhotep III,sculptures,Statues,British Museum,https://github.com/BritishMuseumDH/colossalAmenhotepIII,/models/colossalAmenhotepIII/model.glb,CC BY-NC-SA 4.0,,
+BM_MENTUEMHAT,Mentuemhat with a Stela,sculptures,Statues,British Museum,https://github.com/BritishMuseumDH/mentuemhatStatue,/models/mentuemhatStatue/model.glb,CC BY-NC-SA,,EA1643
+BM_PRUDHOE_LION,Prudhoe Lion — Left Model,sculptures,Statues,British Museum,https://github.com/BritishMuseumDH/prudhoeLionLeft,/models/prudhoeLionLeft/model.glb,CC BY-NC-SA 4.0,,
+BM_RAMESSES_IV,Kneeling Statue of Ramesses IV,sculptures,Statues,British Museum,https://github.com/BritishMuseumDH/ramesesIV,/models/ramesesIV/model.glb,CC BY-NC-SA 4.0,,
+BM_SEKHMET_EA60,Seated Sekhmet,sculptures,Statues,British Museum,https://github.com/BritishMuseumDH/sekhmetEA60,/models/sekhmetEA60/model.glb,CC BY-NC-SA 4.0,,EA60
+BM_ROY,"Roy, High Priest of Amun",sculptures,Statues,British Museum,https://github.com/BritishMuseumDH/statueOfRy,/models/statueOfRy/model.glb,CC BY-NC-SA 4.0,c. 1220 BCE,
+BM_TAWERET,Taweret,sculptures,Statues,British Museum,https://github.com/BritishMuseumDH/tawaretPink,/models/tawaretPink/model.glb,CC BY-NC-SA 4.0,,
+BM_ISIS_HORUS,Isis with Horus,sculptures,Statues,British Museum,https://github.com/BritishMuseumDH/isisHorusAL,/models/isisHorusAL/model.glb,CC BY-NC-SA 4.0,,
+BERLIN_TAIRKAP_OUTER,Ta-ir-kap — Outer Coffin,sarcophagi,Sarcophagi/Coffins,"Egyptian Museum and Papyrus Collection, Berlin · University of Bonn",https://doi.org/10.60507/FK2/5Q848X,/models/tairkap-outer-coffin/model.glb,CC BY-SA 4.0,c. 7th century BCE,ÄM 3
+BERLIN_TAIRKAP_INNER,Ta-ir-kap — Inner Coffin,sarcophagi,Sarcophagi/Coffins,"Egyptian Museum and Papyrus Collection, Berlin · University of Bonn",https://doi.org/10.60507/FK2/I9MDEV,/models/tairkap-inner-coffin/model.glb,CC BY-SA 4.0,c. 7th century BCE,ÄM 4
+EG_PA_001,Papyrus sheet,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/550134,,See source archive,664–332 BCE,14.1.393i
+EG_PA_002,Heqanakht Papyrus Fragments,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545452,,See source archive,ca. 1961–1917 B.C.,22.3.523a–f
+EG_PA_003,Papyrus fragment,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545457,,See source archive,ca. 2030–1640 B.C.,27.3.159
+EG_PA_004,Accounts of workforce salaries,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545455,,See source archive,ca. 1961–1917 B.C.,22.3.527
+EG_PA_005,Heqanakht Letter I,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545445,,See source archive,ca. 1961–1917 B.C.,22.3.516
+EG_PA_006,Heqanakht Letter V,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545449,,See source archive,ca. 1961–1917 B.C.,22.3.520
+EG_PA_007,Papyrus sheet,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/552619,,See source archive,664–332 BCE,14.1.393h.1–.3
+EG_PA_008,Letter written in hieratic script on papyrus,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/544847,,See source archive,ca. 1473–1458 BCE,27.3.560
+EG_PA_009,Heqanakht Account VI,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545450,,See source archive,ca. 1961–1917 B.C.,22.3.521
+EG_PA_010,Fragments of Papyrus,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/553675,,See source archive,656 BCE or later,26.3.199–.200
+EG_PA_011,Papyrus fragment,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/557907,,See source archive,4th century BCE–6th century CE or later,O.C.3556
+EG_PA_012,Heqanahkt Letter II,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545446,,See source archive,ca. 1961–1917 B.C.,22.3.517
+EG_PA_013,Papyrus charm,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/553679,,See source archive,ca. 721–525 BCE,26.3.226
+EG_PA_015,"Heqanakht's account, written over an effaced letter regarding two female servants",papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/551043,,See source archive,ca. 1956–1953 B.C,2018.595.1
+EG_PA_016,Meketre papyrus,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/565440,,See source archive,ca. 1981–1975 B.C.,22.3.526a–p
+EG_PA_017,Papyrus,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/572083,,See source archive,ca. 250 BCE,09.182.54
+EG_PA_018,"Papyrus of Sitnebsekhtu, Heqanakht Letter IV",papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545448,,See source archive,ca. 1961–1917 B.C.,22.3.519
+EG_PA_020,Meketre papyrus,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545453,,See source archive,ca. 1981–1975 B.C.,22.3.524
+EG_PA_021,Papyrus fragment,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/546731,,See source archive,ca. 2030–1640 B.C.,09.180.532
+EG_PA_022,Papyrus inscribed with accounts of beer and bulls,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545454,,See source archive,ca. 1981–1975 B.C.,22.3.525
+EG_PA_023,Two papyrus fragments,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/546510,,See source archive,ca. 1981–1640 B.C.,"09.180.537a, b"
+EG_PA_024,Sheet from the Papyrus of Amenhotep,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/554676,,See source archive,ca. 1427–1386 BCE,30.8.70a
+EG_PA_025,Heqanakht Account VII,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545451,,See source archive,ca. 1961–1917 B.C.,22.3.522
+EG_PA_026,Heqanakht Letter (III) to Merisu,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545447,,See source archive,ca. 1961–1917 B.C.,22.3.518
+EG_PA_027,Book of the Dead of Khamhor,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/590941,,See source archive,664–525 BCE,25.3.212a–g
+EG_PA_028,Funerary Papyrus of Nauny,papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/545191,,See source archive,ca. 1051–1002 BCE,30.3.32
+EG_PA_029,"Religious text of Tanaweruow, daughter of Hartophnakhthes and Tatita",papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/557653,,See source archive,54–68 CE,31.9.7
+EG_PA_030,"Book of the Dead of the Priest of Horus, Imhotep (Imuthes)",papyrus,Papyrus,The Met,https://www.metmuseum.org/art/collection/search/551786,,See source archive,ca. 332–200 BCE,35.9.20a–w
+EG_SL_001,Stela of Rehuerdjersen,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/544348,,See source archive,ca. 1900–1850 B.C.,12.182.1
+EG_SL_002,Stela of Hetepi,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/556609,,See source archive,ca. 1981–1917 B.C.,26.3.351
+EG_SL_003,Stela,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/569270,,See source archive,ca. 1550–1300 BCE,08.205.2c
+EG_SL_005,Stela of the Steward Mentuwoser,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/544320,,See source archive,ca. 1944 B.C.,12.184
+EG_SL_006,Stela of Merneptah,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/556552,,See source archive,ca. 1802–1550 B.C.,04.2.533
+EG_SL_007,Stela of Djehuty,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/554520,,See source archive,ca. 1550–1300 BCE,25.184.2
+EG_SL_008,Stela of Two Brothers,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/556622,,See source archive,ca. 1981–1802 B.C.,35.3.112
+EG_SL_009,Stela of Itubaal and Masutu,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/554792,,See source archive,ca. 1550–1396 BCE,O.C.679
+EG_SL_010,Stela of Khonsu,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/544360,,See source archive,ca. 1802–1650 B.C.,21.2.69
+EG_SL_011,Stela of Reniseneb,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/545503,,See source archive,ca. 1765–1763 B.C.,63.154
+EG_SL_012,"Funerary Stela of the God's-Father, Nesikhonsu",stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/548284,,See source archive,664–525 BCE,25.3.210
+EG_SL_013,Stela of Aafenmut,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/548518,,See source archive,ca. 924–891 BCE,28.3.35
+EG_SL_014,Stela of Inamennayefnebu,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/557155,,See source archive,ca. 825–721 BCE,22.3.32
+EG_SL_016,Stela of Senu,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/544794,,See source archive,ca. 1386–1347 BCE,12.182.39
+EG_SL_018,Donation Stela of Shebitqo,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/544881,,See source archive,ca. 708–705 BCE,65.45
+EG_SL_019,Stela of Nebamun,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/554786,,See source archive,ca. 1479–1396 BCE,90.6.131
+EG_SL_020,Stela of the Overseer of the Treasurers Isi,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/547555,,See source archive,ca. 1981–1550 B.C.,68.14
+EG_SL_021,"Funerary stela of Thutirtis, born of Kerbet (?)",stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/551304,,See source archive,350–300 BCE,13.180.27
+EG_SL_022,Stela of Seankhptah,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/555870,,See source archive,ca. 1887–1840 B.C.,05.4.259
+EG_SL_023,Stela of Ptahmose,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/549236,,See source archive,ca. 1320–1290 BCE,67.3
+EG_SL_024,Stela of Aamtju,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/545595,,See source archive,ca. 1550–1504 BCE,19.3.32
+EG_SL_025,Stela of Horemkhauef,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/544364,,See source archive,ca. 1802–1640 BCE,35.7.55
+EG_SL_026,Stela of Dedu,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/544346,,See source archive,ca. 2000–1952 B.C.,16.10.333
+EG_SL_027,Stela,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/554785,,See source archive,ca. 1550–1525 BCE,90.6.130
+EG_SL_028,Magical Stela with Horus the Child,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/546037,,See source archive,360–343 BCE,50.85
+EG_SL_030,Tomb Stela of Hetepsi,stelae,Stelae,The Met,https://www.metmuseum.org/art/collection/search/552234,,See source archive,ca. 2323–2100 BCE,98.4.6

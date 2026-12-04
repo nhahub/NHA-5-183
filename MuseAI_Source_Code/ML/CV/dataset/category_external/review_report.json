@@ -1,0 +1,39 @@
+{
+  "excluded": [
+    {
+      "source_id": "met:552495",
+      "object_family": "23.6.81",
+      "accession": "23.6.81",
+      "label": "Coffins",
+      "title": "Cartonnage panel",
+      "source_url": "https://www.metmuseum.org/art/collection/search/552495",
+      "api_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/552495",
+      "image_url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-23_6_81_EGDP037369.jpg",
+      "image": "images/met_552495.jpg",
+      "original_sha256": "0098941dadb1244061d6a2827abebe45da48269ac3bc63c8b8556beecff708dd",
+      "sha256": "662f2a5647e7f5d60caa294e623a91d868d69212348f40edd2836d93c2c36f22",
+      "is_public_domain": true,
+      "source": "The Metropolitan Museum of Art",
+      "label_basis": "Museum title and objectName",
+      "human_review": false,
+      "review_status": "pending_visual_review",
+      "download_date": "2026-11-09",
+      "split": "train_supplement",
+      "exclusion_reason": "Conservative exclusion: visually paired cartonnage panel resembles external-test met:552496; shared object origin uncertain."
+    }
+  ],
+  "existing_dhash_flags": 8,
+  "existing_dhash_resolution": "All eight pairs visually depict different objects; low-resolution layout hash collisions.",
+  "review_before_model_predictions": true,
+  "human_expert_review": false,
+  "catalog_scope": "category experiment only; not added to RAG or museum identity catalog",
+  "manifest_sha256": "9485ebf1cf3b53d4fa983ffb10f6d28bcc23ffba82d25f783216a7e70fc7fc38",
+  "counts": {
+    "external_test:Coffins": 10,
+    "train_supplement:Coffins": 9,
+    "external_test:Documents and Texts": 10,
+    "train_supplement:Documents and Texts": 6,
+    "external_test:Stelae": 7,
+    "external_test:Statues": 10
+  }
+}

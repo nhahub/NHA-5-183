@@ -1,0 +1,46 @@
+{
+  "architecture": "ArtifactMetricNet (Mean-Centered L2 Stem -> FeatureChannelGate384 + ResidualBottleneck[384->384->384] + L2Norm)",
+  "parameters": 371424,
+  "training_identities": 2655,
+  "training_seconds": 75.0,
+  "selected": {
+    "validation_correct": 55,
+    "validation_top5": 72,
+    "epoch": 15,
+    "blend": 0.9
+  },
+  "test_used_for_selection": false,
+  "validation_metrics": {
+    "baseline": {
+      "known_images": 100,
+      "top1_correct": 42,
+      "top5_correct": 51,
+      "top1_accuracy": 0.42,
+      "top5_accuracy": 0.51
+    },
+    "selected": {
+      "known_images": 100,
+      "top1_correct": 55,
+      "top5_correct": 72,
+      "top1_accuracy": 0.55,
+      "top5_accuracy": 0.72
+    }
+  },
+  "test_metrics": {
+    "baseline": {
+      "known_images": 100,
+      "top1_correct": 44,
+      "top5_correct": 53,
+      "top1_accuracy": 0.44,
+      "top5_accuracy": 0.53
+    },
+    "selected": {
+      "known_images": 100,
+      "top1_correct": 59,
+      "top5_correct": 73,
+      "top1_accuracy": 0.59,
+      "top5_accuracy": 0.73
+    }
+  },
+  "model_sha256": "9e2f7a54ad13a37fc12171710465627bb01f81e01d8dbcfaa0df747d10447610"
+}

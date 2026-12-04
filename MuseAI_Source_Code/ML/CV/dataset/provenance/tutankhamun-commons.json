@@ -1,0 +1,2664 @@
+{
+  "retrieved_on": "2026-10-01",
+  "photographs": [
+    {
+      "artifact_id": "GEM_TUT_MASK",
+      "provider": "wikimedia_commons",
+      "source_image": "File:Mask of Tutankhamun 2003-12-07.jpg",
+      "commons_page_id": 7611771,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mask_of_Tutankhamun_2003-12-07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mask_of_Tutankhamun_2003-12-07.jpg/1280px-Mask_of_Tutankhamun_2003-12-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Mask_of_Tutankhamun_2003-12-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Tuthankamun's famous burial mask, on display in the Egyptian Museum in Cairo.",
+      "capture_group": "photographer:Bjorn-Christian-Torrissen",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "creator": "Bjørn Christian Tørrissen",
+      "credit": "Own work by uploader, http://bjornfree.com/galleries.html",
+      "source_date": "2003-12-07",
+      "split": "reference",
+      "image_id": "52afe9686c721bce",
+      "image": "../images/tutankhamun/52afe9686c721bce.jpg",
+      "original_sha256": "c647d9d6eae9033b4de18947bf4eb291b99bd39c1756b6217df450d9e04c8207",
+      "sha256": "25307e8c3c6837be589abba433397f86d19aec7da93e1ae9d5d66e4945719468",
+      "pixel_sha256": "b909fc0c1c90f1f44e1a5c2cb0f7db1848bcfecf7c40bad00575418b215868b5",
+      "original_width": 1280,
+      "original_height": 1849,
+      "width": 886,
+      "height": 1280,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons description identifies Tutankhamun's original funerary mask; visual form agrees with the GEM 8 record."
+    },
+    {
+      "artifact_id": "GEM_TUT_MASK",
+      "provider": "wikimedia_commons",
+      "source_image": "File:CairoEgMuseumTaaMask.jpg",
+      "commons_page_id": 22677120,
+      "source_url": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMask.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/CairoEgMuseumTaaMask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/CairoEgMuseumTaaMask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Mask of Tutankhamun, Egyptian Museum, Cairo, Egypt",
+      "capture_group": "photographer:Roland-Unger",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "creator": "Roland Unger",
+      "credit": "Own work",
+      "source_date": "1997-09",
+      "split": "reference",
+      "image_id": "fa5d57c6425bf679",
+      "image": "../images/tutankhamun/fa5d57c6425bf679.jpg",
+      "original_sha256": "51d850a5567dccc7694ba8761a89b34b739d83b3cd55f9cfcb1dcaaa84643dd9",
+      "sha256": "7624875c0cc183812e4fbba3f4469f0c781c2b0f8385f579a7a566cbca78cfb5",
+      "pixel_sha256": "2b34892da4d54c312e36ca44033db6862d5cbe18cacdb0a47c3b637144d141f8",
+      "original_width": 530,
+      "original_height": 800,
+      "width": 530,
+      "height": 800,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons description identifies Tutankhamun's original funerary mask; visual form agrees with the GEM 8 record."
+    },
+    {
+      "artifact_id": "GEM_TUT_MASK",
+      "provider": "wikimedia_commons",
+      "source_image": "File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+      "commons_page_id": 48168958,
+      "source_url": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg/1280px-CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Since January 1, 2016 it is possible again to take photographs in the Egyptian Museum in Cairo. The funerary mask of Tutankhamun is certainly the most demanded exhibit.",
+      "capture_group": "photographer:Roland-Unger",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator": "Roland Unger",
+      "credit": "Own work",
+      "source_date": "2016-01-01",
+      "split": "reference",
+      "image_id": "4f5f322a22d97a5c",
+      "image": "../images/tutankhamun/4f5f322a22d97a5c.jpg",
+      "original_sha256": "5a1a472345552e6a4e49001542343990770d97f91cae6afa828050fcdf1d534f",
+      "sha256": "247416a3da0bd7b6092b9fd8446adcfd6359f613e1b9aefd110d7282fa43c36d",
+      "pixel_sha256": "749b1963b436cad383704e8c9b45fa0bc9cb57684ae89768b1fc83f91ee594cd",
+      "original_width": 1280,
+      "original_height": 1600,
+      "width": 1024,
+      "height": 1280,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons description identifies Tutankhamun's original funerary mask; visual form agrees with the GEM 8 record.",
+      "license_note": "Retain the author's explicit CC BY-SA 3.0 release on the file page. API public-domain summary is inconsistent with this modern photograph."
+    },
+    {
+      "artifact_id": "GEM_TUT_MASK",
+      "provider": "wikimedia_commons",
+      "source_image": "File:Tutankamón lateral qwelk.jpg",
+      "commons_page_id": 2586394,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tutankam%C3%B3n_lateral_qwelk.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Tutankam%C3%B3n_lateral_qwelk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Tutankam%C3%B3n_lateral_qwelk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Vista lateral de la máscara funeraria de Tutankamon. Museo de el Cairo.",
+      "capture_group": "photographer:qwelk",
+      "kind": "camera_photo",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "creator": "qwelk",
+      "credit": "Own work",
+      "source_date": "2003-09-28",
+      "split": "reference",
+      "image_id": "9926250cb7c148f2",
+      "image": "../images/tutankhamun/9926250cb7c148f2.jpg",
+      "original_sha256": "90f7a0a125d5c78f5664f81285e7ec245955853e7d0f5be060ffbf9f53fa18bf",
+      "sha256": "f353f83c9112e9003c01a0cd289de8f15f1d2f215647cbf6df998a40200802d0",
+      "pixel_sha256": "6516d047c242f2e13682ff637467754f1322a3ccbed5b4f78803ddd5cb2c5178",
+      "original_width": 1024,
+      "original_height": 1270,
+      "width": 1024,
+      "height": 1270,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons description identifies Tutankhamun's original funerary mask; visual form agrees with the GEM 8 record."
+    },
+    {
+      "artifact_id": "GEM_TUT_MASK",
+      "provider": "wikimedia_commons",
+      "source_image": "File:Tutankamón qwelk.jpg",
+      "commons_page_id": 2586299,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tutankam%C3%B3n_qwelk.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tutankam%C3%B3n_qwelk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tutankam%C3%B3n_qwelk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Parte posterior de la máscara funeraria de Tutankamón.",
+      "capture_group": "photographer:qwelk",
+      "kind": "camera_photo",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "creator": "qwelk",
+      "credit": "Own work",
+      "source_date": "2003-09-28",
+      "split": "reference",
+      "image_id": "a57dce088f559875",
+      "image": "../images/tutankhamun/a57dce088f559875.jpg",
+      "original_sha256": "ff3bcbc8997fea717b2109cbc53a8ee8b9f518c5be1ed6b199c6c43bdd0e67fc",
+      "sha256": "568d8cce4c1464da79f0647b8ae06a6feaa93be90269658c58306dd53a5f6995",
+      "pixel_sha256": "1499e89cb75f99bc28fa6681e10e56f0c7fb13511f6defff7cc780e50176c2c0",
+      "original_width": 866,
+      "original_height": 1162,
+      "width": 866,
+      "height": 1162,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons description identifies Tutankhamun's original funerary mask; visual form agrees with the GEM 8 record."
+    },
+    {
+      "artifact_id": "GEM_TUT_MASK",
+      "provider": "wikimedia_commons",
+      "source_image": "File:The famous Tutankhamun Mask front.jpg",
+      "commons_page_id": 122740042,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_famous_Tutankhamun_Mask_front.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/The_famous_Tutankhamun_Mask_front.jpg/1280px-The_famous_Tutankhamun_Mask_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/The_famous_Tutankhamun_Mask_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "The famous Tutankhamun Mask front",
+      "capture_group": "photographer:Tarekheikal",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Tarekheikal",
+      "credit": "Own work",
+      "source_date": "2015-12-23 13:36:18",
+      "split": "reference",
+      "image_id": "2e8ef00f338a7301",
+      "image": "../images/tutankhamun/2e8ef00f338a7301.jpg",
+      "original_sha256": "f48b2d213e70fb7d9a3610e9238601d17fed9dcfa09d02131982c3f92fc32f37",
+      "sha256": "3deb6625f8e8d99915d087c04a86b142a882c7aad35573e8ec667dcde9af5dcb",
+      "pixel_sha256": "1e43adf1587c4d8454811dadb6e78e9d772259ae45d5cf3c85cb9c37ad42b0fd",
+      "original_width": 1280,
+      "original_height": 1931,
+      "width": 848,
+      "height": 1280,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons description identifies Tutankhamun's original funerary mask; visual form agrees with the GEM 8 record."
+    },
+    {
+      "artifact_id": "GEM_TUT_MASK",
+      "provider": "wikimedia_commons",
+      "source_image": "File:The famous Tutankhamun Mask from back.jpg",
+      "commons_page_id": 122740040,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_famous_Tutankhamun_Mask_from_back.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_famous_Tutankhamun_Mask_from_back.jpg/1280px-The_famous_Tutankhamun_Mask_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_famous_Tutankhamun_Mask_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "The famous Tutankhamun Mask from back",
+      "capture_group": "photographer:Tarekheikal",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Tarekheikal",
+      "credit": "Own work",
+      "source_date": "2015-12-23 13:29:49",
+      "split": "reference",
+      "image_id": "bdd12cfbf9746c39",
+      "image": "../images/tutankhamun/bdd12cfbf9746c39.jpg",
+      "original_sha256": "8ff35200a1e42255d49244204f1ce1a438e6013bc26c72b107d373120bbefdea",
+      "sha256": "f4634a5aa6ba8a9ca9d57853c38c2ec2dac329697a4b4ca50e581be92c4e58d5",
+      "pixel_sha256": "cea87f379b95c7b0c0d008e75cd17ba206b796d19769a8490515098a496f01e2",
+      "original_width": 1280,
+      "original_height": 1920,
+      "width": 853,
+      "height": 1280,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons description identifies Tutankhamun's original funerary mask; visual form agrees with the GEM 8 record."
+    },
+    {
+      "artifact_id": "GEM_TUT_MASK",
+      "provider": "wikimedia_commons",
+      "source_image": "File:King Tut Burial Mask (23785641449).jpg",
+      "commons_page_id": 82924893,
+      "source_url": "https://commons.wikimedia.org/wiki/File:King_Tut_Burial_Mask_(23785641449).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/King_Tut_Burial_Mask_%2823785641449%29.jpg/1280px-King_Tut_Burial_Mask_%2823785641449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/King_Tut_Burial_Mask_%2823785641449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "The famous burial mask of King Tutankhamun on display at the Egyptian Museum in Cairo, Egypt. The 24 pound (11 kilogram) mask is made of gold, glass, and precious stones. The nemes headdress features a vulture, symbolizing sovereignty over Upper Egypt, and a cobra, symbolizing sovereignty over Lower Egypt.",
+      "capture_group": "photographer:Mark-Fischer",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "creator": "Mark Fischer",
+      "credit": "King Tut Burial Mask",
+      "source_date": "2016-01-01 13:38",
+      "split": "test",
+      "image_id": "9cc5880fa1bc27cb",
+      "image": "../images/tutankhamun/9cc5880fa1bc27cb.jpg",
+      "original_sha256": "7f18fee39f77513ee3cba1ba675b765d0bfd10023a159cc7a49e415864fe1ba5",
+      "sha256": "6c6876fad89cb61aa1fe235025455f0bf294cbe5781aa16cd377ed6682342331",
+      "pixel_sha256": "9720a6ad965b19a48d2b67bfe3580691dcb9d5aaeb60f94aeee225db3c075d53",
+      "original_width": 1280,
+      "original_height": 853,
+      "width": 1280,
+      "height": 853,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "held_out_photographer_before_first_evaluation",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons description identifies Tutankhamun's original funerary mask; visual form agrees with the GEM 8 record."
+    },
+    {
+      "artifact_id": "GEM_TUT_MASK",
+      "provider": "wikimedia_commons",
+      "source_image": "File:Golden mask of Tutankhamun.jpg",
+      "commons_page_id": 188815439,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_mask_of_Tutankhamun.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Golden_mask_of_Tutankhamun.jpg/1280px-Golden_mask_of_Tutankhamun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Golden_mask_of_Tutankhamun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Death mask of Tutankamun",
+      "capture_group": "photographer:Thomas-Clouet",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Thomas Clouet",
+      "credit": "Own work",
+      "source_date": "2026-04-06 12:31:44",
+      "split": "test",
+      "image_id": "257533d57e55b8cc",
+      "image": "../images/tutankhamun/257533d57e55b8cc.jpg",
+      "original_sha256": "87a4e04e554f4dbf0078e9f9a52faab2c42c6461318d5f07cc0738630ae484a2",
+      "sha256": "0764e2b2eb803a07072a6e8b3349fcc9f1f29fb5a45a7457d55f90f234a8544c",
+      "pixel_sha256": "32ee22b3fdec25c7d1be39d3e41e0076293db02bc11c0dd88f8ffd6bd3679337",
+      "original_width": 1280,
+      "original_height": 1706,
+      "width": 960,
+      "height": 1280,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "held_out_photographer_before_first_evaluation",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons description identifies Tutankhamun's original funerary mask; visual form agrees with the GEM 8 record."
+    },
+    {
+      "artifact_id": "GEM_TUT_MASK",
+      "provider": "wikimedia_commons",
+      "source_image": "File:Tutanchamon (js) 1.jpg",
+      "commons_page_id": 3192321,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tutanchamon_(js)_1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Tutanchamon_%28js%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Tutanchamon_%28js%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Tutankhamun",
+      "capture_group": "photographer:Jerzy-Strzelecki",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "creator": "Jerzy Strzelecki",
+      "credit": "Own work",
+      "source_date": "",
+      "split": "test",
+      "image_id": "fc72c59126779398",
+      "image": "../images/tutankhamun/fc72c59126779398.jpg",
+      "original_sha256": "e7b860b3d938964feb24d8509996f1b03b18ce799c158b37f65a6a9f200ec9e7",
+      "sha256": "bb2cf4ea89da6c82b593d24672f6de5a8118016d686eb61977b41ac8eea866d9",
+      "pixel_sha256": "312d4b4089d840313d77be0a2f0120f08534c27fba0554aa21e0d6b0a187bbd8",
+      "original_width": 768,
+      "original_height": 1182,
+      "width": 768,
+      "height": 1182,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "held_out_photographer_before_first_evaluation",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons description identifies Tutankhamun's original funerary mask; visual form agrees with the GEM 8 record."
+    },
+    {
+      "artifact_id": "GEM_TUT_THRONE",
+      "provider": "wikimedia_commons",
+      "source_image": "File:GD-EG-Caire-Musée159.JPG",
+      "commons_page_id": 505795,
+      "source_url": "https://commons.wikimedia.org/wiki/File:GD-EG-Caire-Mus%C3%A9e159.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/GD-EG-Caire-Mus%C3%A9e159.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/GD-EG-Caire-Mus%C3%A9e159.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Tutankhamun's throne, Egyptian Museum, Cairo.",
+      "capture_group": "photographer:Gerard-Ducher",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "creator": "Gérard Ducher (Néfermaât)",
+      "credit": "Own photograph",
+      "source_date": "2004-05-05",
+      "split": "reference",
+      "image_id": "47472c1d14a84c33",
+      "image": "../images/tutankhamun/47472c1d14a84c33.jpg",
+      "original_sha256": "ed32719c57dfe585d0f8c2e2ce117c3942fde757d509455e15684c3c3e85ce66",
+      "sha256": "5a73ec8e4130b6ddae4f637019759b2075c81539f9e397e36761c9df3226ec46",
+      "pixel_sha256": "1db367016b803ef4347d74ac4c05c6d1ce23c25f797cc0bc6297caf4079672c6",
+      "original_width": 1200,
+      "original_height": 1600,
+      "width": 960,
+      "height": 1280,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons original-throne category and Egyptian Museum photograph; visual form agrees with GEM 4573.",
+      "manual_attribution_source_url": "https://commons.wikimedia.org/wiki/File:GD-EG-Caire-Mus%C3%A9e159.JPG",
+      "metadata_correction_note": "The Commons file page credits the personal photograph to Gérard Ducher (Néfermaât); its EXIF records 2004-05-05. These manually verified fields fill missing structured API attribution. Checked 2026-10-08; image bytes and license unchanged."
+    },
+    {
+      "artifact_id": "GEM_TUT_THRONE",
+      "provider": "wikimedia_commons",
+      "source_image": "File:Ägyptisches Museum Kairo 2019-11-09 Tutanchamun Grabschatz 01.jpg",
+      "commons_page_id": 88967118,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg/1280px-%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Egyptian Museum, Cairo: Gilded throne of the ancient Egyptian king Tutankhamun, wood, gold, glass, carnelian, from the tomb treasure of Tutankhamun (KV62), New Kingdom, 18th dynasty, ca. 1336-1327 BC",
+      "capture_group": "photographer:Djehouty",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Djehouty",
+      "credit": "Own work",
+      "source_date": "2019-11-09",
+      "split": "reference",
+      "image_id": "fa448e6e469649e1",
+      "image": "../images/tutankhamun/fa448e6e469649e1.jpg",
+      "original_sha256": "87b0a3456a19945d010487a5ef0e62cb2e5051e6e3c3f0655d17e430631c0684",
+      "sha256": "b221595b29e79bd3da4adf94214b5e01eaaad558fae33f9c2a64c62f5e9a4790",
+      "pixel_sha256": "48aa4f7dfe4e0ea36d3c98b9ba12fb6c264b22c84f54c73844e1114acf435a5c",
+      "original_width": 1280,
+      "original_height": 909,
+      "width": 1280,
+      "height": 909,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons original-throne category and Egyptian Museum photograph; visual form agrees with GEM 4573."
+    },
+    {
+      "artifact_id": "GEM_TUT_THRONE",
+      "provider": "wikimedia_commons",
+      "source_image": "File:By ovedc - Egyptian Museum (Cairo) - 277.jpg",
+      "commons_page_id": 63444965,
+      "source_url": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Egyptian_Museum_(Cairo)_-_277.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg/1280px-By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Egyptian Museum (Cairo)",
+      "capture_group": "photographer:Ovedc",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Ovedc",
+      "credit": "Own work",
+      "source_date": "2017-10-12 12:36:41",
+      "split": "reference",
+      "image_id": "296e19f234576148",
+      "image": "../images/tutankhamun/296e19f234576148.jpg",
+      "original_sha256": "f238038756eebda005cf49f2bafa27aaff6bc9dbba23484bff5836d1468af04f",
+      "sha256": "084884744a2081fa01a310ded8189384166b85e6aa833a9479e5458c2405d3be",
+      "pixel_sha256": "718bb72d9442082f3899808c6fecdc957101d0c9fd27ee89900ea6acc6ee26f7",
+      "original_width": 1280,
+      "original_height": 2276,
+      "width": 720,
+      "height": 1280,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons original-throne category and Egyptian Museum photograph; visual form agrees with GEM 4573."
+    },
+    {
+      "artifact_id": "GEM_TUT_THRONE",
+      "provider": "wikimedia_commons",
+      "source_image": "File:Egyptian Museum 000 (37).jpg",
+      "commons_page_id": 51878664,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Egyptian_Museum_000_(37).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Egyptian_Museum_000_%2837%29.jpg/1280px-Egyptian_Museum_000_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Egyptian_Museum_000_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Egyptian Museum in Cairo, Egypt.)",
+      "capture_group": "photographer:La-Rosa",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "لا روسا",
+      "credit": "Own work",
+      "source_date": "2015-12-23 14:10:56",
+      "split": "reference",
+      "image_id": "3f45a8cfab33ea71",
+      "image": "../images/tutankhamun/3f45a8cfab33ea71.jpg",
+      "original_sha256": "1ed2562c06d71f453ae62113a327fe287f3fb71134fd86130a94f1a7f6766595",
+      "sha256": "8b68d12b3e6243472679691d1125abef98a56114923a8faa19c2001dba26b680",
+      "pixel_sha256": "6be7ea6e9aa35dd812ccbc6f6f74aded4bac2d00c03932e318a4dd6b9510bba0",
+      "original_width": 1280,
+      "original_height": 1670,
+      "width": 981,
+      "height": 1280,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "reference_only",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons original-throne category and Egyptian Museum photograph; visual form agrees with GEM 4573."
+    },
+    {
+      "artifact_id": "GEM_TUT_THRONE",
+      "provider": "wikimedia_commons",
+      "source_image": "File:Egyptian museum inside (February, 2017) 6.jpg",
+      "commons_page_id": 62852370,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Egyptian_museum_inside_(February,_2017)_6.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Egyptian_museum_inside_%28February%2C_2017%29_6.jpg/1280px-Egyptian_museum_inside_%28February%2C_2017%29_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Egyptian_museum_inside_%28February%2C_2017%29_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "This is a photo of a monument in Egypt identified by the ID",
+      "capture_group": "photographer:Visem",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator": "Visem",
+      "credit": "Own work",
+      "source_date": "2017-02-06 10:45:32",
+      "split": "test",
+      "image_id": "1809de4618bd487b",
+      "image": "../images/tutankhamun/1809de4618bd487b.jpg",
+      "original_sha256": "3efeee351136aeadecba6caeb378ef3cfa8d3d734ac11a074b5d8df92d38a5f6",
+      "sha256": "9f738363cd9d6445857a355728775e74d5c0c665830a33b293aad295a06a85ea",
+      "pixel_sha256": "6fdb4bd72e667ae0224f432baf98c58270964531773a4536bc020ddd39286276",
+      "original_width": 1280,
+      "original_height": 1707,
+      "width": 960,
+      "height": 1280,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "held_out_photographer_before_first_evaluation",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons original-throne category and Egyptian Museum photograph; visual form agrees with GEM 4573."
+    },
+    {
+      "artifact_id": "GEM_TUT_THRONE",
+      "provider": "wikimedia_commons",
+      "source_image": "File:Tutanchamon (js) 3.jpg",
+      "commons_page_id": 3192324,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tutanchamon_(js)_3.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tutanchamon_%28js%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tutanchamon_%28js%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "Tutankhamun",
+      "capture_group": "photographer:Jerzy-Strzelecki",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "creator": "Jerzy Strzelecki",
+      "credit": "Own work",
+      "source_date": "",
+      "split": "test",
+      "image_id": "e8c470087d817577",
+      "image": "../images/tutankhamun/e8c470087d817577.jpg",
+      "original_sha256": "ad42cd938bd9381a1e14a0be84ae82bd3c9e1bd45c8d5344dc53521628ed4270",
+      "sha256": "b1aaebb2b164d14d724f297d4f51b8788a9dcd756753591bc48e75f30ffff818",
+      "pixel_sha256": "58432a08de5579c8b7b6f031ddfc40c423fb2f8499eca3a1f00f861a69bbe4ec",
+      "original_width": 1000,
+      "original_height": 937,
+      "width": 1000,
+      "height": 937,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "held_out_photographer_before_first_evaluation",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons original-throne category and Egyptian Museum photograph; visual form agrees with GEM 4573."
+    },
+    {
+      "artifact_id": null,
+      "provider": "wikimedia_commons",
+      "source_image": "File:Mask of Amenemope1.jpg",
+      "commons_page_id": 4623873,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mask_of_Amenemope1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mask_of_Amenemope1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mask_of_Amenemope1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "A Grave mask of pharaoh Amenemope of the 21st Dynasty of Egypt now in the Cairo Museum. His burial and grave goods were found within a chamber of the intact tomb of Psusennes I at Tanis, Lower Egypt.",
+      "capture_group": "photographer:John-Campana",
+      "kind": "camera_photo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "creator": "tutincommon (John Campana)",
+      "credit": "https://www.flickr.com/photos/10647023@N04/1244426858/in/pool-443927@N22",
+      "source_date": "2003-12-31",
+      "split": "test",
+      "image_id": "56134d2f554583dc",
+      "image": "../images/tutankhamun/56134d2f554583dc.jpg",
+      "original_sha256": "5eeffe7e91b08153c21fa3151f674f1e1af4622e3c7329ac043c80dfe58fa1cf",
+      "sha256": "ff0bb958b4e4fe11c53b3319e4148d80cecf02adfb80297baf8b215f806e94af",
+      "pixel_sha256": "1ac9c6013aa5d4368c79721ae947ebfe87c4c5ff2b9cc9405a24b00257db284f",
+      "original_width": 1280,
+      "original_height": 960,
+      "width": 1280,
+      "height": 960,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "held_out_photographer_before_first_evaluation",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons identifies another king's mask, not in the visual catalog. Reserved as a hard unknown."
+    },
+    {
+      "artifact_id": null,
+      "provider": "wikimedia_commons",
+      "source_image": "File:Funerary mask of Psusennes I (2012).jpg",
+      "commons_page_id": 24832443,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Funerary_mask_of_Psusennes_I_(2012).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Funerary_mask_of_Psusennes_I_%282012%29.jpg/1280px-Funerary_mask_of_Psusennes_I_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Funerary_mask_of_Psusennes_I_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_description": "The funerary mask of king Psusennes I on temporary display at the king Tut exhibit in the Pacific Science Center in Seattle, Washington State, USA. He ruled Lower Egypt for more than 40 years during the 11th century BCE and his tomb was discovered intact at Tanis, Egypt, in 1940.",
+      "capture_group": "photographer:geraldford",
+      "kind": "camera_photo",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "creator": "geraldford",
+      "credit": "https://www.flickr.com/photos/geraldford/7175233051/in/photostream/",
+      "source_date": "2012-06-10",
+      "split": "test",
+      "image_id": "c49029d02058eebd",
+      "image": "../images/tutankhamun/c49029d02058eebd.jpg",
+      "original_sha256": "b6fc6b4deda4f5afea7a2b4e55b4bfb29578310388f8205b2f31050a22575246",
+      "sha256": "8665360d950bf1295790b239638b266c16d0a389e2dfc4deddca77bb822378b6",
+      "pixel_sha256": "bb01bbb515f62263596d7555f32ac0ccc49a46b826198b6d9391768ed091b3af",
+      "original_width": 1280,
+      "original_height": 1864,
+      "width": 879,
+      "height": 1280,
+      "modifications": "Commons thumbnail where available; EXIF orientation; RGB; longest edge <=1280; JPEG quality 92. No content synthesis.",
+      "review_status": "approved",
+      "reviewer": "Codex-assisted source and image review; not human sign-off",
+      "evaluation_use": "held_out_photographer_before_first_evaluation",
+      "retrieved_on": "2026-10-01",
+      "review_reason": "Commons file description and license checked; downloaded image inspected in contact sheet. Known replicas and derived duplicates excluded. Automated assistant review, not human sign-off.",
+      "identity_evidence": "Commons identifies another king's mask, not in the visual catalog. Reserved as a hard unknown."
+    }
+  ],
+  "api_responses": {
+    "52afe9686c721bce": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "7611771": {
+            "pageid": 7611771,
+            "ns": 6,
+            "title": "File:Mask of Tutankhamun 2003-12-07.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 797754,
+                "width": 1339,
+                "height": 1934,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mask_of_Tutankhamun_2003-12-07.jpg/1280px-Mask_of_Tutankhamun_2003-12-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 1849,
+                "responsiveUrls": {
+                  "2": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Mask_of_Tutankhamun_2003-12-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mask_of_Tutankhamun_2003-12-07.jpg/1280px-Mask_of_Tutankhamun_2003-12-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1849,
+                  "srcset": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Mask_of_Tutankhamun_2003-12-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Mask_of_Tutankhamun_2003-12-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mask_of_Tutankhamun_2003-12-07.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=7611771",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2009-08-20 21:05:05",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Mask of Tutankhamun 2003-12-07",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Funerary mask of Tutankhamun|GFDL|License migration redundant|Self-published work|Images with extracted images|December 2003 in Egypt|Files with coordinates missing SDC location of creation|Usekh collars in art|Egyptian Museum in 2003",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "GPSLatitude": {
+                    "value": "30.048056",
+                    "source": "commons-desc-page"
+                  },
+                  "GPSLongitude": {
+                    "value": "31.233889",
+                    "source": "commons-desc-page"
+                  },
+                  "GPSMapDatum": {
+                    "value": "WGS-84",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "Tuthankamun's famous burial mask, on display in the Egyptian Museum in Cairo.",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2003-12-07",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "Own work by uploader, <a rel=\"nofollow\" class=\"external free\" href=\"http://bjornfree.com/galleries.html\">http://bjornfree.com/galleries.html</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a href=\"//commons.wikimedia.org/wiki/User:Uspn\" title=\"User:Uspn\">Bjørn Christian Tørrissen</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 3.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 3.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-3.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "fa5d57c6425bf679": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "22677120": {
+            "pageid": 22677120,
+            "ns": 6,
+            "title": "File:CairoEgMuseumTaaMask.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 150967,
+                "width": 530,
+                "height": 800,
+                "thumburl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/CairoEgMuseumTaaMask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "thumbwidth": 1280,
+                "thumbheight": 1932,
+                "thumbattribs": {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/CairoEgMuseumTaaMask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1932
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/CairoEgMuseumTaaMask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMask.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=22677120",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2012-11-13 23:49:07",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "CairoEgMuseumTaaMask",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Funerary mask of Tutankhamun|GFDL|Cairo in the 1990s|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|Self-published work|Images by Roland Unger|Files from Wikivoyage Shared",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "Mask of Tutankhamun, Egyptian Museum, Cairo, Egypt",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "1997-09",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a href=\"//commons.wikimedia.org/wiki/User:RolandUnger\" title=\"User:RolandUnger\">Roland Unger</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 3.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 3.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Attribution": {
+                    "value": "<a href=\"//commons.wikimedia.org/wiki/User:RolandUnger\" title=\"User:RolandUnger\">Roland Unger</a>",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-3.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "4f5f322a22d97a5c": {
+      "continue": {
+        "iistart": "2016-04-13T15:27:44Z",
+        "continue": "||"
+      },
+      "query": {
+        "pages": {
+          "48168958": {
+            "pageid": 48168958,
+            "ns": 6,
+            "title": "File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 1362621,
+                "width": 1600,
+                "height": 2000,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg/1280px-CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 1600,
+                "responsiveUrls": {
+                  "2": "https://upload.wikimedia.org/wikipedia/commons/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg/1280px-CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1600,
+                  "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=48168958",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2019-03-15 21:46:14",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "CairoEgMuseumTaaMaskMostlyPhotographed",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Funerary mask of Tutankhamun|GFDL|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|2016 in Egypt|Ancient Egyptian race controversy|Self-published work|Images by Roland Unger|PD US expired",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "Since January 1, 2016 it is possible again to take photographs in the Egyptian Museum in Cairo. The funerary mask of Tutankhamun is certainly the most demanded exhibit.",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2016-01-01",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a href=\"//commons.wikimedia.org/wiki/User:RolandUnger\" title=\"User:RolandUnger\">Roland Unger</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "Public domain",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Public domain",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "false",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Copyrighted": {
+                    "value": "False",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "pd",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "9926250cb7c148f2": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "2586394": {
+            "pageid": 2586394,
+            "ns": 6,
+            "title": "File:Tutankamón lateral qwelk.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 964483,
+                "width": 1024,
+                "height": 1270,
+                "thumburl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Tutankam%C3%B3n_lateral_qwelk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "thumbwidth": 1280,
+                "thumbheight": 1588,
+                "thumbattribs": {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Tutankam%C3%B3n_lateral_qwelk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1588
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Tutankam%C3%B3n_lateral_qwelk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tutankam%C3%B3n_lateral_qwelk.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=2586394",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2007-08-19 13:33:49",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Tutankamón lateral qwelk",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Funerary mask of Tutankhamun|Nemes headcloth|Self-published work|PD-self",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "Vista lateral de la máscara funeraria de Tutankamon. Museo de el Cairo.",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2003-09-28",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "qwelk",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "Public domain",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Public domain",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "false",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Copyrighted": {
+                    "value": "False",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "pd",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "a57dce088f559875": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "2586299": {
+            "pageid": 2586299,
+            "ns": 6,
+            "title": "File:Tutankamón qwelk.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 700374,
+                "width": 866,
+                "height": 1162,
+                "thumburl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tutankam%C3%B3n_qwelk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "thumbwidth": 1280,
+                "thumbheight": 1718,
+                "thumbattribs": {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tutankam%C3%B3n_qwelk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1718
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tutankam%C3%B3n_qwelk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tutankam%C3%B3n_qwelk.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=2586299",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2007-08-19 13:18:26",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Tutankamón qwelk",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Funerary mask of Tutankhamun|Self-published work|PD-self|Hieroglyphs on metal",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "Parte posterior de la máscara funeraria de Tutankamón.",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2003-09-28",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "qwelk",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "Public domain",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Public domain",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "false",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Copyrighted": {
+                    "value": "False",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "pd",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "2e8ef00f338a7301": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "122740042": {
+            "pageid": 122740042,
+            "ns": 6,
+            "title": "File:The famous Tutankhamun Mask front.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 3609011,
+                "width": 3221,
+                "height": 4860,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/The_famous_Tutankhamun_Mask_front.jpg/1280px-The_famous_Tutankhamun_Mask_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 1931,
+                "responsiveUrls": {
+                  "2": "https://upload.wikimedia.org/wikipedia/commons/9/9c/The_famous_Tutankhamun_Mask_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/The_famous_Tutankhamun_Mask_front.jpg/1280px-The_famous_Tutankhamun_Mask_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1931,
+                  "srcset": "https://upload.wikimedia.org/wikipedia/commons/9/9c/The_famous_Tutankhamun_Mask_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/The_famous_Tutankhamun_Mask_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_famous_Tutankhamun_Mask_front.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=122740042",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2022-09-06 21:30:18",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "The famous Tutankhamun Mask front",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Funerary mask of Tutankhamun|Self-published work|Uploaded via Campaign:wlm-eg|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Images from Wiki Loves Monuments 2022|Images from Wiki Loves Monuments 2022 in Egypt|Egyptian Museum in 2015",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "The famous Tutankhamun Mask front",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2015-12-23 13:36:18",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a href=\"//commons.wikimedia.org/wiki/User:Tarekheikal\" title=\"User:Tarekheikal\">Tarekheikal</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 4.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-4.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "bdd12cfbf9746c39": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "122740040": {
+            "pageid": 122740040,
+            "ns": 6,
+            "title": "File:The famous Tutankhamun Mask from back.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 4340722,
+                "width": 3441,
+                "height": 5161,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_famous_Tutankhamun_Mask_from_back.jpg/1280px-The_famous_Tutankhamun_Mask_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 1920,
+                "responsiveUrls": {
+                  "2": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_famous_Tutankhamun_Mask_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_famous_Tutankhamun_Mask_from_back.jpg/1280px-The_famous_Tutankhamun_Mask_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1920,
+                  "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_famous_Tutankhamun_Mask_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_famous_Tutankhamun_Mask_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_famous_Tutankhamun_Mask_from_back.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=122740040",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2022-09-06 21:30:17",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "The famous Tutankhamun Mask from back",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Funerary mask of Tutankhamun|Self-published work|Uploaded via Campaign:wlm-eg|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Images from Wiki Loves Monuments 2022|Images from Wiki Loves Monuments 2022 in Egypt|Egyptian Museum in 2015",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "The famous Tutankhamun Mask from back",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2015-12-23 13:29:49",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a href=\"//commons.wikimedia.org/wiki/User:Tarekheikal\" title=\"User:Tarekheikal\">Tarekheikal</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 4.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-4.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "9cc5880fa1bc27cb": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "82924893": {
+            "pageid": 82924893,
+            "ns": 6,
+            "title": "File:King Tut Burial Mask (23785641449).jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 2212641,
+                "width": 4000,
+                "height": 2667,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/King_Tut_Burial_Mask_%2823785641449%29.jpg/1280px-King_Tut_Burial_Mask_%2823785641449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 853,
+                "responsiveUrls": {
+                  "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/King_Tut_Burial_Mask_%2823785641449%29.jpg/3840px-King_Tut_Burial_Mask_%2823785641449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/King_Tut_Burial_Mask_%2823785641449%29.jpg/1280px-King_Tut_Burial_Mask_%2823785641449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 853,
+                  "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/King_Tut_Burial_Mask_%2823785641449%29.jpg/3840px-King_Tut_Burial_Mask_%2823785641449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/King_Tut_Burial_Mask_%2823785641449%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:King_Tut_Burial_Mask_(23785641449).jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=82924893",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2019-10-08 02:35:54",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "King Tut Burial Mask (23785641449)",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Funerary mask of Tutankhamun|Images with extracted images|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Photographs by Mark Fischer/FischerFotos",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "GPSLatitude": {
+                    "value": "30.047100",
+                    "source": "commons-desc-page"
+                  },
+                  "GPSLongitude": {
+                    "value": "31.233836",
+                    "source": "commons-desc-page"
+                  },
+                  "GPSMapDatum": {
+                    "value": "WGS-84",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "The famous burial mask of King Tutankhamun on display at the Egyptian Museum in Cairo, Egypt.  The 24 pound (11 kilogram) mask is made of gold, glass, and precious stones.  The nemes headdress features a vulture, symbolizing sovereignty over Upper Egypt, and a cobra, symbolizing sovereignty over Lower Egypt.",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2016-01-01 13:38",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/fischerfotos/23785641449/\">King Tut Burial Mask</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/80854685@N08\">Mark Fischer</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 2.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 2.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-2.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "257533d57e55b8cc": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "188815439": {
+            "pageid": 188815439,
+            "ns": 6,
+            "title": "File:Golden mask of Tutankhamun.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 4544476,
+                "width": 2500,
+                "height": 3333,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Golden_mask_of_Tutankhamun.jpg/1280px-Golden_mask_of_Tutankhamun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 1706,
+                "responsiveUrls": {
+                  "2": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Golden_mask_of_Tutankhamun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Golden_mask_of_Tutankhamun.jpg/1280px-Golden_mask_of_Tutankhamun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1706,
+                  "srcset": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Golden_mask_of_Tutankhamun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Golden_mask_of_Tutankhamun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Golden_mask_of_Tutankhamun.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=188815439",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2026-04-11 16:49:12",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Golden mask of Tutankhamun",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Funerary mask of Tutankhamun|Self-published work",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "Death mask of Tutankamun",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2026-04-06 12:31:44",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:ArchiH&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:ArchiH (page does not exist)\">Thomas Clouet</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 4.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-4.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "fc72c59126779398": {
+      "continue": {
+        "iistart": "2007-12-06T19:28:30Z",
+        "continue": "||"
+      },
+      "query": {
+        "pages": {
+          "3192321": {
+            "pageid": 3192321,
+            "ns": 6,
+            "title": "File:Tutanchamon (js) 1.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 491073,
+                "width": 768,
+                "height": 1182,
+                "thumburl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Tutanchamon_%28js%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "thumbwidth": 1280,
+                "thumbheight": 1970,
+                "thumbattribs": {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Tutanchamon_%28js%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1970
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Tutanchamon_%28js%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tutanchamon_(js)_1.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=3192321",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2007-12-07 12:05:42",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Tutanchamon (js) 1",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Funerary mask of Tutankhamun|GFDL|License migration redundant|Self-published work",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "Tutankhamun",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "Jerzy Strzelecki",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 3.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 3.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-3.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "47472c1d14a84c33": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "505795": {
+            "pageid": 505795,
+            "ns": 6,
+            "title": "File:GD-EG-Caire-Musée159.JPG",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 819418,
+                "width": 1200,
+                "height": 1600,
+                "thumburl": "https://upload.wikimedia.org/wikipedia/commons/9/92/GD-EG-Caire-Mus%C3%A9e159.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "thumbwidth": 1280,
+                "thumbheight": 1707,
+                "thumbattribs": {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/GD-EG-Caire-Mus%C3%A9e159.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1707
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/GD-EG-Caire-Mus%C3%A9e159.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:GD-EG-Caire-Mus%C3%A9e159.JPG",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=505795",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2006-01-10 07:01:50",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "GD-EG-Caire-Musée159",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Files with no machine-readable author|Files with no machine-readable source|Media missing infobox template|Egypt files by Néfermaât|Ancient Egyptian furniture in the Cairo Egyptian Museum|Gilded Wooden Throne of Tutankhamun",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 2.5",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 2.5",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-2.5",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "fa448e6e469649e1": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "88967118": {
+            "pageid": 88967118,
+            "ns": 6,
+            "title": "File:Ägyptisches Museum Kairo 2019-11-09 Tutanchamun Grabschatz 01.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 13957860,
+                "width": 4846,
+                "height": 3440,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg/1280px-%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 909,
+                "responsiveUrls": {
+                  "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg/3840px-%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg/1280px-%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 909,
+                  "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg/3840px-%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2019-11-09_Tutanchamun_Grabschatz_01.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=88967118",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2020-04-07 13:35:26",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Ägyptisches Museum Kairo 2019-11-09 Tutanchamun Grabschatz 01",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Self-published work|Images with extracted images|Gilded Wooden Throne of Tutankhamun|Egyptian Museum in 2019",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "<a href=\"https://en.wikipedia.org/wiki/Egyptian_Museum\" class=\"extiw\" title=\"en:Egyptian Museum\">Egyptian Museum</a>, Cairo: Gilded throne of the ancient Egyptian king <a href=\"https://en.wikipedia.org/wiki/Tutankhamun\" class=\"extiw\" title=\"en:Tutankhamun\">Tutankhamun</a>, wood, gold, glass, <a href=\"https://en.wikipedia.org/wiki/Carnelian\" class=\"extiw\" title=\"en:Carnelian\">carnelian</a>, from the tomb treasure of Tutankhamun (<a href=\"https://en.wikipedia.org/wiki/KV62\" class=\"extiw\" title=\"en:KV62\">KV62</a>), \n<a href=\"https://en.wikipedia.org/wiki/New_Kingdom_of_Egypt\" class=\"extiw\" title=\"en:New Kingdom of Egypt\">New Kingdom</a>, <a href=\"https://en.wikipedia.org/wiki/Eighteenth_Dynasty_of_Egypt\" class=\"extiw\" title=\"en:Eighteenth Dynasty of Egypt\">18th dynasty</a>, ca. 1336-1327 BC",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2019-11-09",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a href=\"//commons.wikimedia.org/wiki/User:Djehouty\" title=\"User:Djehouty\">Djehouty</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 4.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-4.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "296e19f234576148": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "63444965": {
+            "pageid": 63444965,
+            "ns": 6,
+            "title": "File:By ovedc - Egyptian Museum (Cairo) - 277.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 4210356,
+                "width": 2988,
+                "height": 5312,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg/1280px-By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 2276,
+                "responsiveUrls": {
+                  "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg/1920px-By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg/1280px-By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 2276,
+                  "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg/1920px-By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Egyptian_Museum_(Cairo)_-_277.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=63444965",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2017-10-18 12:42:14",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "By ovedc - Egyptian Museum (Cairo) - 277",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Self-published work|Files with coordinates missing SDC location of creation|Gilded Wooden Throne of Tutankhamun|Egyptian Museum in 2017",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "GPSLatitude": {
+                    "value": "30.047778",
+                    "source": "commons-desc-page"
+                  },
+                  "GPSLongitude": {
+                    "value": "31.233889",
+                    "source": "commons-desc-page"
+                  },
+                  "GPSMapDatum": {
+                    "value": "WGS-84",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "Egyptian Museum (Cairo)",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2017-10-12 12:36:41",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ovedc\" title=\"User:Ovedc\">Ovedc</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 4.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-4.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "3f45a8cfab33ea71": {
+      "continue": {
+        "iistart": "2016-09-29T12:43:24Z",
+        "continue": "||"
+      },
+      "query": {
+        "pages": {
+          "51878664": {
+            "pageid": 51878664,
+            "ns": 6,
+            "title": "File:Egyptian Museum 000 (37).jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 4871664,
+                "width": 3181,
+                "height": 4149,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Egyptian_Museum_000_%2837%29.jpg/1280px-Egyptian_Museum_000_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 1670,
+                "responsiveUrls": {
+                  "2": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Egyptian_Museum_000_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Egyptian_Museum_000_%2837%29.jpg/1280px-Egyptian_Museum_000_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1670,
+                  "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Egyptian_Museum_000_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Egyptian_Museum_000_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Egyptian_Museum_000_(37).jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=51878664",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2017-11-11 10:28:34",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Egyptian Museum 000 (37)",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Self-published work|Images with extracted images|Images from Wiki Loves Monuments 2016|Uploaded via Campaign:wlm-eg|Images from Wiki Loves Monuments 2016 in Egypt|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Gilded Wooden Throne of Tutankhamun|Egyptian Museum in 2015",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "Egyptian Museum in Cairo, Egypt.)",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2015-12-23 14:10:56",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D9%84%D8%A7_%D8%B1%D9%88%D8%B3%D8%A7&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:لا روسا (page does not exist)\">لا روسا</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 4.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-4.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "1809de4618bd487b": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "62852370": {
+            "pageid": 62852370,
+            "ns": 6,
+            "title": "File:Egyptian museum inside (February, 2017) 6.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 6760149,
+                "width": 3456,
+                "height": 4608,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Egyptian_museum_inside_%28February%2C_2017%29_6.jpg/1280px-Egyptian_museum_inside_%28February%2C_2017%29_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 1707,
+                "responsiveUrls": {
+                  "2": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Egyptian_museum_inside_%28February%2C_2017%29_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Egyptian_museum_inside_%28February%2C_2017%29_6.jpg/1280px-Egyptian_museum_inside_%28February%2C_2017%29_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1707,
+                  "srcset": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Egyptian_museum_inside_%28February%2C_2017%29_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Egyptian_museum_inside_%28February%2C_2017%29_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Egyptian_museum_inside_(February,_2017)_6.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=62852370",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2017-09-28 19:36:35",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Egyptian museum inside (February, 2017) 6",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Self-published work|Images from Wiki Loves Monuments 2017|Cultural heritage monuments in Egypt with known IDs|Uploaded via Campaign:wlm-eg|Files with coordinates missing SDC location of creation|Images from Wiki Loves Monuments 2017 in Egypt|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Gilded Wooden Throne of Tutankhamun|Egyptian Museum in 2017",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "GPSLatitude": {
+                    "value": "30.048019",
+                    "source": "commons-desc-page"
+                  },
+                  "GPSLongitude": {
+                    "value": "31.234519",
+                    "source": "commons-desc-page"
+                  },
+                  "GPSMapDatum": {
+                    "value": "WGS-84",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "This is a photo of a monument in Egypt identified by the ID",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2017-02-06 10:45:32",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a href=\"//commons.wikimedia.org/wiki/User:Visem\" title=\"User:Visem\">Visem</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 4.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-4.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "e8c470087d817577": {
+      "continue": {
+        "iistart": "2007-12-07T14:36:27Z",
+        "continue": "||"
+      },
+      "query": {
+        "pages": {
+          "3192324": {
+            "pageid": 3192324,
+            "ns": 6,
+            "title": "File:Tutanchamon (js) 3.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 723750,
+                "width": 1000,
+                "height": 937,
+                "thumburl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tutanchamon_%28js%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "thumbwidth": 1280,
+                "thumbheight": 1199,
+                "thumbattribs": {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tutanchamon_%28js%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1199
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tutanchamon_%28js%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tutanchamon_(js)_3.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=3192324",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2007-12-07 14:38:35",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Tutanchamon (js) 3",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Tutankhamun|Ankhesenamun|GFDL|License migration redundant|Self-published work|Gilded Wooden Throne of Tutankhamun",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "Tutankhamun",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "Jerzy Strzelecki",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 3.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 3.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-3.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "56134d2f554583dc": {
+      "continue": {
+        "iistart": "2008-08-24T22:19:09Z",
+        "continue": "||"
+      },
+      "query": {
+        "pages": {
+          "4623873": {
+            "pageid": 4623873,
+            "ns": 6,
+            "title": "File:Mask of Amenemope1.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 317607,
+                "width": 1280,
+                "height": 960,
+                "thumburl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mask_of_Amenemope1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "thumbwidth": 1280,
+                "thumbheight": 960,
+                "thumbattribs": {
+                  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mask_of_Amenemope1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 960
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mask_of_Amenemope1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mask_of_Amenemope1.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=4623873",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2008-08-25 00:16:58",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Mask of Amenemope1",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Amenemope|Nemes headcloth|10th-century BC sculptures|Tanis Royal Necropolis|Flickr images reviewed by FlickreviewR|Flickr images missing SDC creator|Flickr images missing SDC source of file|10th-century BC fashion|Ancient Egyptian funerary masks in the Cairo Egyptian Museum|Files with coordinates missing SDC location of creation|Egyptian Museum, upper floor, room 2|Metalware of the Egyptian 21st dynasty|Usekh collars in art|Funerary masks of the Egyptian 21st dynasty|Egyptian Museum in 2003|Egyptians with uraeus|Sculptures of the Egyptian 21st dynasty|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "valued",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "GPSLatitude": {
+                    "value": "30.047778",
+                    "source": "commons-desc-page"
+                  },
+                  "GPSLongitude": {
+                    "value": "31.233333",
+                    "source": "commons-desc-page"
+                  },
+                  "GPSMapDatum": {
+                    "value": "WGS-84",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "A Grave mask of pharaoh <a href=\"https://en.wikipedia.org/wiki/Pharaoh_Amenemope\" class=\"extiw\" title=\"en:Pharaoh Amenemope\">Amenemope</a> of the 21<sup>st</sup> Dynasty of Egypt now in the Cairo Museum. His burial and grave goods were found within a chamber of the intact tomb of <a href=\"https://en.wikipedia.org/wiki/Psusennes_I\" class=\"extiw\" title=\"w:Psusennes I\">Psusennes I</a> at <a href=\"https://en.wikipedia.org/wiki/Tanis\" class=\"extiw\" title=\"w:Tanis\">Tanis</a>, Lower Egypt.",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2003-12-31",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/10647023@N04/1244426858/in/pool-443927@N22\">https://www.flickr.com/photos/10647023@N04/1244426858/in/pool-443927@N22</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/10647023@N04/\">tutincommon (John Campana)</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY 2.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution 2.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Attribution": {
+                    "value": "John Campana",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by/2.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-2.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "c49029d02058eebd": {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "24832443": {
+            "pageid": 24832443,
+            "ns": 6,
+            "title": "File:Funerary mask of Psusennes I (2012).jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 2472296,
+                "width": 1889,
+                "height": 2751,
+                "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Funerary_mask_of_Psusennes_I_%282012%29.jpg/1280px-Funerary_mask_of_Psusennes_I_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                "thumbwidth": 1280,
+                "thumbheight": 1864,
+                "responsiveUrls": {
+                  "2": "https://upload.wikimedia.org/wikipedia/commons/2/29/Funerary_mask_of_Psusennes_I_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+                },
+                "thumbattribs": {
+                  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Funerary_mask_of_Psusennes_I_%282012%29.jpg/1280px-Funerary_mask_of_Psusennes_I_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+                  "decoding": "async",
+                  "loading": "lazy",
+                  "width": 1280,
+                  "height": 1864,
+                  "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/29/Funerary_mask_of_Psusennes_I_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+                },
+                "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Funerary_mask_of_Psusennes_I_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Funerary_mask_of_Psusennes_I_(2012).jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=24832443",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2013-02-23 23:12:01",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "Funerary mask of Psusennes I (2012)",
+                    "source": "mediawiki-metadata"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "Taken with iPhone 4S|Tanis Royal Necropolis|Images with extracted images|Flickr images reviewed by FlickreviewR|Archaeological gold objects|Egyptian Museum, upper floor, room 2|Metalware of the Egyptian 21st dynasty|Usekh collars in art|Funerary mask of Psusennes I|Funerary masks of the Egyptian 21st dynasty|Flickr images missing SDC published in",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "ImageDescription": {
+                    "value": "The funerary mask of king <a href=\"https://en.wikipedia.org/wiki/Psusennes_I\" class=\"extiw\" title=\"w:Psusennes I\">Psusennes I</a> on temporary display at the king Tut exhibit in the <a href=\"https://en.wikipedia.org/wiki/Pacific_Science_Center\" class=\"extiw\" title=\"w:Pacific Science Center\">Pacific Science Center</a> in Seattle, Washington State, USA. He ruled Lower Egypt for more than 40 years during the 11th century BCE and his tomb was discovered intact at <a href=\"https://en.wikipedia.org/wiki/Tanis\" class=\"extiw\" title=\"w:Tanis\">Tanis</a>, Egypt, in 1940.",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "2012-06-10",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/geraldford/7175233051/in/photostream/\">https://www.flickr.com/photos/geraldford/7175233051/in/photostream/</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "Artist": {
+                    "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/geraldford/\">geraldford</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "CC BY-SA 2.0",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Creative Commons Attribution-Share Alike 2.0",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "true",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "LicenseUrl": {
+                    "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                    "source": "commons-desc-page"
+                  },
+                  "Copyrighted": {
+                    "value": "True",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "cc-by-sa-2.0",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

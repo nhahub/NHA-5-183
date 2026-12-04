@@ -1,0 +1,25 @@
+{
+  "sourceWorkbook": "docs/data/Ancient_Egypt_Expanded.xlsx",
+  "sourceSha256": "f589c2b372f84d15d9b709d39ffe6090003518c45227c0d2ed5a66fa28fa05f3",
+  "artifacts": 147,
+  "photographs": 208,
+  "categories": {
+    "Statues": 37,
+    "Sarcophagi/Coffins": 50,
+    "Papyrus": 30,
+    "Stelae": 30
+  },
+  "sharedImageRecords": [
+    [
+      "EG_ST_001",
+      "EG_ST_010"
+    ]
+  ],
+  "notes": [
+    "The Amulets sheet contains Stelae records; classification follows record category.",
+    "Archives and the legacy Statues folder duplicate the expanded folder and are not imported twice.",
+    "EG_ST_001 and EG_ST_010 share object number 1982.318 and identical photographs. Supplied IDs are retained.",
+    "Five statue source URL cells contain titles. The UI only links valid HTTP(S) addresses.",
+    "The source contains photographs, not scans. Approximate exhibition geometry and active IDs are defined in artifact-profiles.json and model-selection.json."
+  ]
+}

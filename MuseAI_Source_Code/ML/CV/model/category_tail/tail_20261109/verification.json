@@ -1,0 +1,74 @@
+{
+  "notebook_cells_passed": 27,
+  "all_code_cells": true,
+  "comments": 0,
+  "training_disabled_by_default": true,
+  "real_image_checks": [
+    {
+      "model": "frozen_encoder_mlp",
+      "label": "Coffins",
+      "prediction": "Stelae",
+      "max_score_difference": 2.7194619178771973e-07
+    },
+    {
+      "model": "finetuned_tail",
+      "label": "Coffins",
+      "prediction": "Stelae",
+      "max_score_difference": 8.866190910339355e-07
+    },
+    {
+      "model": "frozen_encoder_mlp",
+      "label": "Documents and Texts",
+      "prediction": "Documents and Texts",
+      "max_score_difference": 7.450580596923828e-09
+    },
+    {
+      "model": "finetuned_tail",
+      "label": "Documents and Texts",
+      "prediction": "Documents and Texts",
+      "max_score_difference": 1.280568540096283e-09
+    },
+    {
+      "model": "frozen_encoder_mlp",
+      "label": "Statues",
+      "prediction": "Statues",
+      "max_score_difference": 1.1920928955078125e-07
+    },
+    {
+      "model": "finetuned_tail",
+      "label": "Statues",
+      "prediction": "Statues",
+      "max_score_difference": 5.960464477539063e-08
+    },
+    {
+      "model": "frozen_encoder_mlp",
+      "label": "Stelae",
+      "prediction": "Stelae",
+      "max_score_difference": 5.960464477539062e-07
+    },
+    {
+      "model": "finetuned_tail",
+      "label": "Stelae",
+      "prediction": "Stelae",
+      "max_score_difference": 3.958120942115784e-08
+    }
+  ],
+  "notebook_training_backward_step_passed": true,
+  "inference_encoders_are_separate": true,
+  "prefix_cache_and_dataset_equivalence_passed": true,
+  "prefix_batch_size_roundoff_max": 0.0011110305786132812,
+  "prefix_roundoff_probability_difference": 3.5762786865234375e-07,
+  "protected_files_unchanged": {
+    "C:\\Users\\Essam\\OneDrive\\Desktop\\Full Project\\CV\\model\\config.json": "f5ca12ec5459cca0320553e7e6f95be187dc612c3eaf27063c50be67b7945f24",
+    "C:\\Users\\Essam\\OneDrive\\Desktop\\Full Project\\CV\\model\\embeddings.npy": "a65f396ee644eaab5b88a07fefa609f4fcf6893b2bbd0edb369e57a21040e98c",
+    "C:\\Users\\Essam\\OneDrive\\Desktop\\Full Project\\CV\\model\\references.json": "6e6fb8bba77f87543439a2d3a1231e23cbd09bd78402869f63fb0012b09bb010",
+    "C:\\Users\\Essam\\OneDrive\\Desktop\\Full Project\\CV\\model\\catalog.json": "1c68ba8a4cca0757a9f27d63259f93ca2318684a8a6dc2b72ebbbe715ca43d27",
+    "C:\\Users\\Essam\\OneDrive\\Desktop\\Full Project\\CV\\assets\\dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "C:\\Users\\Essam\\OneDrive\\Desktop\\Full Project\\RAG\\Dataset.csv": "ccb58e6b035e39f8ed88f9fbb81b182e17d1a0d5438746dc22a9e8a80b3137d7",
+    "C:\\Users\\Essam\\OneDrive\\Desktop\\Full Project\\CV\\CV.ipynb": "f7c3e52260e51f2fd9c401327d5f04c79d4aba7dff07a0c024addccaf418af4f",
+    "C:\\Users\\Essam\\OneDrive\\Desktop\\Full Project\\CV\\model\\category_mlp\\category_mlp_20261109\\best.pt": "03a93bfe5fa4830c9bf3870f5897311c7f61155baba4fdea0955274279b56ff3"
+  },
+  "selected_model": "frozen_encoder_mlp",
+  "external_test_images": 37,
+  "cache_shipped": false
+}
