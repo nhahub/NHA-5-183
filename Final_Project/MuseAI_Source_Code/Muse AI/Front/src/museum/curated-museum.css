@@ -1,0 +1,330 @@
+.museum:has(.exhibit-card)
+  > :is(
+    .objectives,
+    .room-caption,
+    .minimap,
+    .museum-bottom,
+    .look-hint,
+    .crosshair,
+    .museum-toolbar
+  ),
+.museum:has(.assistant-panel)
+  > :is(
+    .objectives,
+    .room-caption,
+    .minimap,
+    .museum-bottom,
+    .look-hint,
+    .crosshair,
+    .museum-toolbar
+  ) {
+  visibility: hidden;
+  pointer-events: none;
+}
+.museum-vignette {
+  background: linear-gradient(
+    #1b100950,
+    transparent 25%,
+    transparent 76%,
+    #160b0860
+  );
+}
+.exhibit-card {
+  position: fixed;
+  z-index: 25;
+  right: 28px;
+  top: 100px;
+  bottom: 28px;
+  width: min(380px, 33vw);
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #161410f5, #0d0c09f8);
+  border: 1px solid #b9944a;
+  border-radius: 3px 18px 3px 18px;
+  color: #e9e3d9;
+  box-shadow:
+    0 12px 45px #0006,
+    inset 0 1px #efcf7760;
+  animation: slide 0.3s ease;
+}
+.exhibit-card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-bottom: 1px solid #bb945931;
+}
+.exhibit-card header .eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.7px;
+  line-height: 1.5;
+  color: #c4b391;
+}
+.exhibit-card .icon-button {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+}
+.exhibit-card-scroll {
+  padding: 24px;
+  overflow: auto;
+  min-height: 0;
+  overscroll-behavior: contain;
+}
+.exhibit-kicker {
+  font-size: 12px;
+  letter-spacing: 1.4px;
+  color: #bea46d;
+}
+.exhibit-card h1 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 32px;
+  line-height: 1.08;
+  font-weight: 500;
+  color: #f1d48f;
+  margin: 12px 0;
+}
+.exhibit-date {
+  color: #dbd2bd;
+  font-size: 14px;
+}
+.exhibit-description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #dedcd5;
+}
+.scene-view-tools {
+  display: flex;
+  gap: 7px;
+  margin: 15px 0;
+}
+.scene-view-tools button {
+  min-width: 38px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  padding: 6px 10px;
+  border: 1px solid #967b4655;
+  border-radius: 4px;
+  color: #e4c177;
+  font-size: 14px;
+}
+.scene-view-tools button:hover {
+  background: #c5a45024;
+}
+.exhibit-facts {
+  display: grid;
+  gap: 13px;
+  margin: 24px 0;
+}
+.exhibit-facts div {
+  display: grid;
+  grid-template-columns: 85px 1fr;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.exhibit-facts dt {
+  color: #b0ab9f;
+}
+.exhibit-facts dd {
+  margin: 0;
+  color: #ece3cb;
+}
+.exhibit-photo-toggle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 0;
+  color: #d6b772;
+  font-size: 14px;
+}
+.exhibit-reference img {
+  width: 100%;
+  max-height: 240px;
+  object-fit: contain;
+  background: #0e0d0b;
+  border: 1px solid #9b7f4e50;
+}
+.exhibit-photo-options {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.exhibit-photo-options button {
+  font-size: 14px;
+  padding: 8px;
+  border: 1px solid #bb945955;
+}
+.exhibit-photo-options button[aria-pressed="true"] {
+  color: #f5ce77;
+}
+.exhibit-card .source-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 14px;
+}
+.exhibit-provenance {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #9f9a8e;
+}
+.exhibit-card footer {
+  padding: 14px 20px;
+  border-top: 1px solid #bb945935;
+}
+.exhibit-card footer .text-button {
+  font-size: 14px;
+  width: 100%;
+  justify-content: center;
+  margin-top: 8px;
+  padding: 8px;
+}
+.exhibit-ask {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: start;
+  padding: 10px;
+  background: linear-gradient(100deg, #534d3d77, #191712);
+  border: 1px solid #a9976960;
+  border-radius: 6px;
+}
+.exhibit-ask img {
+  width: 47px;
+  height: 47px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #d0ba81;
+}
+.exhibit-ask span {
+  flex: 1;
+  color: #f6d08a;
+  font-size: 17px;
+}
+.exhibit-ask small {
+  display: block;
+  color: #d4ccb7;
+  font-size: 12px;
+  margin-top: 4px;
+}
+.museum .mi-museum-assistant {
+  top: 100px;
+  right: 28px;
+  bottom: 28px;
+  width: min(400px, 35vw);
+  border-color: #bb9459;
+  background: linear-gradient(150deg, #1a1813f8, #0d0c09fa);
+}
+.museum:has(.assistant-panel) .exhibit-card {
+  visibility: hidden;
+}
+.museum .mi-guide .mi-panel-heading {
+  padding-block: 17px;
+  gap: 16px;
+}
+.museum .mi-guide .mi-panel-heading h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 29px;
+  color: #f3d495;
+}
+.museum .mi-panel-heading p {
+  font-size: 14px;
+}
+.guide-portrait {
+  position: relative;
+  width: 78px;
+  height: 78px;
+  flex: 0 0 78px;
+  border-radius: 50%;
+  padding: 4px;
+  border: 1px solid #d2bb82;
+  box-shadow: 0 0 22px #e4cb8d25;
+}
+.guide-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.guide-portrait.is-active {
+  animation: guide-pulse 1.5s ease-in-out infinite;
+}
+@keyframes guide-pulse {
+  50% {
+    box-shadow: 0 0 28px #e8cf9066;
+    border-color: #ffdb81;
+  }
+}
+[dir="rtl"] .exhibit-card {
+  right: auto;
+  left: 28px;
+}
+[dir="rtl"] .museum .mi-museum-assistant {
+  right: auto;
+  left: 28px;
+}
+.museum .objectives {
+  background: #100f0ccc;
+  border-color: #cda65c60;
+}
+.museum .museum-toolbar button {
+  color: #efc477;
+  border-color: #b58a4066;
+  background: #12110edc;
+}
+@media (max-width: 800px) {
+  .exhibit-card,
+  .museum .mi-museum-assistant,
+  [dir="rtl"] .exhibit-card,
+  [dir="rtl"] .museum .mi-museum-assistant {
+    left: 10px;
+    right: 10px;
+    top: auto;
+    bottom: 10px;
+    width: auto;
+    height: 48dvh;
+    max-height: 560px;
+    border-radius: 16px 16px 4px 4px;
+  }
+  .exhibit-card header {
+    padding: 5px 14px;
+  }
+  .exhibit-card-scroll {
+    padding: 16px 20px;
+  }
+  .exhibit-card h1 {
+    font-size: 26px;
+  }
+  .exhibit-card footer {
+    padding: 8px 14px;
+  }
+  .exhibit-ask {
+    padding: 6px 10px;
+  }
+  .exhibit-ask img {
+    width: 35px;
+    height: 35px;
+  }
+  .exhibit-card footer .text-button {
+    display: none;
+  }
+  .museum .mi-museum-assistant {
+    height: 52dvh;
+  }
+  .museum .mi-museum-assistant > header {
+    padding: 8px 16px;
+  }
+  .museum .mi-panel-heading {
+    padding: 10px 16px;
+  }
+  .guide-portrait {
+    width: 54px;
+    height: 54px;
+    flex-basis: 54px;
+  }
+}

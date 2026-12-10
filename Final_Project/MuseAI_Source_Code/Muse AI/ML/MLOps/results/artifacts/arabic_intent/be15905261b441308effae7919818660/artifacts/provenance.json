@@ -1,0 +1,14 @@
+{
+  "files": {
+    "Language/intent_arc/best.pt": "d2ce4df40ad023042d573f34d60593537c0a295a06706d52f2b3e6b94ede71dd",
+    "Language/intent_arc/test_metrics.json": "d2383f9cfd62e6fbd5aa44b394cc3ae5c7c29e3aa6da1265b885aa6bf83cdf20",
+    "Language/intent_arc/history.json": "8bd5539095b44ffeeb84109e984b241170319b856cab3d8bad39a13ccdf3dbfb",
+    "Language/language.py": "f3f8b09de4dedb34743686965ee02df6dfcdafe757d84e3d108aa2f924c5f039"
+  },
+  "current_data": {
+    "RAG/Dataset.csv": "0ccfb644867afdf6b33747e5305492b6fe63b4721e1769632671993a43343f46",
+    "CV/dataset/id_mapping.json": "fa5aebc61c23dae2dda30415ec12ad2ae56bd57046381693561c2f38ab670f3e"
+  },
+  "scope": "26 authored test questions (26/26) plus 130 colloquial 9-intent test questions (81.5%, 0 wrong direct routes); not real visitor logs.",
+  "training_data_note": "Current data fingerprint recorded for traceability; consult saved training manifests for original split provenance."
+}

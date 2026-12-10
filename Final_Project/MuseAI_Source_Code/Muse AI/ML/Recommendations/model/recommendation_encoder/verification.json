@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "separate_title_groups": true,
+    "reconstruction_beats_mean": true,
+    "content_different_interests": true,
+    "content_search_outside_exhibition": true,
+    "content_tour_scope": true,
+    "content_exclude_view": true,
+    "content_exclude_like": true,
+    "content_exclude_save": true,
+    "content_exclude_dislike": true,
+    "content_cold_start": true,
+    "content_visual_only": true,
+    "hybrid_different_interests": true,
+    "hybrid_search_outside_exhibition": true,
+    "hybrid_tour_scope": true,
+    "hybrid_exclude_view": true,
+    "hybrid_exclude_like": true,
+    "hybrid_exclude_save": true,
+    "hybrid_exclude_dislike": true,
+    "hybrid_cold_start": true,
+    "hybrid_visual_only": true,
+    "stale_features_rejected": true
+  },
+  "catalog_count": 11157,
+  "queries_per_mode": 8,
+  "real_visitor_preferences_evaluated": false
+}

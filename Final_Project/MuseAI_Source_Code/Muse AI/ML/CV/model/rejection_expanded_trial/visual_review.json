@@ -1,0 +1,347 @@
+{
+  "reviewer": "Codex-assisted source and visual review, not an Egyptologist identity certification",
+  "scoring_seen": false,
+  "pages": [
+    "review_1.jpg",
+    "review_2.jpg",
+    "review_3.jpg",
+    "review_4.jpg",
+    "review_5.jpg"
+  ],
+  "excluded_image_ids": {
+    "7f475fd24517dae7": "X-ray/radiograph, outside natural-photograph recognition scope",
+    "49721b259d701e91": "Hand-drawn transcription of inscriptions, not an artifact photograph"
+  },
+  "reviewed": [
+    {
+      "image_id": "f7f7f750873fd476",
+      "artifact_id": "MET_X.609.6",
+      "sha256": "054cb3227a7ce668b7d6a1489aff2de8eeead487ebfe56c729dc8b5186516032",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "596007ff65c22f1f",
+      "artifact_id": "MET_X.609.6",
+      "sha256": "f86210d79f490b21a614f3608fb7cec11fdef3bf1c1cb7a739ac22293071144b",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "ffb837c29a8e6255",
+      "artifact_id": "MET_15.4.1",
+      "sha256": "8f63c426e4d210c7ed114dd7d2decefb050b9cb33fce86a26d38717a84ab6ad9",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "c39083bdc2fcc5b2",
+      "artifact_id": "MET_15.4.1",
+      "sha256": "7190b0567d7cd46fe6e3bf6ac1124327097334864840ca49efeae9dbe4605bb5",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "035ab6d9f265662c",
+      "artifact_id": "MET_28.3.39",
+      "sha256": "aa72d445fa976dcd42abb90413bba85780523478078c09a2addef4c55d2dbc15",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "8fdac2d85a5f0636",
+      "artifact_id": "MET_51.37",
+      "sha256": "869bd46f58a58de315d1cda1482df32f2d895633c7482545a0aaf576cb739c92",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "263ba61832be3ed9",
+      "artifact_id": "MET_22.9.4",
+      "sha256": "74b408e9b7eadeacb629b000f2a21dce87be572def54e652ee6e5a47b0350887",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "27b1236d1f20d293",
+      "artifact_id": "MET_22.9.4",
+      "sha256": "f9ef6c1f25f5657cebed379b553b8bf8db7e759e624f51fe6da49ce3c1ba7a13",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "32157a1992a81fd4",
+      "artifact_id": "MET_34.1.127",
+      "sha256": "8aee4f2b88dec1d13d4d9a53623adf5c6014cab04e38084eaa00f77832ff0410",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "c260648447390304",
+      "artifact_id": "MET_34.1.127",
+      "sha256": "d61f5660db7b582bf5677ce377bff4eab07bc3e3d2c34066f5cf73b92eceb076",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "9ea946926f88cb07",
+      "artifact_id": "MET_37.2.2",
+      "sha256": "b51bca79a2562e2926d1567053e5b0e7e71a8f6d379a2d0f10791f01400b8af4",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "86141a296a6c2d0b",
+      "artifact_id": "MET_45.4.3a, b",
+      "sha256": "c99e6f41933af5f2e51cc589f9113bb8c37f00ee4349641833778698032f7333",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "aa87c73e263ea247",
+      "artifact_id": "MET_45.4.3a, b",
+      "sha256": "74d1544b04a9b8604c505323333a4ba461298545f24f62c6b5e72ca0a23d15c0",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "f751c1e47a1976f7",
+      "artifact_id": "MET_48.97",
+      "sha256": "1c21253fcc41852d5f7431f13c1eb159eac961d567551138ca4e69610174386c",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "49721b259d701e91",
+      "artifact_id": "MET_48.97",
+      "sha256": "2c741a3c655945aa7f64db8683d4f6c335f294aad072d0c429d2656eab68a222",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "009aecbe94cff9e3",
+      "artifact_id": "MET_2021.41.149",
+      "sha256": "36da6e04d58dc675842d0e112bd9c4b7e0ff6ed05bd46e55e74c89164584c793",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "9aa86791f43bfef3",
+      "artifact_id": "MET_2021.41.149",
+      "sha256": "a3a5fd7f3cc08b474da43d6cd9e71657c48acee54f27d8e1d2f8fd8cf2fcd518",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "c9540a1599e6d140",
+      "artifact_id": "MET_58.125.3",
+      "sha256": "52e3596dc35e49b304e8544e90e8998be502f5814e39402947177d45b32c3d74",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "249c9e7d32eb4b15",
+      "artifact_id": "MET_03.4.11a\u2013d",
+      "sha256": "b01954aa21fdb4761c193ec3e1f9fbc74ca04bd0997696c0066d415a5f3debf9",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "4806f24a83cfa0f5",
+      "artifact_id": "MET_03.4.11a\u2013d",
+      "sha256": "5502c37b933ebb93f9e2ef0b0330a3b42a12c43249c886fad31e26edfa30ee5d",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "502f8d0821a45b28",
+      "artifact_id": "MET_2007.24",
+      "sha256": "1e478bd4b08377da0baddf04e2dd34b5ca76c01ea66ff92b3bb837c3fb1594e1",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "6bebbb6c9c67177c",
+      "artifact_id": "MET_2007.24",
+      "sha256": "d5aab08baeff5867d34784b7409a2c2edabe4bd9c0de572e73f0aa25f4b9d993",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "ccf566a04b4c84b0",
+      "artifact_id": "MET_X.609.13",
+      "sha256": "ba00eb8e4b6420f3a3130e6bcb0b0c9f7536b3092773d88cfbd3b5ba3a6d2347",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "ac1ebf04c1c12f4c",
+      "artifact_id": "MET_X.609.13",
+      "sha256": "f4356bccec69ad21556d08b0eeb624cf3af17883efa1ac1c775c500a15980170",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "61a79a5b225c75e4",
+      "artifact_id": "MET_10.130.1365",
+      "sha256": "217b9d49bd9b8af0480d967bd70f645f5f811f80a540777d0d9f67a94900e0bc",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "3b5497a6cc51c04b",
+      "artifact_id": "MET_10.130.1365",
+      "sha256": "82917926e37cd23376c83a2afdcc3a65f646165c7553a184f3c72a5c974b2a6b",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "92d359c240e0ea54",
+      "artifact_id": "MET_2009.86",
+      "sha256": "43d28d9d67f68416b7513d686a442a85f394bd0193c2bb8c2c9c576404fd3fe6",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "2ca4124931e3d127",
+      "artifact_id": "MET_2009.86",
+      "sha256": "de96281eecb3283dcbe075604fe395366fea05e00923c1f5f56e39094cfc2799",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "1352453709fbfd87",
+      "artifact_id": "MET_56.17",
+      "sha256": "e8626b67dc8b94613e1c12466e428eace6bc1315068309167fea39b9eb313a8b",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "45cab5d14cba6c12",
+      "artifact_id": "MET_56.17",
+      "sha256": "eff5cb43f94ad4eba96d46349640b62fa5871889b9e5716ee6bb84f3e008e6ec",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "99dca7ee126ed59b",
+      "artifact_id": "MET_42.4.1",
+      "sha256": "833f113083f7dfba8668bb00eb7f199a234d377a739e8671ca6df6173602a32e",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "34843c2250209c55",
+      "artifact_id": "MET_42.4.1",
+      "sha256": "3a6e685a40a4a52c170b613a74a2dc902add5657dc89a31cde6d367f197c88fe",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "f5efe59fe7da62bf",
+      "artifact_id": "MET_04.2.425",
+      "sha256": "59805536d2cdfc17f568737eadc5d3c445aba34cb637cc206cd14d4609dc1f6f",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "a250188b62755c88",
+      "artifact_id": "MET_04.2.425",
+      "sha256": "b54d2b4e52a34df5eca1aef6ffe71c2135e90014de5f2f6fcc3d3d85c4808d01",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "5c045d436edbcca4",
+      "artifact_id": "MET_04.2.422",
+      "sha256": "0238b6e4ba273261a9dd0fa57068d2911a37778bc2848e8b3209e057e29a985f",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "c9f422d96598d3b8",
+      "artifact_id": "MET_04.2.422",
+      "sha256": "60c3f9a7ff9e6ff8ff476fbd6e7c462ef31a27ab91464cec3b9e07620df9cde5",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "6c9a1e933429996a",
+      "artifact_id": "MET_15.43.9",
+      "sha256": "3c45cf3ad98c7b3405ea7b8f34fd623df09342b6a6f21bfc8e7c260cd37abe8d",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "ddc08996e7c68a87",
+      "artifact_id": "MET_15.43.9",
+      "sha256": "aff35ee728776ee2e7809b568f424ff49bb84d5e07ed1d5ec2745a5ad2d329e2",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "5ff50eee7db02f4c",
+      "artifact_id": "MET_34.2.1",
+      "sha256": "48d3375e64d51b7394ef32126b865ff939f0ebb338cf654235b1551323c5e19c",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "18741140fcad1def",
+      "artifact_id": "MET_34.2.1",
+      "sha256": "fc16d3a6d263d29049c8e95ac4befb7e6e788b66f7512f0b1abd3c903ef96fd9",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "e458061d5130d0ab",
+      "artifact_id": "MET_10.130.1362",
+      "sha256": "3f24a8457d2c31abd9ba9e3ba16bc576f08768a75639184d4f0dbd448d1039a3",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "ca2717836d1872f0",
+      "artifact_id": "MET_10.130.1362",
+      "sha256": "c22339169239818652bc68fc799a2dcc0ba01c0754b875ce8768b2171fbefd8a",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "75e26a461a3d55f8",
+      "artifact_id": "MET_56.136",
+      "sha256": "558fd20cf7a5012a400851bed3a7fe5a35df086d8aa701dce840095b083a98f6",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "b4f1b3379fd0baa3",
+      "artifact_id": "MET_56.136",
+      "sha256": "b139e9dabb97e2a9b07bfbe5f9f930757a86d3f6ffae22142325601045d9805c",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "0ce6df4dfc31fb85",
+      "artifact_id": "MET_30.3.4a, b",
+      "sha256": "ae18a9035e345cc6e98e0d36a98e08f1e7350da750dc7d416b055b29c2e88d48",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "1fb4b724af93e596",
+      "artifact_id": "MET_30.3.4a, b",
+      "sha256": "98fdf22a05154cc63ffb9f4c277bfe8a37e1997c53ba9cb03600a24a5c926597",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "e92ab7f97a8aae85",
+      "artifact_id": "MET_86.1.2a, b",
+      "sha256": "edf4c9e5ad6735170e96b0a2fccd1fb537a5debeb039da0f379bccc67946ab4c",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "f1afe1e808d779bc",
+      "artifact_id": "MET_41.6.4",
+      "sha256": "683d68c0263f0881ab3d599adf2449d06b005c99ebf7f69f1c9123443bb723e1",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "7f475fd24517dae7",
+      "artifact_id": "MET_41.6.4",
+      "sha256": "2294ee9c3f5a7bb9ad00053bbee16ea4bf84c608bb50549d80961a04ba0d3c77",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "dc5d9577efabf6a4",
+      "artifact_id": "MET_58.125.4a\u2013c",
+      "sha256": "8ff070b74a7a7e38c83b9db6c41831670a502fc0b9c367c95362d810ba09f7cd",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "b2d098c8f6ba8222",
+      "artifact_id": "MET_58.125.4a\u2013c",
+      "sha256": "c2f8bff91f64d49abe531a49ac45d5399beacdf15d5f8c7497b92f7d2abe4c8c",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "8fc046356c2e48bb",
+      "artifact_id": "MET_548837",
+      "sha256": "61aa855d3feeb31722b3073f532f68d3c03b34e1a603b85f041b483ea8f6880a",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "37b2f24872ba4858",
+      "artifact_id": "MET_548837",
+      "sha256": "f394e1c2fee8fa7a9b017a672f155f19edfd74a745f1b191dc59b9e7488a028d",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "d940469e6bb9b22f",
+      "artifact_id": "MET_13.182.6",
+      "sha256": "2e98b6bda551ab7b63d2fb5d1d92989ecdeb8c8c20d0ce84989a1f88fdf690ea",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    },
+    {
+      "image_id": "6e22e27ae6d1965b",
+      "artifact_id": "MET_13.182.6",
+      "sha256": "2ee59a3b2cafdb1a448159f86663153e1326dfe5eabcc886a90dd664570b3abf",
+      "source": "Verified official accession metadata plus comparison with the existing reference photograph"
+    }
+  ]
+}

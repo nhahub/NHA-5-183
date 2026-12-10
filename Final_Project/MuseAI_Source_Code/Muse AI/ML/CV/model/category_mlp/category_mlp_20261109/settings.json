@@ -1,0 +1,20 @@
+{
+  "architecture": "Linear384_128_ReLU_Dropout03_Linear128_4",
+  "seed": 42,
+  "batch_size": 128,
+  "samples_per_epoch": 2400,
+  "epoch_limit": 60,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "optimizer": "Adam",
+  "sampler": "uniform_category_then_uniform_object",
+  "normalization_fit": "training_features_only",
+  "encoder_frozen": true,
+  "head_initialization": "random",
+  "model_selected_for_deployment": true,
+  "source_hashes": {
+    "RAG\\Dataset.csv": "ccb58e6b035e39f8ed88f9fbb81b182e17d1a0d5438746dc22a9e8a80b3137d7",
+    "CV\\model\\references.json": "6e6fb8bba77f87543439a2d3a1231e23cbd09bd78402869f63fb0012b09bb010",
+    "CV\\dataset\\id_mapping.json": "fa5aebc61c23dae2dda30415ec12ad2ae56bd57046381693561c2f38ab670f3e"
+  }
+}

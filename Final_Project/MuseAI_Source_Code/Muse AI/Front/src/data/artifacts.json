@@ -1,0 +1,3333 @@
+[
+  {
+    "id": "EG_ST_001",
+    "name": "Naophorous Block Statue of a Governor of Sais, Psamtikseneb",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Late Period, Saite",
+    "dynasty": "Dynasty 26",
+    "date": "664–525 BCE",
+    "material": "Greywacke",
+    "description": "A block statue representing Psamtikseneb, a governor of Sais in the western Nile Delta. The statue was intended for a temple dedicated to Osiris in Sais.",
+    "objectNumber": "1982.318",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/550755",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_001_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_001_side.jpg",
+        "view": "Side"
+      },
+      {
+        "url": "/artifacts/EG_ST_001_back.jpg",
+        "view": "Back"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_002",
+    "name": "Striding Figure",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Old Kingdom",
+    "dynasty": "Dynasty 4",
+    "date": "ca. 2575–2465 BCE",
+    "material": "Quartzite, paint",
+    "description": "The figure has striking features and developed musculature, with traces of paint showing a moustache and broad collar. It may have come from a tomb at El Kab and reflects a regional style of the early Fourth Dynasty.",
+    "objectNumber": "62.2",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/543903",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_002_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_002_back.jpg",
+        "view": "Back"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_003",
+    "name": "Nikare with his Wife and Daughter",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Old Kingdom",
+    "dynasty": "Dynasty 5",
+    "date": "ca. 2420–2389 BCE or later",
+    "material": "Limestone, paint",
+    "description": "This statue represents the granary official Nikare with his family. His wife, Khuennub, kneels at his left and a daughter, Khuennebti stands at his right. Another statue of Nikare in the collection represents him as a scribe (48.67)",
+    "objectNumber": "52.19",
+    "source": "The Met",
+    "sourceUrl": "Nikare with his Wife and Daughter - Old Kingdom - The Metropolitan Museum of Art",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_003.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_004",
+    "name": "The King's Acquaintances Memi and Sabu",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Old Kingdom",
+    "dynasty": "Dynasty 4",
+    "date": "ca. 2575–2465 BCE",
+    "material": "Limestone, paint",
+    "description": "The statue depicts the close relationship between Memi and Sabu. Recent studies suggest that the statue dates to the Fourth Dynasty, based on Sabu’s hairstyle and the couple’s mutual embrace.",
+    "objectNumber": "48.111",
+    "source": "The Met",
+    "sourceUrl": "The King's Acquaintances Memi and Sabu - Old Kingdom - The Metropolitan Museum of Art",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_004_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_004_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_005",
+    "name": "Haremhab as a Scribe of the King",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1328–1314 BCE",
+    "material": "Granodiorite",
+    "description": "The statue depicts Haremhab as a royal scribe, seated with a papyrus scroll containing a hymn to Thoth. The statue reflects his status as an educated official and combines youthful features with signs of maturity and wisdom.",
+    "objectNumber": "23.10.1",
+    "source": "The Met",
+    "sourceUrl": "Haremhab as a Scribe of the King - New Kingdom - The Metropolitan Museum of Art",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_005_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_005_face.jpg",
+        "view": "Face"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_006",
+    "name": "Statuette of Kary carrying a standard of Horus",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "New Kingdom, Ramesside Period",
+    "dynasty": "Dynasty 19",
+    "date": "ca. 1290–1224 BCE",
+    "material": "Wood",
+    "description": "The statue depicts Kary, a craftsman who decorated the royal tombs in the Valley of the Kings. He carries a falcon-headed standard representing Horus, and the inscription expresses his wishes for health, happiness, and a good life.",
+    "objectNumber": "65.114",
+    "source": "The Met",
+    "sourceUrl": "Statuette of Kary carrying a standard of Horus - New Kingdom, Ramesside Period - The Metropolitan Museum of Art",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_006_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_006_back.jpg",
+        "view": "Back"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_007",
+    "name": "Head Attributed to Arsinoe II",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Ptolemaic Period",
+    "dynasty": "_",
+    "date": "278–270 BCE",
+    "material": "Limestone (Indurated)",
+    "description": "This small head is believed to depict Arsinoe II, a prominent Ptolemaic queen. Its style combines traditional Egyptian features with influences from the Ptolemaic period, reflecting the early Ptolemies' efforts to present themselves as successors to the Egyptian pharaohs.",
+    "objectNumber": "38.10",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/547699",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_007_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_007_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_007_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_008",
+    "name": "Male god",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1386–1347 BCE",
+    "material": "Granodiorite",
+    "description": "The statue depicts an Egyptian god in the style of the reign of Pharaoh Amenhotep III. The god holds a was-scepter symbolizing dominion, while his missing right hand likely held an ankh representing life. The statue was probably part of a series of divine statues in Amenhotep III’s mortuary temple in western Thebes.",
+    "objectNumber": "19.2.15",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/547777",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_008.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_009",
+    "name": "Statue of Seated Imhotep",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Ptolemaic Period",
+    "dynasty": "_",
+    "date": "332–30 BCE",
+    "material": "Cupreous metal, precious metal inlay",
+    "description": "The statue depicts Imhotep, the official who oversaw the construction of Egypt's first monumental stone pyramid. By the time this statue was made, he had achieved divine status and was associated with writing, wisdom, sickness, and infertility. He is traditionally depicted seated and holding an open papyrus scroll.",
+    "objectNumber": "26.7.852a, b",
+    "source": "The Met",
+    "sourceUrl": "Statue of Seated Imhotep - Ptolemaic Period - The Metropolitan Museum of Art",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_009_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_009_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_010",
+    "name": "Naophorous Block Statue of a Governor of Sais, Psamtikseneb",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Late Period, Saite",
+    "dynasty": "Dynasty 26",
+    "date": "664–525 BCE",
+    "material": "Greywacke",
+    "description": "This block statue represents Psamtikseneb, a governor of the Saite nome in the western Nile Delta during the reign of Psamtik I. It was intended for a temple dedicated to Osiris in Sais and shows characteristics of early Saite-period statuary.",
+    "objectNumber": "1982.318",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/550755",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_010_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_010_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_010_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_011",
+    "name": "Statue of a goddess, probably Nehemetaway or Nebethetepet",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Late Period–Ptolemaic Period",
+    "dynasty": "_",
+    "date": "550–300 BCE",
+    "material": "cupreous metal",
+    "description": "The shrine-shaped sistrum sound-box worn as a crown by this figure indicates that either the goddess Nehemet-aui, the consort of Thoth, or Nebethetepet, a manifestation of Hathor, is represented. The features of the goddess suggest a date to the end of the 26th dynasty, or the 30th dynasty. As the kings of the 30th Dynasty built important buildings including a temple to the goddess Nehemet-aui at Hermopolis, the seat of the god Thoth, it is plausible this statue is Nehemetaway.",
+    "objectNumber": "26.7.845",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/553045",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_011_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_011_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_012",
+    "name": "Estate Figure",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1975 B.C.",
+    "material": "Wood, gesso, paint",
+    "description": "This wooden statue depicts a woman carrying a basket of meat on her head and holding a live duck. It was discovered in the tomb of Meketre and may represent an offering bearer or one of the funerary goddesses Isis and Nephthys.",
+    "objectNumber": "20.3.7",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544210",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_012_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_012_back.jpg",
+        "view": "Back"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_013",
+    "name": "Statue of an asymmetrically seated man",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Middle Kingdom–Early New Kingdom",
+    "dynasty": "Dynasty 12–18",
+    "date": "ca. 1981–1550 B.C.",
+    "material": "Yellow limonite (G.L.Finlay)",
+    "description": "_",
+    "objectNumber": "30.8.76",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544175",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_013_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_013_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_013_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_014",
+    "name": "Statuette of a Royal (?) Woman with the Cartouches of Necho II on her Arms",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Late Period, Saite",
+    "dynasty": "Dynasty 26",
+    "date": "610–595 BCE",
+    "material": "Silver",
+    "description": "This nude female figure bears the cartouches of King Necho II and appears to have worn a uraeus. She is richly adorned with jewelry and may be associated with goddesses and the role of the God’s Wife of Amun during the Saite period.",
+    "objectNumber": "30.8.93",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/546746",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_014_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_014_side.jpg",
+        "view": "Side"
+      },
+      {
+        "url": "/artifacts/EG_ST_014_back.jpg",
+        "view": "Back"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_015",
+    "name": "Statue of the military commander Amasis",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Late Period, Saite",
+    "dynasty": "Dynasty 26",
+    "date": "610–570 BCE",
+    "material": "Metagraywacke",
+    "description": "The statue depicts the general Amasis, identified by his name and titles. He served under Necho II, Psamtik II, and Apries, and was one of the leaders of a military expedition to Nubia under Psamtik II. The face is characteristic of the mid-26th Dynasty",
+    "objectNumber": "66.99.68",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545935",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_015_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_015_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_015_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_016",
+    "name": "Statuette of Harbes with a figure of Osiris",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Late Period, Saite Period",
+    "dynasty": "Dynasty 26",
+    "date": "595–589 BCE",
+    "material": "Metagraywacke",
+    "description": "The statue depicts Harbes, an official of Pharaoh Psamtik II, protecting a figure of the god Osiris. He served as Chief Scribe of the Great Prison and was associated with the temples of Karnak and Thebes. The statue reflects the typical Saite style of the period.",
+    "objectNumber": "19.2.2",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/546748",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_016_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_016_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_016_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_017",
+    "name": "Kneeling statue of Amenopetemhat holding the Hathor emblem",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Late Period, Saite Period",
+    "dynasty": "Dynasty 26",
+    "date": "664–610 BCE",
+    "material": "Metagraywacke",
+    "description": "The statue depicts Amenope-em-hat, an official who held titles related to overseeing singers. He holds a cult object associated with the goddess Hathor. The statue reflects the Late Period's attempt to imitate the classic styles of the Old and Middle Kingdoms.",
+    "objectNumber": "24.2.2",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/548362",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_017_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_017_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_017_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_018",
+    "name": "The General Tjahapimu",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Late Period",
+    "dynasty": "Dynasty 30",
+    "date": "360–343 BCE",
+    "material": "Metagraywacke",
+    "description": "The statue depicts General Tjahapimu, father of Nectanebo II and a prominent political figure. He supported his son in seizing the crown and becoming king of Egypt. The statue is characterized by a high polish and tensed muscles that give it a sense of energy.",
+    "objectNumber": "08.205.1",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/551806",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_018.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_019",
+    "name": "Statuette of an ancestral king",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Late Period–Early Ptolemaic Period",
+    "dynasty": "Dynasty 30 or later",
+    "date": "380–246 BCE",
+    "material": "Wood, formerly clad with lead sheet",
+    "description": "This extraordinary wooden figure depicts a human-headed divine being wearing pharaonic regalia and performing a ritual gesture. Figures of this type were associated with divine processions and royal ceremonies. The statue was likely part of a temple's ritual equipment.",
+    "objectNumber": "2003.154",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/547689",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_019_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_019_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_019_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_020",
+    "name": "Statuette of Merer",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 10–11",
+    "date": "ca. 1981–1802 B.C.",
+    "material": "Wood, paint, Gesso",
+    "description": "The statues belonged to Merer, a Scribe of Divine Offerings. Their short kilts are decorated with spells from the Coffin Texts, including prayers to Osiris.",
+    "objectNumber": "10.176.60",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544205",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_020_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_020_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_020_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_021",
+    "name": "Yuny and His Wife Renenutet",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "New Kingdom, Ramesside Period",
+    "dynasty": "Dynasty 19",
+    "date": "ca. 1299–1290 BCE",
+    "material": "Limestone, paint",
+    "description": "The figures depict Yuny, a chief royal scribe, seated with his wife Renenutet, a singer of Amun-Re. The couple are shown wearing elaborate wigs and fine linen clothing, with Renenutet holding a menat necklace. The statue reflects affection and family relationships through scenes of offerings between the couple and their family.",
+    "objectNumber": "15.2.1",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544740",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_021_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_021_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_021_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_022",
+    "name": "Block Statue of a Prophet of Montu and Scribe Djedkhonsuefankh, son of Khonsumes and Taat",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Third Intermediate Period (Kushite)–Late Period",
+    "dynasty": "Dynasty 25–26",
+    "date": "690–610 BCE",
+    "material": "Gabbro",
+    "description": "The statue depicts Djedkhonsuiuefankh, a member of an illustrious family of priests at Thebes. The block statue style was popular in the late 25th and early 26th Dynasties, emphasizing the face and stern expression. The statue includes inscriptions giving his name, titles, and parentage, as well as an appeal for offerin",
+    "objectNumber": "07.228.27",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/547694",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_022_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_022_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_022_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_023",
+    "name": "Statuette of a Cloaked Man",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Middle Kingdom",
+    "dynasty": "Mid-Dynasty 12 or later",
+    "date": "ca. 1850 B.C.",
+    "material": "Yellow limestone",
+    "description": "The sculptor of this small masterpiece transformed the traditional left-leg-forward stance into a depiction of movement that serves as a charming counterpoint to the man’s serious demeanor",
+    "objectNumber": "66.123.1",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544180",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_023_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_023_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_023_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_024",
+    "name": "Statue fragment",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12–13",
+    "date": "ca. 1981–1640 B.C.",
+    "material": "Granitodiorite",
+    "description": "_",
+    "objectNumber": "34.1.2",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/556794",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_024_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_024_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_024_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_025",
+    "name": "Statue of Idi",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Old Kingdom",
+    "dynasty": "Dynasty 6",
+    "date": "ca. 2200 BCE",
+    "material": "Limestone",
+    "description": "The statue depicts Idi, a high official of the Sixth Dynasty. His animated facial features and minimally modeled body reflect a style that originated in Saqqara during the late Fifth Dynasty and spread to the provinces during the Sixth Dynasty.",
+    "objectNumber": "37.2.2",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/543999",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_025_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_025_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_025_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_026",
+    "name": "Statue of Horwedja",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Ptolemaic Period",
+    "dynasty": "_",
+    "date": "1st century BCE",
+    "material": "Limestone",
+    "description": "_",
+    "objectNumber": "06.1232.27",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/571624",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_026_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_026_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_026_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_027",
+    "name": "Ritual Statuette of Thutmose III",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1479–1425 BCE",
+    "material": "Black bronze, gold inlay",
+    "description": "The bronze statuette depicts King Tuthmosis III kneeling and offering wine or milk to a god. Its athletic style dates it to the mid-Dynasty 18. It is the earliest known New Kingdom royal bronze statuette and is decorated with gold inlays.",
+    "objectNumber": "1995.21",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/547772",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_027_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_027_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_027_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_028",
+    "name": "Statue of Kneeling Captive",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Old Kingdom",
+    "dynasty": "Dynasty 6",
+    "date": "ca. 2246–2152 BCE",
+    "material": "Limestone, paint",
+    "description": "This statue represents a bound foreign captive and dates to the reign of Pepi II. It reflects the Egyptian practice of depicting foreign captives as symbols of subjugation. The figure's facial features follow the artistic style of the late Fifth Dynasty, while his stretched muscles emphasize his restrained position.",
+    "objectNumber": "47.2",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/543869",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_028_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_028_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_028_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_029",
+    "name": "Seated statue of Kay",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12–13",
+    "date": "ca. 1950–1640 B.C",
+    "material": "Granodiorite",
+    "description": "_",
+    "objectNumber": "33.1.3",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/558020",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_029_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_029_side1.jpg",
+        "view": "Side"
+      },
+      {
+        "url": "/artifacts/EG_ST_029_side2.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_030",
+    "name": "Seated Statue of King Menkaure",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Old Kingdom",
+    "dynasty": "Dynasty 4",
+    "date": "ca. 2490–2472 BCE",
+    "material": "Indurated limestone",
+    "description": "This unfinished limestone statuette depicts King Menkaure seated in a traditional pose. It was found in a sculptor's workshop near his pyramid's valley temple and is one of fourteen unfinished statuettes discovered there. The king wears the nemes headcloth and false beard, with traces of the uraeus on his brow.",
+    "objectNumber": "37.6.1",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/543935",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_030_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_030_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_030_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_031",
+    "name": "Large Kneeling Statue of Hatshepsut",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1473–1458 BCE",
+    "material": "Granite",
+    "description": "This kneeling statue depicts Hatshepsut as an ideal Egyptian king. She wears the traditional royal regalia, including the nemes headcloth, false beard, and shendyt-kilt. The statue was made to flank the processional pathway of Hatshepsut's temple at Deir el-Bahri.",
+    "objectNumber": "30.3.2",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544447",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_031_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_031_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_031_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_032",
+    "name": "Statue of a seated baboon",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Late Period–Ptolemaic Period",
+    "dynasty": "_",
+    "date": "4th century BCE",
+    "material": "Limestone, paint",
+    "description": "This statue represents a sacred baboon and was found in the Sacred Animal Necropolis at North Saqqara. Its smooth treatment of the head and shoulder mane reflects the artistic style of the Late Period and the introduction of other baboon species into Egypt.",
+    "objectNumber": "1971.51",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/551502",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_032_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_032_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_032_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_033",
+    "name": "Statue of Wepwawet and Isis-Hathor",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "New Kingdom, Ramesside Period",
+    "dynasty": "Dynasty 19",
+    "date": "ca. 1290–1224 BCE",
+    "material": "Limestone",
+    "description": "The statue represents Isis and Wepwawet, dedicated by the Royal Scribe and Overseer of the Granaries, Siase. It was made in Assiut and features inscriptions containing prayers to the two gods and to Osiris.",
+    "objectNumber": "17.2.5",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544742",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_033_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_033_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_033_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_034",
+    "name": "Pair Statue of Neferkhawet and Rennefer",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1479–1425 BCE",
+    "material": "Granodiorite",
+    "description": "This pair statue depicts Rennefer, the House Mistress, and Neferkhawet, the Overseer of Craftsmen. It was made for a funerary chapel and is carved from granodiorite. The statue includes prayers for the deceased and images of their family members.",
+    "objectNumber": "2012.412",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/591184",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_034_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_034_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_034_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_035",
+    "name": "Statue of a Seated Man in a Cloak",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 13",
+    "date": "ca. 1802–1640 B.C.",
+    "material": "Limestone",
+    "description": "The large wig shows that this small cloaked figure was carved during the Thirteenth Dynasty. The eyes and eyebrows are shaped archaistically in the manner of the early Middle Kingdom.",
+    "objectNumber": "30.8.73",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544171",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_035_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_035_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_035_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_036",
+    "name": "Upper part of a statue of Thutmose III",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1479–1425 BCE",
+    "material": "Indurated limestone",
+    "description": "This limestone torso and head was discovered at the mortuary temple of Mentuhotep II at Deir el-Bahri. The original face was found separately and is now in the Egyptian Museum in Cairo, while casts of the face and torso are displayed together with the Metropolitan torso.",
+    "objectNumber": "07.230.3",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/553922",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_036_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_036_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_036_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_ST_037",
+    "name": "Isis with Horus",
+    "civilization": "Ancient Egypt",
+    "category": "Statues",
+    "period": "Ptolemaic Period",
+    "dynasty": "_",
+    "date": "332–30 BCE",
+    "material": "Statue: marble; Base: limestone",
+    "description": "Isis with her son Horus seated on her lap is sculpted here in a marble with a distinctive bluish cast. It is notable that dense whitish stones are popular choices for statuettes of the goddess and her son. The statuette fits into a separate ancient base of limestone.",
+    "objectNumber": "1979.180a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/552064",
+    "hall": "sculptures",
+    "images": [
+      {
+        "url": "/artifacts/EG_ST_037_front.jpg",
+        "view": "Front"
+      },
+      {
+        "url": "/artifacts/EG_ST_037_back.jpg",
+        "view": "Back"
+      },
+      {
+        "url": "/artifacts/EG_ST_037_side.jpg",
+        "view": "Side"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_001",
+    "name": "Sarcophagus of the Hathor Priestess Henhenet",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 11",
+    "date": "ca. 2051–2030 B.C.",
+    "material": "Limestone, sandstone, paint",
+    "description": "This massive limestone sarcophagus belonged to Henhenet, who was buried beneath the platform of King Mentuhotep II's temple at Deir el-Bahri. The sarcophagus was made of several limestone slabs and decorated with inscriptions. A wooden coffin containing her mummy was found inside.",
+    "objectNumber": "07.230.1a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544207",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_001.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_002",
+    "name": "Sarcophagus of Mindjedef",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Old Kingdom",
+    "dynasty": "Dynasty 4",
+    "date": "ca. 2520–2472 BCE",
+    "material": "Granite",
+    "description": "This red granite sarcophagus belonged to Mindjedef, who lived during the mid- to late 4th Dynasty. It was found in his tomb near Khufu's pyramid. The sarcophagus bears an offering prayer to the deceased, identified as a hereditary prince, sealer of Lower Egypt, and king's son.",
+    "objectNumber": "54.80a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/552235",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_002.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_003",
+    "name": "Sarcophagus of Usermontu",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "New Kingdom, Ramesside",
+    "dynasty": "Dynasty 19",
+    "date": "ca. 1290–1224 BCE",
+    "material": "Granite",
+    "description": "This anthropoid sarcophagus belonged to Usermontu, High Priest of Montu and Priest of Amun during the reign of Ramesses II. The pink granite sarcophagus depicts Usermontu with a long wig, divine beard, and crossed hands holding a djed pillar and tit amulet. It is decorated with inscriptions and protective funerary deities.",
+    "objectNumber": "17.190.2042a–c",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/547688",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_003.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_004",
+    "name": "Sarcophagus of Djedhor",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Ptolemaic Period",
+    "dynasty": "_",
+    "date": "ca. 200–150 BCE",
+    "material": "Limestone",
+    "description": "Djedhor was a royal scribe as well as a priest of Min and Hathor. Besides his name and titles, the inscription on his stone sarcophagus also mentions his mother Tikas. Faint traces of paint are found on the pupils.",
+    "objectNumber": "11.154.7a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/551144",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_004.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_005",
+    "name": "Sarcophagus of Harsiese",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Late Period, Saite",
+    "dynasty": "Dynasty 26",
+    "date": "664–525 BCE",
+    "material": "Limestone",
+    "description": "This rectangular sarcophagus belonged to the priest Harsiese, son of Djedbastetiuefankh. It is decorated with palace-façade paneling and images of deities and demons from the Egyptian underworld, protecting Harsiese and guiding him to the afterlife. Its design reflects much older Egyptian sarcophagus styles.",
+    "objectNumber": "68.23a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/552623",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_005.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_006",
+    "name": "Sarcophagus of Harkhebit",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Late Period (Saite)",
+    "dynasty": "Dynasty 26, mid to late",
+    "date": "595–526 BCE",
+    "material": "Greywacke",
+    "description": "This anthropoid sarcophagus belonged to Horkhebit, a high official of early Dynasty 26. It was found in his tomb at Saqqara and is a masterpiece of late Egyptian hard-stone carving. The sarcophagus has a broad face, smooth body, and inscriptions from the Book of the Dead.",
+    "objectNumber": "07.229.1a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/548211",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_006.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_007",
+    "name": "Sarcophagus of Isetirdiset",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Late Period–Ptolemaic Period",
+    "dynasty": "Dynasty 30 or later",
+    "date": "380–30 BCE",
+    "material": "Limestone, paint",
+    "description": "This limestone sarcophagus belonged to Isetirdiset, daughter of Tadiuser, and was discovered at Saqqara. She is depicted with a divine beard and tripartite wig, identifying her with Osiris. The sarcophagus is decorated with a winged scarab, figures of protective deities, and inscriptions from the Book of the Dead.",
+    "objectNumber": "11.154.6a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/558298",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_007.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_008",
+    "name": "Outer coffin of the Child Myt",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 11",
+    "date": "ca. 2051–2030 B.C.",
+    "material": "Wood (ficus sycomorus), paint",
+    "description": "This is the outer coffin of the child Myt, who was buried in a set of two wooden coffins inside a limestone sarcophagus. Her coffin is decorated with the wedjat eyes, which were placed near the mummy's head, and her name is written with a seated cat hieroglyph.",
+    "objectNumber": "26.3.9a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545320",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_008.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_009",
+    "name": "Facsimile of the painting on the inner back side of the sarcophagus of Aashyt",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "First Intermediate Period–Middle Kingdom",
+    "dynasty": "Dynasty 11",
+    "date": "ca. 2051–2030 B.C.",
+    "material": "Tempera on paper",
+    "description": "_",
+    "objectNumber": "48.105.31",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544536",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_009.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_010",
+    "name": "Facsimile of the south side of the sarcophagus of King Haremhab",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Twentieth Century; original New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "1910–1911; original ca. 1314–1300 BCE",
+    "material": "Tempera on Paper",
+    "description": "This facsimile painting copies the south side of the sarcophagus of Haremhab in his tomb (KV 57) in the Valley of the Kings. The painting was executed by Lancelot Crane for Theodore M. Davis and was published in Davis's publication of the tomb.",
+    "objectNumber": "23.2.77",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/566542",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_010.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_011",
+    "name": "Outer Coffin of Nephthys",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1961–1878 B.C.",
+    "material": "Painted sycomore and ziziphus wood, gold leaf",
+    "description": "The mummified body of Nephthys (11.150.15c) was buried in a coffin set that included an outer rectangular wooden coffin and an inner mummy-shaped coffin (11.150.15b) made out of cartonnage (layers of linen with plaster). On the outer coffin is her name and her title \"mayor’s daughter,\" but both are a later addition, indicating that the coffin was originally made for another person.",
+    "objectNumber": "11.150.15a",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/558152",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_011.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_012",
+    "name": "Coffin of Ukhhotep, son of Hedjpu",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1802 B.C.",
+    "material": "Wood (Abies sp. or Cedrus sp.)",
+    "description": "This coffin belonged to the chief treasurer Ukhhotep, son of Hedjpu. Its exterior is decorated with a yellow-painted eye panel and hieroglyphic texts, while the interior features ritual objects, food offerings, and spells from the Coffin Texts.",
+    "objectNumber": "12.182.132a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/546303",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_012.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_013",
+    "name": "Outer Coffin of Tabakenkhonsu: Jackal from Top",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Third Intermediate Period",
+    "dynasty": "Dynasty 25 (Kushite)",
+    "date": "ca. 721–664 BCE",
+    "material": "Wood, gesso, paint, stucco",
+    "description": "The outer coffin of Tabakenkhonsu (96.4.1a, b) was adorned with three-dimensional figures of this recumbent jackal and six falcons (96.4.1d-i).",
+    "objectNumber": "96.4.1c",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/590975",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_013.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_014",
+    "name": "Mummy of Nesiamun",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Third Intermediate Period (Kushite)",
+    "dynasty": "Dynasty 25 (Kushite)",
+    "date": "ca. 721–664 BCE",
+    "material": "Mummified human body, linen, mummification material",
+    "description": "This coffin belonged to a man named Nesiamun. His mummified body remains inside the closed coffin. The coffin's inscription identifies his parents as Bakenamun and Tahathor.",
+    "objectNumber": "26.3.12",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/575557",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_014.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_015",
+    "name": "Coffin of Khnumhotep",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1802 B.C.",
+    "material": "Painted wood (Ficus sycomorus)",
+    "description": "This coffin belonged to Khnumhotep and dates to the mid- to late Twelfth Dynasty. Its exterior is decorated with hieroglyphic inscriptions, palace-façade motifs, and large eyes. The palace-façade design was inspired by the enclosure wall of King Djoser's pyramid complex.",
+    "objectNumber": "12.182.131a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544323",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_015.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_016",
+    "name": "Coffin of Ikhet",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 13",
+    "date": "ca. 1802–1640 B.C.",
+    "material": "Sycomore wood",
+    "description": "This coffin belonged to a man named Ikhet. It is decorated with an eye panel and a polychrome palace façade with a double-door false door, through which the spirit could leave and re-enter the coffin. Its decoration is similar to another coffin belonging to Netnefret.",
+    "objectNumber": "32.3.430a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544365",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_016.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_017",
+    "name": "Outer coffin of Hapiankhtifi",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1802 B.C.",
+    "material": "Coniferous wood, paint, iron bolts, brass straps",
+    "description": "This large outer coffin belonged to the steward Hapiankhtifi and was found in a pit tomb at Meir. It contained two smaller coffins. The exterior is decorated with inscriptions, wedjat eyes, and palace-façade motifs, while the interior contains objects and spells from the Coffin Texts intended to protect and guide him in the afterlife.",
+    "objectNumber": "12.183.11a.1, .2",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545442",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_017.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_018",
+    "name": "Sarcophagus of Wereshnefer",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Dynasty 30–early Ptolemaic Period",
+    "dynasty": "_",
+    "date": "380–300 BCE",
+    "material": "Granodiorite",
+    "description": "This large sarcophagus belonged to Wereshnefer, a priest of several goddesses, and was found at Saqqara. Its body is decorated with scenes from the Amduat depicting the sun god's journey through the twelve hours of night. The lid represents the day sky and the sun's rebirth, symbolizing Wereshnefer's journey from death to life.",
+    "objectNumber": "14.7.1a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/549534",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_018.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_019",
+    "name": "Coffin of Khnumnakht",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Late 12 to mid-13 Dynasty",
+    "date": "ca. 1850–1750 B.C.",
+    "material": "Wood, paint",
+    "description": "This painted coffin belonged to Khnumnakht, whose identity is otherwise unknown. Its decoration includes an architectural façade with a false door and two eyes facing east, symbolizing sunrise and rebirth. The exterior also contains invocations to deities associated with death and rebirth, including Osiris and Anubis.",
+    "objectNumber": "15.2.2a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544326",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_019.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_020",
+    "name": "Shabti and Coffin of the King's Son Wahneferhotep",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12–13",
+    "date": "ca. 1981–1640 B.C.",
+    "material": "Wood, paint, gold leaf.",
+    "description": "This miniature coffin is inscribed with funerary spells and contained a shabti wearing a modified nemes head covering. The shabti spell allowed the owner to avoid labor in the afterlife. The set was found near the pyramid of Senwosret I, likely as a votive offering.",
+    "objectNumber": "14.3.69–.70-related",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/698625",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_020.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_021",
+    "name": "Miniature coffin of Saiah",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 11",
+    "date": "ca. 2051–1981 B.C.",
+    "material": "Wood",
+    "description": "_",
+    "objectNumber": "22.3.12b, c",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545283",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_021.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_022",
+    "name": "Shabti and Coffin",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "New Kingdom",
+    "dynasty": "Early Dynasty 18",
+    "date": "ca. 1550–1425 BCE",
+    "material": "Wood, ink",
+    "description": "The inscription on the under side of the coffin lid states that it was \"made by the sculptor Neferhebef.\" The shabti inside is inscribed with a version of the standard shabti text written in hieratic script. The lid would have been secured to the coffin with pegs.",
+    "objectNumber": "90.6.93a–c",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/554768",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_022.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_023",
+    "name": "Coffin of Ahmose",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "New Kingdom",
+    "dynasty": "early Dynasty 18",
+    "date": "ca. 1550–1458 BCE",
+    "material": "Sycomore wood, stucco, paint",
+    "description": "This anthropoid coffin belonged to Ahmose, son of Nakht. Made of large wooden planks covered with stucco, it is decorated with bands representing linen wrappings, a broad collar, a winged vulture, and large eyes. Figures of Ahmose's family and the goddesses Isis and Nephthys appear on the coffin, along with offering prayers to Osiris and Amun-Re.",
+    "objectNumber": "14.10.2a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/543865",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_023.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_024",
+    "name": "Coffin of Hekaib-Hapy",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Second Intermediate Period",
+    "dynasty": "Dynasty 13",
+    "date": "ca. 1640–1550 B.C.",
+    "material": "Sycomore wood",
+    "description": "_",
+    "objectNumber": "32.3.427a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/555882",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_024.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_025",
+    "name": "Mummy of Khnumhotep with mask and broad collar",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1802 B.C.",
+    "material": "Mummified human body, linen, mummification material, painted and gilded cartonnage, ebony, obsidian, travertine (Egyptian alabaster), faience",
+    "description": "This mummified body belonged to Khnumhotep, an estate manager or steward. He wears a faience collar and a gold funerary mask with a uraeus and straight beard, identifying him with a divine king. These features transform Khnumhotep into an avatar of Osiris, god of resurrection and king of the afterlife.",
+    "objectNumber": "12.182.131c",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544322",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_025.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_026",
+    "name": "Coffin and corn mummy with Osiris mask",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Late Period–Ptolemaic Period",
+    "dynasty": "Dynasty 30 or later",
+    "date": "380–200 BCE",
+    "material": "coffin: wood, paint",
+    "description": "These falcon-headed coffins contained symbolic Osiris mummies made of grain and sand rather than actual mummies. They are associated with the funerary deity Ptah-Sokar-Osiris. The coffins were used in annual rites connected with the mysteries of Osiris, where the growth of the grain symbolized new life.",
+    "objectNumber": "58.98a–d",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/570755",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_026.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_027",
+    "name": "Embalming Coffin",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Late Period",
+    "dynasty": "Dynasty 26",
+    "date": "ca. 650–625 BCE",
+    "material": "Wood, paste",
+    "description": "This coffin was discovered at Deir el-Bahri as part of an embalming cache. It contained mummification materials, including natron and sawdust. The undecorated coffin is shaped as a sah, representing a body transformed through embalming, and bears the name Khaemhor on the left shoulder.",
+    "objectNumber": "26.3.13a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/552629",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_027.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_028",
+    "name": "Coffin of Teti",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Early New Kingdom",
+    "dynasty": "early Dynasty 18",
+    "date": "ca. 1550–1458 BCE",
+    "material": "Wood (ficus sycomorus), paint, mortar, plaster, stucco",
+    "description": "This large rectangular coffin most likely dates to the late 17th or early 18th Dynasty. It is decorated with checkerboard patterns, scenes of mourners, offerings, a funerary boat, and offering bearers. Isis, Nephthys, and Anubis appear on the ends, while the lid bears an offering prayer dedicated to Teti. The coffin was discovered at Birabi in western Thebes.",
+    "objectNumber": "12.181.302a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/552356",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_028.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_029",
+    "name": "Shabti and Shabti Coffin",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Second Intermediate Period–early New Kingdom",
+    "dynasty": "Dynasty 17–18",
+    "date": "ca. 1580–1479 BCE",
+    "material": "Mud, wood",
+    "description": "_",
+    "objectNumber": "14.10.10a–c",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/552366",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_029.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_030",
+    "name": "Canopic Coffin in the Form of Imseti",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Third Intermediate Period",
+    "dynasty": "Dynasty 22",
+    "date": "ca. 924–891 BCE",
+    "material": "Wood (sycamore), paint, stucco",
+    "description": "This miniature coffin represents Imseti, one of the Four Sons of Horus who protected the internal organs during mummification. It was designed to hold embalmed viscera and depicts Imseti with a human head, as guardian of the liver.",
+    "objectNumber": "28.3.39",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/559933",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_030.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_031",
+    "name": "Rishi coffin of Puhorsenbu",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Second Intermediate Period–Early New Kingdom",
+    "dynasty": "Dynasty 17–18",
+    "date": "ca. 1580–1479 BCE",
+    "material": "Sycomore wood, stucco, paint",
+    "description": "This rishi coffin is a fine example of coffins made in the Theban area during Dynasty 17 and early Dynasty 18. It features a delicately modeled pink-painted face, an abstract feather pattern, and a broad collar with a vulture pendant design.",
+    "objectNumber": "30.3.7a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/548510",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_031.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_032",
+    "name": "Inner Coffin of the Chantress of Amun-Re Henettawy",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Third Intermediate Period",
+    "dynasty": "late Dynasty 21",
+    "date": "ca. 1000–945 BCE",
+    "material": "Wood, gesso, paint",
+    "description": "This inner coffin belonged to Henettawy, a mistress of the house and singer of Amun-Re, who died during the Third Intermediate Period. The coffin is decorated with images of Osiris, Isis, Nephthys, the Four Sons of Horus, Anubis, and solar symbols associated with rebirth and protection in the afterlife.",
+    "objectNumber": "25.3.183a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/548265",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_032.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_033",
+    "name": "Rishi coffin of the Lady Rini",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Second Intermediate Period",
+    "dynasty": "Dynasty 17",
+    "date": "ca. 1640–1550 B.C.",
+    "material": "Wood (ficus sycomorus), stucco, paint, paraffin",
+    "description": "Rishi coffins like this one are characterized by the feather pattern painted on their lids and by their wedge-shaped faces. They are unique to Thebes in Dynasty 17 and early Dynasty 18. This example is very similar to 12.181.301, which was probably made in the same workshop.",
+    "objectNumber": "12.181.299a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544788",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_033.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_034",
+    "name": "Outer Coffin of Khonsu",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "New Kingdom, Ramesside",
+    "dynasty": "Dynasty 19",
+    "date": "ca. 1290–1224 BCE",
+    "material": "Wood, gesso, paint, varnish",
+    "description": "This coffin belonged to Khonsu, son of Sennedjem and Iineferty, who was buried in his father's tomb. The deceased is shown wearing a tripartite striated wig and holding the djed symbol for stability and the tit symbol for protection.",
+    "objectNumber": "86.1.1a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544704",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_034.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_035",
+    "name": "Outer Coffin of the Chantress of Amun-Re Henettawy",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Third Intermediate Period",
+    "dynasty": "late Dynasty 21",
+    "date": "ca. 1000–945 BCE",
+    "material": "Wood, gesso, paint, varnish",
+    "description": "This outer coffin belonged to Henettawy, a Mistress of the House and Singer of Amun-Re, who died at the age of twenty-one. The coffin is decorated with protective and funerary imagery, including winged wedjat eyes, uraeus cobras, Horus falcons, a scarab symbolizing rebirth, and figures of Anubis, Osiris, Isis, and Nephthys.",
+    "objectNumber": "25.3.182a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/548264",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_035.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_036",
+    "name": "Coffin of Nesiamun",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Third Intermediate Period (Kushite)",
+    "dynasty": "Dynasty 25 (Kushite)",
+    "date": "ca. 721–664 BCE",
+    "material": "Wood, paint, resin",
+    "description": "Discovered by the Metropolitan Museum during its 1922-23 excavations in Thebes, this coffin holds the remains of a man named Nesiamun. The inscription down the center of the lid is an offering prayer asking for food, incense, and other afterlife necessities. It identifies Nesiamun as the son of Bakenamun and Tahathor, but gives no clue to his occupation.",
+    "objectNumber": "26.3.11a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/548297",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_036.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_037",
+    "name": "Anthropoid Coffin of a Woman",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1473–1458 BCE",
+    "material": "Wood, gesso, paint",
+    "description": "This coffin belonged to an anonymous elderly woman who was interred on the hillside of Sheikh Abd el Qurna in a chamber constructed of rough rock slabs. Both box and lid are crudely hollowed out of two sections of a sycomore log, and the painted decoration, consisting of a blue and yellow wig cover, a broad collar, and uninscribed body bands, is rather clumsy.",
+    "objectNumber": "36.3.184a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/549021",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_037.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_038",
+    "name": "Shabti Coffin of Thutmose IV",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1396–1386 BCE",
+    "material": "Faience",
+    "description": "_",
+    "objectNumber": "30.8.26a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/548475",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_038.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_039",
+    "name": "Anthropoid-coffin-form canopic container inscribed with the name of Duamutef",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1802 B.C.",
+    "material": "Wood, paint",
+    "description": "_",
+    "objectNumber": "12.182.61a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/546311",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_039.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_040",
+    "name": "Rishi coffin",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Second Intermediate Period",
+    "dynasty": "Dynasty 17",
+    "date": "ca. 1640–1550 B.C.",
+    "material": "Wood (ficus sycomorus), stucco, paint, paraffin",
+    "description": "Rishi coffins like this one are characterized by the feather pattern painted on their lids and by their wedge-shaped faces. They are unique to Thebes in Dynasty 17 and early Dynasty 18. For other examples of this type, see 12.181.299; 30.3.4a, b–30.3.7a, b.",
+    "objectNumber": "12.181.301a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/546956",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_040.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_041",
+    "name": "Mask and Foot Cover of \"Corn Mummy\"",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Ptolemaic Period",
+    "dynasty": "_",
+    "date": "400–250 BCE",
+    "material": "Gilded wax on a reconstructed body of ancient linen",
+    "description": "A reconstructed body of ancient linen was created in the 1940s in order to display this mask and foot cover. Originally they belonged to a similarly shaped figure that was filled with grain, which is why such figures are called \"corn mummies.\" They represent the god Osiris and, since the grain could sprout, they symbolized new life.",
+    "objectNumber": "44.6.1",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545952",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_041.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_042",
+    "name": "Rishi Coffin",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1550–1300 BCE",
+    "material": "Wood, stucco, paint",
+    "description": "_",
+    "objectNumber": "12.181.300a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/554324",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_042.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_043",
+    "name": "Canopic Coffin in the Form of Duamutef",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Third Intermediate Period",
+    "dynasty": "Dynasty 22",
+    "date": "ca. 924–891 BCE",
+    "material": "Wood (sycamore), paint, stucco",
+    "description": "This miniature coffin represents Duamutef, one of the Four Sons of Horus who protected the internal organs during mummification. It was designed to hold embalmed viscera and depicts Duamutef with a jackal head, as guardian of the stomach.",
+    "objectNumber": "28.3.38a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/559932",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_043.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_044",
+    "name": "Mummy with a Painted Mask Depicting a Woman Holding a Goblet",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Roman Period",
+    "dynasty": "_",
+    "date": "270–280 CE",
+    "material": "Mummified human body, linen, plaster, paint, mummification material",
+    "description": "This mummified body belongs to an unidentified woman and retains its original linen wrappings. She wears a white tunic with black clavi and a mantle decorated with greenish-black orbiculi. The burial dates to the Roman Period and was found near the temple of Mentuhotep II at Deir el-Bahri.",
+    "objectNumber": "25.3.219",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/547758",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_044.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_045",
+    "name": "Falcon-form case containing a corn mummy",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Ptolemaic Period",
+    "dynasty": "_",
+    "date": "332–30 BCE",
+    "material": "Painted gessoed wood; mummy: linen, resin, fiber",
+    "description": "This falcon-headed coffin contains a symbolic Osiris mummy made of grain and sand rather than an actual mummy. It is associated with the funerary deity Ptah-Sokar-Osiris and was used in annual rites connected with the mysteries of Osiris. This example is associated with Tuna el-Gebel.",
+    "objectNumber": "2018.628a–c",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/551556",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_045.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_046",
+    "name": "Ptah-Sokar-Osiris Figure of Pakherenkhonsu",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Third Intermediate Period",
+    "dynasty": "Dynasty 25 (Kushite)",
+    "date": "ca. 721–664 BCE",
+    "material": "Wood, gesso, paint",
+    "description": "This Ptah-Sokar-Osiris figure represents the merging of the gods Ptah, Sokar, and Osiris. It was inscribed for Pakerenkhonsu, a doorkeeper of the House of Amun. The figure features a green face symbolizing fertility and rebirth, with ostrich plumes and a sun disk representing the solar cycle and eternal renewal.",
+    "objectNumber": "28.3.48",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/550795",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_046.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_047",
+    "name": "Cartonnage fragment",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Roman Period",
+    "dynasty": "_",
+    "date": "100–300 CE",
+    "material": "Linen, stucco, paint",
+    "description": "_",
+    "objectNumber": "13.182.43",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/552248",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_047.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_048",
+    "name": "Sacred animal mummy in the form of a falcon",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Late Period–Roman Period",
+    "dynasty": "_",
+    "date": "ca. 400 BCE–100 CE",
+    "material": "Linen, unidentified contents (no animal remains), mummification materials",
+    "description": "This animal mummy was intended to represent a falcon associated with an Egyptian god. X-rays revealed no recognizable bones, suggesting that it is a “substitute” mummy containing no actual animal remains. Animal mummies were often prepared and deposited in large numbers as manifestations or offerings connected with animal cults.",
+    "objectNumber": "90.6.107",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/547744",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_048.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_049",
+    "name": "Funerary Mask of Estate Manager Wah",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1975 B.C.",
+    "material": "Cartonnage, wood, paint, gold foil",
+    "description": "This mummy mask belonged to Wah, an estate manager of a wealthy nobleman. Its face is covered with gold foil, with blue hair and a painted broad collar. The gold skin and blue hair reflect the Egyptian association of the gods with gold and lapis lazuli.",
+    "objectNumber": "40.3.54",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545116",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_049.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SC_050",
+    "name": "Canopic Chest of Khonsu",
+    "civilization": "Ancient Egypt",
+    "category": "Sarcophagi/Coffins",
+    "period": "New Kingdom, Ramesside",
+    "dynasty": "Dynasty 19",
+    "date": "ca. 1290–1224 BCE",
+    "material": "Wood, gesso, paint, varnish, linen string",
+    "description": "This canopic box belonged to Khonsu and was designed to hold his four internal organs. It has a shrine-shaped lid and is decorated with Anubis, Isis, Nephthys, Selqet, Neit, and the Four Sons of Horus, who protected the organs.",
+    "objectNumber": "86.1.3a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544708",
+    "hall": "sarcophagi",
+    "images": [
+      {
+        "url": "/artifacts/EG_SC_050.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_001",
+    "name": "Papyrus sheet",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Late Period",
+    "dynasty": "Dynasty 26–30",
+    "date": "664–332 BCE",
+    "material": "Papyrus",
+    "description": "Discovered in the debris from the forecourt of a tomb at Thebes, this group of objects would have belonged to a scribe. Included here are a wooden palette (containing an unused cake of black ink) (a) and three reed brushes (b–d); a skein of thread (e); several sheets of papyrus (h1–3, i); a string to bind the papyrus (f); another stringto tie the papyrus to the palette (g); and linen cloth that had been wrapped around the entire set (j).",
+    "objectNumber": "14.1.393i",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/550134",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_001.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_002",
+    "name": "Heqanakht Papyrus Fragments",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1961–1917 B.C.",
+    "material": "Papyrus, ink",
+    "description": "These papyrus fragments contain letters and accounts written by Heqanakht and one or more scribes. They provide insights into the domestic and financial affairs of a middle-class Egyptian family during the early 12th Dynasty",
+    "objectNumber": "22.3.523a–f",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545452",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_002.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_003",
+    "name": "Papyrus fragment",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 11 or later",
+    "date": "ca. 2030–1640 B.C.",
+    "material": "Papyrus, ink",
+    "description": "According to the style of writing, this letter was written during the Middle Kingdom. However, not enough of it remains to determine anything about its content. Both sides were written on a papyrus that was used before.",
+    "objectNumber": "27.3.159",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545457",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_003.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_004",
+    "name": "Accounts of workforce salaries",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1961–1917 B.C.",
+    "material": "Papyrus, ink",
+    "description": "This papyrus fragment contains accounts of grain and dates given as salaries to a workforce. It records payments made on specific days around the end of the year and the beginning of the new year.",
+    "objectNumber": "22.3.527",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545455",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_004.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_005",
+    "name": "Heqanakht Letter I",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1961–1917 B.C.",
+    "material": "Papyrus, ink",
+    "description": "This is the front side (recto) of Letter I, written probably by Heqanakht himself in hieratic script with black ink. It is addressed to his family and gives instructions about renting land, sending workers to Perhaa, and providing rations for one of them.",
+    "objectNumber": "22.3.516",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545445",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_005.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_006",
+    "name": "Heqanakht Letter V",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1961–1917 B.C.",
+    "material": "Papyrus, ink",
+    "description": "This papyrus contains accounts written as a formal document. The accounts date to years 5 and 8 and concern grain, cattle, bread, and wood.",
+    "objectNumber": "22.3.520",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545449",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_006.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_007",
+    "name": "Papyrus sheet",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Late Period",
+    "dynasty": "Dynasty 26–30",
+    "date": "664–332 BCE",
+    "material": "Papyrus",
+    "description": "Discovered in the debris from the forecourt of a tomb at Thebes, this group of objects would have belonged to a scribe. Included here are a wooden palette (containing an unused cake of black ink) (a) and three reed brushes (b–d); a skein of thread (e); several sheets of papyrus (h1–3, i); a string to bind the papyrus (f); another string to tie the papyrus to the palette (g); and linen cloth that had been wrapped around the entire set (j).",
+    "objectNumber": "14.1.393h.1–.3",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/552619",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_007.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_008",
+    "name": "Letter written in hieratic script on papyrus",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1473–1458 BCE",
+    "material": "Papyrus, ink",
+    "description": "This papyrus letter was written by a man named Tet to his lord, Djehuti, asking him to correct a situation caused by insulting a dependent of the high priest of Heliopolis. The letter was folded and addressed to the recipient on the back of the sheet.",
+    "objectNumber": "27.3.560",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544847",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_008.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_009",
+    "name": "Heqanakht Account VI",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1961–1917 B.C.",
+    "material": "Papyrus, ink",
+    "description": "This papyrus contains letters and accounts written by Heqanakht and one or more scribes. The documents provide insights into the domestic and financial affairs of a middle-class Egyptian family during the early twelfth dynasty.",
+    "objectNumber": "22.3.521",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545450",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_009.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_010",
+    "name": "Fragments of Papyrus",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Late Period, Saite or later",
+    "dynasty": "Dynasty 26 or later",
+    "date": "656 BCE or later",
+    "material": "Papyrus, ink",
+    "description": "These papyrus fragments come from one or more funerary papyri dating to the Saite Period or later.",
+    "objectNumber": "26.3.199–.200",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/553675",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_010.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_011",
+    "name": "Papyrus fragment",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Ptolemaic–Byzantine Period",
+    "dynasty": "_",
+    "date": "4th century BCE–6th century CE or later",
+    "material": "Papyrus, ink",
+    "description": "_",
+    "objectNumber": "O.C.3556",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/557907",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_011.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_012",
+    "name": "Heqanahkt Letter II",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1961–1917 B.C.",
+    "material": "Papyrus, ink",
+    "description": "This papyrus letter describes how Heqanakht’s wife was mistreated by members of his household. Heqanakht advises the recipient to correct their behavior and includes a list of salaries with instructions for their distribution.",
+    "objectNumber": "22.3.517",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545446",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_012.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_013",
+    "name": "Papyrus charm",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Late Period",
+    "dynasty": "Dynasty 25–26",
+    "date": "ca. 721–525 BCE",
+    "material": "Papyrus, ink",
+    "description": "_",
+    "objectNumber": "26.3.226",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/553679",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_013.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_014",
+    "name": "Papyrus charm",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "New Kingdom, Ramesside",
+    "dynasty": "Dynasty 19-20",
+    "date": "ca. 1300–1080 BCE",
+    "material": "Papyrus, ink",
+    "description": "This papyrus (joined with 26.3.225a) is inscribed with an incantation for protection, invoking the eight deities of the Ogdoad in order to protect the individual named in the final line. At the bottom center, a drawing once featured two symmetrically arranged crocodiles facing and attacking a figure positioned between them. The papyrus would have been folded into a small package and worn on a string around the neck.",
+    "objectNumber": "26.3.225b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/553678",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_014.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_015",
+    "name": "Heqanakht's account, written over an effaced letter regarding two female servants",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "early Dynasty 12",
+    "date": "ca. 1956–1953 B.C",
+    "material": "Papyrus, ink",
+    "description": "This papyrus contains an account written by Heqanakht concerning flax and grain. The sheet had been used earlier for a letter about copper and two female servants, traces of which remain visible beneath the later writing.",
+    "objectNumber": "2018.595.1",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/551043",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_015.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_016",
+    "name": "Meketre papyrus",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1975 B.C.",
+    "material": "Papyrus, ink",
+    "description": "These pieces are too fragmentary to allow reconstructing their original context, but the few preserved words on the pieces on right left suggested they were inscribed for an account. A few pieces on the right have faded signs in red ink.",
+    "objectNumber": "22.3.526a–p",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/565440",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_016.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_017",
+    "name": "Papyrus",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Ptolemaic Period",
+    "dynasty": "_",
+    "date": "ca. 250 BCE",
+    "material": "Papyrus, ink",
+    "description": "_",
+    "objectNumber": "09.182.54",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/572083",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_017.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_018",
+    "name": "Papyrus of Sitnebsekhtu, Heqanakht Letter IV",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1961–1917 B.C.",
+    "material": "Papyrus, ink",
+    "description": "This papyrus letter was sent to a woman named Sitnebsekhtu by her daughter, who had the same name. It contains greetings and a request concerning a person named Gereg, but part of the text is missing, so the reason for the request is unknown.",
+    "objectNumber": "22.3.519",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545448",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_018.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_019",
+    "name": "Papyrus Lid",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1328–1318 BCE",
+    "material": "Papyrus, ink",
+    "description": "Part of Tutankhamun's \"embalming cache,\" this was one of about 25 lids found inside a group of large jars that may have held food or drink used for the king's funeral ceremony. The jar it originally covered, with which it was no longer associated, may have contained food, or may have held embalming materials. This is one of six lids made by folding lengths of papyrus back and forth across a center point to create a flat circle.",
+    "objectNumber": "09.184.250",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/550173",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_019.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_020",
+    "name": "Meketre papyrus",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1975 B.C.",
+    "material": "Papyrus, ink",
+    "description": "This letter was written by Netjeriuhem to an unnamed recipient concerning the sending of the writer's subordinate with various types of birds. It has been suggested that the letter was in fact written as an exercise, meant to familiarize the apprentice copying the text with common terms and formulae.",
+    "objectNumber": "22.3.524",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545453",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_020.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_021",
+    "name": "Papyrus fragment",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12–13",
+    "date": "ca. 2030–1640 B.C.",
+    "material": "Papyrus, ink",
+    "description": "_",
+    "objectNumber": "09.180.532",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/546731",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_021.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_022",
+    "name": "Papyrus inscribed with accounts of beer and bulls",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1975 B.C.",
+    "material": "Papyrus, ink",
+    "description": "The subject-matter on the recto (front side of the papyrus), where the beginning is damaged, includes beer, bulls, and possibly land; on the verso (back side of the papyrus), the text begins with: “Account of the land which the Master (life, prosperity and health) gave to the ka-servant Ipy”. This “master” may well have been the deceased for whom Ipy acted as ka-servant (funerary priest). The recto area is divided into squares that contain numbers.",
+    "objectNumber": "22.3.525",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545454",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_022.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_023",
+    "name": "Two papyrus fragments",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12–13",
+    "date": "ca. 1981–1640 B.C.",
+    "material": "Papyrus, ink",
+    "description": "_",
+    "objectNumber": "09.180.537a, b",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/546510",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_023.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_024",
+    "name": "Sheet from the Papyrus of Amenhotep",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1427–1386 BCE",
+    "material": "Papyrus, ink",
+    "description": "Two fragments of a Book of the Dead papyrus in the collection belonged to a man named Amenhotep who was overseer of the builders of Amun. This fragment preserves parts of Chapters 42 and 64. The second fragment preserves Chapter 78.",
+    "objectNumber": "30.8.70a",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/554676",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_024.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_025",
+    "name": "Heqanakht Account VII",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1961–1917 B.C.",
+    "material": "Papyrus, ink",
+    "description": "This papyrus contains an account of emmer wheat and flax owed by Sitnebsekhtu to Heqanakht. The document lists grain stored in different locations, counts sheaves of flax, and includes instructions about salary payments.",
+    "objectNumber": "22.3.522",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545451",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_025.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_026",
+    "name": "Heqanakht Letter (III) to Merisu",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1961–1917 B.C.",
+    "material": "Papyrus, ink",
+    "description": "This papyrus is a letter written by Heqanakht to the Overseer of the Delta, Herunefer. It is a single sheet written in red and black ink and was discovered unopened, tied with string, and sealed with a lump of mud.",
+    "objectNumber": "22.3.518",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545447",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_026.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_027",
+    "name": "Book of the Dead of Khamhor",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Late Period, Saite",
+    "dynasty": "Dynasty 26",
+    "date": "664–525 BCE",
+    "material": "Papyrus, ink",
+    "description": "This Book of Coming Forth by Day, commonly known as the Book of the Dead, was inscribed for the high official Khamhor. The papyrus was found near Tomb MMA 57 and likely came from Khamhor’s burial. Parts of the same papyrus are held by other museums.",
+    "objectNumber": "25.3.212a–g",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/590941",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_027.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_028",
+    "name": "Funerary Papyrus of Nauny",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Third Intermediate Period",
+    "dynasty": "Dynasty 21",
+    "date": "ca. 1051–1002 BCE",
+    "material": "Papyrus, ink",
+    "description": "This funerary papyrus was folded eight times and placed across the knees of Nauny’s mummy. It contains a Litany of Re, depicting the sun god in different forms along with mummiform figures associated with Nauny",
+    "objectNumber": "30.3.32",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545191",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_028.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_029",
+    "name": "Religious text of Tanaweruow, daughter of Hartophnakhthes and Tatita",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Roman Period, Nero",
+    "dynasty": "_",
+    "date": "54–68 CE",
+    "material": "Papyrus, ink",
+    "description": "This papyrus is a religious mortuary text written for the deceased woman Tanaweruow. It describes the funerary rituals performed by her father, Hartophnakthes, including preparing her tomb, reciting prayers and glorifications, and performing final rites and libations.",
+    "objectNumber": "31.9.7",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/557653",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_029.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_PA_030",
+    "name": "Book of the Dead of the Priest of Horus, Imhotep (Imuthes)",
+    "civilization": "Ancient Egyptian",
+    "category": "Papyrus",
+    "period": "Early Ptolemaic Period",
+    "dynasty": "_",
+    "date": "ca. 332–200 BCE",
+    "material": "Papyrus, ink",
+    "description": "This papyrus is a Book of Coming Forth by Day, commonly known as a Book of the Dead, inscribed for Imhotep, a priest of the god Horus. It contains 182 columns of spells, incantations, and prayers intended to help him safely transition to eternal life. The text is written in hieratic script and illustrated with vignettes and drawings.",
+    "objectNumber": "35.9.20a–w",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/551786",
+    "hall": "papyrus",
+    "images": [
+      {
+        "url": "/artifacts/EG_PA_030.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_001",
+    "name": "Stela of Rehuerdjersen",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12, mid",
+    "date": "ca. 1900–1850 B.C.",
+    "material": "Limestone",
+    "description": "Rehuerdjersen was treasurer under Amenemhat I and Senwosret I, the first two kings of Dynasty 12. This stela comes from a Rehuerdjersen's cenotaph at Abydos, and the style dates from the reign of Amenemhat II, some forty years after the treasurer's death. The owner is shown seated at the left, behind a table piled with stylized loaves of bread; at the right, holding a bird for offering, is his brother, Heqatifi, who commissioned the stela. The inscription consists largely of the names of other family members.",
+    "objectNumber": "12.182.1",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544348",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_001.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_002",
+    "name": "Stela of Hetepi",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom",
+    "dynasty": "early Dynasty 12",
+    "date": "ca. 1981–1917 B.C.",
+    "material": "Limestone, paint",
+    "description": "The rectangular stela belongs to a man named Hetepi, born of Sitishtek. His hair is short, and he is shown wearing a white kilt with a triangular front panel. Hetepi stands with a long walking stick in one hand and a shorter staff in the other. In front of him is a rack supporting a table and two necked globular jars. Various cuts of meat, as well as vegetables and bread loaves, are placed over the table top with raised edge.",
+    "objectNumber": "26.3.351",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/556609",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_002.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_003",
+    "name": "Stela",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1550–1300 BCE",
+    "material": "Limestone",
+    "description": "_",
+    "objectNumber": "08.205.2c",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/569270",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_003.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_004",
+    "name": "Stela",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Third Intermediate Period",
+    "dynasty": "Dynasty 22",
+    "date": "ca. 945–721 BCE",
+    "material": "Pottery",
+    "description": "This small stela was excavated in Tomb MMA 825 at Deir el-Bahri. It is a well-preserved example of an object type found in Thebes during the Third Intermediate Period.",
+    "objectNumber": "31.3.110",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/550813",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_004.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_005",
+    "name": "Stela of the Steward Mentuwoser",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1944 B.C.",
+    "material": "Limestone, paint",
+    "description": "This rectangular stone stela honors the official Mentuwoser. It depicts him at a funeral banquet with his family and offerings, while inscriptions describe his loyal service and his role as a steward and granary official.",
+    "objectNumber": "12.184",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544320",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_005.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_006",
+    "name": "Stela of Merneptah",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom–Second Intermediate Period",
+    "dynasty": "Dynasty 13–17",
+    "date": "ca. 1802–1550 B.C.",
+    "material": "Limestone, paint",
+    "description": "This round-topped stela is dedicated to a man named Merneptah. He is shown seated before an offering table, holding a water lily blossom symbolizing regeneration. Protective symbols, including wedjat eyes and a shen sign, appear above the figures, along with an offering formula invoking Osiris.",
+    "objectNumber": "04.2.533",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/556552",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_006.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_007",
+    "name": "Stela of Djehuty",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1550–1300 BCE",
+    "material": "Limestone, paint",
+    "description": "In this stela Ahmose, a priest of Montu, makes offerings to his father Djehutymes, his mother, and another male relative (above), and two female relatives (below). The inscription includes a list of other members of the family.",
+    "objectNumber": "25.184.2",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/554520",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_007.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_008",
+    "name": "Stela of Two Brothers",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1981–1802 B.C.",
+    "material": "Limestone, paint",
+    "description": "This round-topped stela depicts two brothers, a high official and Dedusobek, standing in adoration before the god Osiris. Between them is a table filled with food offerings, while inscriptions record their titles and roles. The stela was originally painted, although its colors have now faded.",
+    "objectNumber": "35.3.112",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/556622",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_008.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_009",
+    "name": "Stela of Itubaal and Masutu",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1550–1396 BCE",
+    "material": "Limestone",
+    "description": "Limestone stela inscribed with an offering prayer to Osiris on behalf of Itubaal (variant: Itusuty) and the woman Masutu dating to middle Dynasty 18.",
+    "objectNumber": "O.C.679",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/554792",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_009.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_010",
+    "name": "Stela of Khonsu",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 13",
+    "date": "ca. 1802–1650 B.C.",
+    "material": "Limestone, paint",
+    "description": "_",
+    "objectNumber": "21.2.69",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544360",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_010.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_011",
+    "name": "Stela of Reniseneb",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 13",
+    "date": "ca. 1765–1763 B.C.",
+    "material": "Limestone, paint",
+    "description": "_",
+    "objectNumber": "63.154",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545503",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_011.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_012",
+    "name": "Funerary Stela of the God's-Father, Nesikhonsu",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Late Period (Saite)",
+    "dynasty": "Dynasty 26",
+    "date": "664–525 BCE",
+    "material": "Limestone, paint, gold leaf",
+    "description": "This stela depicts the gods Re-Harakhty and Atum with Nesikhonsu. The inscriptions contain prayers asking the gods to grant peace and protection to Nesikhonsu. Gold leaf remains visible on the figure of Atum and the lotus blossom.",
+    "objectNumber": "25.3.210",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/548284",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_012.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_013",
+    "name": "Stela of Aafenmut",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Third Intermediate Period",
+    "dynasty": "Dynasty 22",
+    "date": "ca. 924–891 BCE",
+    "material": "Wood, gesso, paint",
+    "description": "This small wooden stela shows Aafenmut, a Scribe of the Treasury, offering incense to the seated sun god Re-Harakhty. An offering table between them is filled with bread, fruit, and flowers, while the stela is topped by the solar barque supported by the emblems of the east and west.",
+    "objectNumber": "28.3.35",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/548518",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_013.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_014",
+    "name": "Stela of Inamennayefnebu",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Third Intermediate Period",
+    "dynasty": "late Dynasty 22",
+    "date": "ca. 825–721 BCE",
+    "material": "Wood, paste, paint",
+    "description": "This wooden stela shows Inamennayefnebu, a son of Saiah and a low-ranking official in the service of Amun, worshiping Re-Harakhty-Atum. An offering stand stands between the two figures, while emblems of the east and west support the curved sky above them. The stela is painted in green, red, yellow, and black on a white gesso ground.",
+    "objectNumber": "22.3.32",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/557155",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_014.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_015",
+    "name": "Stela of Pekysis",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Roman Period",
+    "dynasty": "_",
+    "date": "ca. 1st century BCE–4th century CE",
+    "material": "Limestone",
+    "description": "Flanked by Anubis and Osiris are four figures identified by the Greek inscription: \"Pekysis, son of Aruotes, and his brother Pachoumis; Tbaikis the elder and Tbaikis the younger.\" Pekysis is probably the individual holding a torch, an attribute unusual in Egyptian-style funerary stelae, although it does have chthonic or underworld associations in Greco-Roman mythology. Anubis carries the key that symbolizes his role as guardian of the tomb and the one having access to the underworld.",
+    "objectNumber": "20.2.44",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545771",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_015.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_016",
+    "name": "Stela of Senu",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1386–1347 BCE",
+    "material": "Limestone",
+    "description": "This stela depicts a royal scribe named Senu adoring the deities Imseti and Hapi, two of the four sons of Horus who protected the internal organs that were removed during mummification. Below, Senu's son, a lector priest named Pawahy, recites the funerary prayer inscribed in front of him. Another stela belonging to Senu is displayed in gallery 119 (18.2.5).",
+    "objectNumber": "12.182.39",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544794",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_016.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_017",
+    "name": "Votive stela of Userhat",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "New Kingdom",
+    "dynasty": "late Dynasty 18",
+    "date": "ca. 1328–1300 BCE",
+    "material": "Limestone, paint",
+    "description": "In the text on this stela, Userhat testifies to his own good qualities and to his trust in his god, probably Amun. He is shown here with his wife, Nefertari. Userhat was a priest in the mortuary cults of both Amenhotep III and Tutankhamun, so the couple must have lived during later Dynasty 18. The complex layering of relief and the style of the figures demonstrate the influence of the art of Amarna at Thebes.",
+    "objectNumber": "05.4.2",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544776",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_017.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_018",
+    "name": "Donation Stela of Shebitqo",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Third Intermediate Period",
+    "dynasty": "Dynasty 25 (Kushite)",
+    "date": "ca. 708–705 BCE",
+    "material": "Limestone",
+    "description": "This donation stele shows the pharaoh Shebitqo offering two nw-jars to Horus and Hathor. Shebitqo acts on behalf of Patjenef, a local ruler of the eastern Delta and priest of Horus of Pharbaetos, who stands behind him wearing the horizontal feather of the Meshwesh.",
+    "objectNumber": "65.45",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544881",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_018.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_019",
+    "name": "Stela of Nebamun",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1479–1396 BCE",
+    "material": "Limestone, paint",
+    "description": "The stela depicts the overseer of the storehouse of Amun, Nebamun and his wife Huy. They praise the god Osiris who is seated at the left.",
+    "objectNumber": "90.6.131",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/554786",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_019.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_020",
+    "name": "Stela of the Overseer of the Treasurers Isi",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom–Early New Kingdom",
+    "dynasty": "Dynasty 12–18",
+    "date": "ca. 1981–1550 B.C.",
+    "material": "Limestone",
+    "description": "_",
+    "objectNumber": "68.14",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/547555",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_020.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_021",
+    "name": "Funerary stela of Thutirtis, born of Kerbet (?)",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Late Period–Ptolemaic Period",
+    "dynasty": "_",
+    "date": "350–300 BCE",
+    "material": "Limestone, paint",
+    "description": "This stela was found in one of the Ptolemaic brick vaulted tombs in the Lower Asasif at Thebes. Thutirtis whose mother is Kerbet is represented on the left before Atum and on the right before Re-Harakhty. The offering formula is addressed to Re-Harakhty, Atum, Osiris, Isis, Nephthys, and Anubis.",
+    "objectNumber": "13.180.27",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/551304",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_021.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_022",
+    "name": "Stela of Seankhptah",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom",
+    "dynasty": "Dynasty 12",
+    "date": "ca. 1887–1840 B.C.",
+    "material": "Granite",
+    "description": "This roughly shaped stela is dedicated to the palace controller Seankhptah, son of Ameny. Sporting a shoulder-length wig, he is shown seated on a block seat with one hand placed flat on his chest. The inscribed texts reveal that the stela was made by Seankhptah’s retainer and hall-keeper Senbebu, son of Sebekre, who is shown standing on the right. Senbebu probably left this monument at the temple of Hathor at Serabit el-Khadim when he accompanied his master Seankhptah on a royal expedition to Sinai.",
+    "objectNumber": "05.4.259",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/555870",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_022.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_023",
+    "name": "Stela of Ptahmose",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "New Kingdom",
+    "dynasty": "Late Dynasty 18-early Dynasty 19",
+    "date": "ca. 1320–1290 BCE",
+    "material": "Limestone",
+    "description": "This funerary stela, belonging to the royal Scribe and Overseer of the Royal Harem, Ptahmose, contains four separate offering prayers to Ptah-Soker-Osiris. Above the main text, Ptahmose himself appears, worshiping the god. The form, style, and text of the stela point to Memphis as its place of origin.",
+    "objectNumber": "67.3",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/549236",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_023.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_024",
+    "name": "Stela of Aamtju",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18, early",
+    "date": "ca. 1550–1504 BCE",
+    "material": "Limestone, paint",
+    "description": "_",
+    "objectNumber": "19.3.32",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/545595",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_024.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_025",
+    "name": "Stela of Horemkhauef",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom",
+    "dynasty": "early Dynasty 13",
+    "date": "ca. 1802–1640 BCE",
+    "material": "Limestone, paint",
+    "description": "This stela was erected in the tomb of Horemkhauef, an official responsible for measuring fields for taxation and a priest of Horus at Hierakonpolis. It describes his mission to the capital to bring back a cult statue of Horus and Isis made in the royal workshops. The stela was made in Hierakonpolis and has a relatively unpolished style.",
+    "objectNumber": "35.7.55",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544364",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_025.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_026",
+    "name": "Stela of Dedu",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Middle Kingdom",
+    "dynasty": "end of Dynasty 11 – beginning of Dynasty 12",
+    "date": "ca. 2000–1952 B.C.",
+    "material": "Limestone (indurated), paint",
+    "description": "This rectangular stela depicts Dedu and his wife Sitsobek standing together before food offerings. Dedu holds a walking stick and a short stave, while Sitsobek holds a mirror with a papyrus-shaped handle. The stela is decorated with painted relief and shows a style characteristic of the transition between Dynasty 11 and Dynasty 12.",
+    "objectNumber": "16.10.333",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544346",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_026.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_027",
+    "name": "Stela",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "New Kingdom",
+    "dynasty": "Dynasty 18",
+    "date": "ca. 1550–1525 BCE",
+    "material": "Limestone",
+    "description": "Fragment of a small limestone stela, whose lower register preserves the names of three persons that are compounded with that of King Ahmose, in which the crescent moon is written in a position that allows this piece to be dated to before year 22 of Ahmose.",
+    "objectNumber": "90.6.130",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/554785",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_027.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_028",
+    "name": "Magical Stela with Horus the Child",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Late Period",
+    "dynasty": "Dynasty 30",
+    "date": "360–343 BCE",
+    "material": "Metagraywacke",
+    "description": "This magical stela was commissioned by the priest Esatum to protect against venomous bites and wounds. It depicts the child Horus holding snakes and scorpions, with crocodiles beneath his feet, while inscriptions contain thirteen spells for healing and protection. The stela also recounts how the god Thoth cured Horus through magic and includes imagery of the sun god’s journey through the netherworld.",
+    "objectNumber": "50.85",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/546037",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_028.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_029",
+    "name": "Stela of a Woman Named Niseret",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Early Dynastic Period",
+    "dynasty": "Dynasty 1",
+    "date": "ca. 3050 B.C.",
+    "material": "Limestone",
+    "description": "This early Egyptian stela bears the name of a woman whose stela was found in the royal cemetery at Abydos. Three hieroglyphs and a larger figure of a squatting woman are carved on its weatherworn surface. Her name is difficult to translate because the hieroglyphs belong to an early stage of the Egyptian writing system, and her figure also serves as a determinative identifying her as a woman.",
+    "objectNumber": "01.4.93",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/547441",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_029.jpg",
+        "view": "Front"
+      }
+    ]
+  },
+  {
+    "id": "EG_SL_030",
+    "name": "Tomb Stela of Hetepsi",
+    "civilization": "Ancient Egyptian",
+    "category": "Stelae",
+    "period": "Old Kingdom",
+    "dynasty": "Dynasty 6–8",
+    "date": "ca. 2323–2100 BCE",
+    "material": "Limestone",
+    "description": "Hetepsi's stela was found in a pit for a burial in the general vicinity of the mastaba of Neferseshempepy, good name Senni, at Dendera, and her stela appears to be by the same hand as the decorations of that mastaba. Hetepsi bears the titles King's Sole Ornament and Priestess of Hathor Mistress of Dendera, and in her latter capacity she carries a sistrum in her hand.",
+    "objectNumber": "98.4.6",
+    "source": "The Met",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/552234",
+    "hall": "stelae",
+    "images": [
+      {
+        "url": "/artifacts/EG_SL_030.jpg",
+        "view": "Front"
+      }
+    ]
+  }
+]

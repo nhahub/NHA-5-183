@@ -1,0 +1,16 @@
+{
+  "files": {
+    "Recommendations/model/recommendation_encoder/best.keras": "0ec10d4e6827f9da8ff8209549e9317923b24d78c15f73928799363f01f52b75",
+    "Recommendations/model/recommendation_encoder/metrics.json": "f0313f2e7568948377c2fecac0f8ca36a3fc40237eee49ee849dbdffd276ce2b",
+    "Recommendations/model/recommendation_encoder/history.json": "ac38bfb1f27a37e524d49180d92844b2042a53f189349a5efeeab93dcff7d9b0",
+    "Recommendations/recommendations.py": "57ab8806db90ed6f8970c882cd75da432e43951a878f2e1730aee036b0ec87a8",
+    "Recommendations/model/recommendation_encoder/manifest.json": "622c96bb67084dfd66b9ee628dbf18adfc855cb483b022a48d41a946ecf6f106",
+    "Recommendations/model/recommendation_encoder/verification.json": "44ca5948484a8e86267d9a26b3fb1d01966a4bdb4bbf3c3feb8c298c8804c151"
+  },
+  "current_data": {
+    "RAG/Dataset.csv": "0ccfb644867afdf6b33747e5305492b6fe63b4721e1769632671993a43343f46",
+    "CV/dataset/id_mapping.json": "fa5aebc61c23dae2dda30415ec12ad2ae56bd57046381693561c2f38ab670f3e"
+  },
+  "scope": "Catalog reconstruction, not visitor preference accuracy. Experimental encoder remains opt-in.",
+  "training_data_note": "Current data fingerprint recorded for traceability; consult saved training manifests for original split provenance."
+}

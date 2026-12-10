@@ -1,0 +1,14 @@
+{
+  "files": {
+    "CV/model/metric_arc/best.pt": "9e2f7a54ad13a37fc12171710465627bb01f81e01d8dbcfaa0df747d10447610",
+    "CV/model/metric_arc/test_metrics.json": "3f4c05d8296a102029dbb49c4c996614d3859e181a5d89e875b530265c037767",
+    "CV/model/metric_arc/history.json": "402788d31feb8e2d8a0e54bb795f5d8c40488c6f3b7cddab259acd3f48b1994f",
+    "CV/cv.py": "e483d3412f9c6d11fd71b4bf4f717d9a4272ca86ea7f1983f35a4d19474b6035"
+  },
+  "current_data": {
+    "RAG/Dataset.csv": "0ccfb644867afdf6b33747e5305492b6fe63b4721e1769632671993a43343f46",
+    "CV/dataset/id_mapping.json": "fa5aebc61c23dae2dda30415ec12ad2ae56bd57046381693561c2f38ab670f3e"
+  },
+  "scope": "Catalog missing-view holdout: 59/100 top-1 and 73/100 top-5 against a 44/100 frozen-backbone baseline. Trained metric head on DINOv2 features. Test split not used for selection.",
+  "training_data_note": "Current data fingerprint recorded for traceability; consult saved training manifests for original split provenance."
+}

@@ -1,0 +1,11 @@
+{
+  "test_examples": 26,
+  "correct": 23,
+  "accuracy": 0.8846153846153846,
+  "best_epoch": 33,
+  "epochs": 45,
+  "direct_routes": 14,
+  "wrong_direct_routes": 0,
+  "scope": "Small assistant-authored Arabic examples; not real user logs or an independent benchmark.",
+  "model_sha256": "8d5330c056ae0f030510ad87e5fee1dc3d6ce47074e70fe1e39ea01e3d1ab03c"
+}

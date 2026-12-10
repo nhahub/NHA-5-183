@@ -1,0 +1,14 @@
+{
+  "test_items": 1601,
+  "reconstruction_cosine": 0.6371057629585266,
+  "mean_vector_cosine": 0.27754518389701843,
+  "masked_input_cosine": 0.8913560509681702,
+  "masked_reconstruction_cosine": 0.6155167818069458,
+  "top5_content_neighbor_overlap": 0.3178013741411617,
+  "evaluation_scope": "Held-out catalog reconstruction and content neighbor preservation, not user preference accuracy.",
+  "promotion": "Opt-in only until real recommendation judgments or visitor interactions are evaluated.",
+  "epochs": 40,
+  "best_epoch": 40,
+  "seconds": 142.2,
+  "model_sha256": "0ec10d4e6827f9da8ff8209549e9317923b24d78c15f73928799363f01f52b75"
+}

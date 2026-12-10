@@ -1,0 +1,15 @@
+{
+  "files": {
+    "CV/model/category_fusion/fusion_best.pt": "8c5da59cc10b83dca286af9a047e86442502db6adfce4b9511ba91c5f175eff4",
+    "CV/model/category_fusion/test_metrics.json": "98f909b7dd1d23356d1f953d5598e4bb1f7199e2f929da97e14ead9e6a117ed0",
+    "CV/model/category_fusion/history.json": "0a7026824548f1772cc8261907d618c6b06612b375be3e7bcbf6426ec495cbd4",
+    "CV/cv.py": "e483d3412f9c6d11fd71b4bf4f717d9a4272ca86ea7f1983f35a4d19474b6035",
+    "CV/model/category_fusion/artifact_resnet_best.pt": "5a5f317ecf24e322fbcdb278ce3e694b3d990eb1a2cdc206b2fafa26b3909c26"
+  },
+  "current_data": {
+    "RAG/Dataset.csv": "0ccfb644867afdf6b33747e5305492b6fe63b4721e1769632671993a43343f46",
+    "CV/dataset/id_mapping.json": "fa5aebc61c23dae2dda30415ec12ad2ae56bd57046381693561c2f38ab670f3e"
+  },
+  "scope": "Four-category classification (ArtifactResNet + CategoryFusionNet) on saved test images; not artifact identity accuracy or unknown rejection. Weaker on a 52-image external check (71.2% accuracy).",
+  "training_data_note": "Current data fingerprint recorded for traceability; consult saved training manifests for original split provenance."
+}

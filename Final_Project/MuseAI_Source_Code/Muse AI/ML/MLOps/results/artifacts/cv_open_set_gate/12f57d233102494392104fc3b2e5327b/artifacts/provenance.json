@@ -1,0 +1,14 @@
+{
+  "files": {
+    "CV/model/gate_arc/best.pt": "61eeb06729279c6236104021436f7185129970e042543c152969bdb6ec90336e",
+    "CV/model/gate_arc/test_metrics.json": "2e62fd3a1c34bf2bbf8cb93326536df88187993ae4d33f54bc8e007401d1eb2c",
+    "CV/model/gate_arc/history.json": "7681686c096dd0422a80ff66a2fbafbc680ef31d5fd81c9dca55fc3f880a5bd0",
+    "CV/cv.py": "fc02dd71ea5558f36fce8fd579e4eb5d2a0a66f5757499d666ce40f2acf5b3a2"
+  },
+  "current_data": {
+    "RAG/Dataset.csv": "0ccfb644867afdf6b33747e5305492b6fe63b4721e1769632671993a43343f46",
+    "CV/dataset/id_mapping.json": "fa5aebc61c23dae2dda30415ec12ad2ae56bd57046381693561c2f38ab670f3e"
+  },
+  "scope": "52 known and 52 simulated-unknown test photos, precision-guarded threshold 0.63. Test split not used for selection. Simulated unknowns are not real out-of-collection photos; not overall CV accuracy.",
+  "training_data_note": "Current data fingerprint recorded for traceability; consult saved training manifests for original split provenance."
+}

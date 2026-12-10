@@ -1,0 +1,18 @@
+{
+  "files": {
+    "RAG/model/retrieval_ranker/best.keras": "4974e2d76ac44a93f741addea686d15ecbb60e369645d59fdd0dd7067294c351",
+    "RAG/model/retrieval_ranker/test_metrics.json": "f09bad54f4758caf5ad7eeee3c4018e5993155b07284704773da5902ac075a16",
+    "RAG/model/retrieval_ranker/history.json": "d471d6b3b0becf820db53965e6abd5047bbe64ce3c529d4030147919d9742ebf",
+    "RAG/rag.py": "4dd94ad14165ba6c0c3ccd2a7e637b4194cf03dc875edc255075f05beff3b2dd",
+    "RAG/model/retrieval_ranker/settings.json": "5f4f96597de3ca56c1a1db7c7974c28ef583eaea041618573869ed148e295406",
+    "RAG/model/retrieval_ranker/selection.json": "1b3a5278db8b948c40c026611e21e7024395cc6884057892a4a9155936809aee",
+    "RAG/model/retrieval_ranker/release.json": "29aea3da9cc6ad7d20e1f7346677236336000cc1b70373da653e3b4e8d0c31da",
+    "RAG/model/retrieval_ranker/verification.json": "1a14884513d1882eb2f424a8ea6a6afbde290dbb9f76ad782736280c12188bcb"
+  },
+  "current_data": {
+    "RAG/Dataset.csv": "0ccfb644867afdf6b33747e5305492b6fe63b4721e1769632671993a43343f46",
+    "CV/dataset/id_mapping.json": "fa5aebc61c23dae2dda30415ec12ad2ae56bd57046381693561c2f38ab670f3e"
+  },
+  "scope": "Post-review regression on the same authored questions; not a new unseen test or general answer correctness.",
+  "training_data_note": "Current data fingerprint recorded for traceability; consult saved training manifests for original split provenance."
+}

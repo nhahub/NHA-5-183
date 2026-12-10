@@ -1,0 +1,20 @@
+{
+  "references": [
+    {
+      "artifact_id": "MET_12.181.298c",
+      "image_id": "7241e252ce5ef1d9",
+      "image": "../images/expanded/7241e252ce5ef1d9.jpg",
+      "sha256": "e7d094615db827ce18a0387bee5a88b4e9f961ed759605f142efbc6f7c9b0045",
+      "url": "https://images.metmuseum.org/CRDImages/eg/original/Images-Restricted.jpg",
+      "source_url": "https://www.metmuseum.org/art/collection/search/840672",
+      "license": "",
+      "creator": "Metropolitan Museum of Art",
+      "capture_group": "csv-source:MET_12.181.298c",
+      "split": "reference",
+      "review_status": "source_url_linked",
+      "identity_evidence": "Image URL came from the catalog row. It has not received separate manual visual review."
+    }
+  ],
+  "reason": "Visually confirmed Images Restricted placeholder, not an artifact photograph.",
+  "files_deleted": false
+}
