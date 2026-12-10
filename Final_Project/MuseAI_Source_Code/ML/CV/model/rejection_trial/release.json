@@ -1,7 +1,0 @@
-{
-  "default_changed": false,
-  "mode": "experimental_only",
-  "selected": "linear",
-  "reason": "Held-out stress-test accepted precision is 70% and known correct acceptance is 21/98. The requested >80% identity target is not met. Old-pilot improvements do not override the wider evaluation.",
-  "model_version_suffix": "-trial-e2ad9712a282"
-}

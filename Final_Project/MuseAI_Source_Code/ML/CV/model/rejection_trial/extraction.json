@@ -1,9 +1,0 @@
-{
-  "protocol_sha256": "c0222bb155e58c96f63b8b703509da8d3fa7e213cf5231fef1f5cf964a26b157",
-  "development_sha256": "429fbf0c821e0b7adeb02554ee42abdddca28ba63dcb9f0bb1844f516e1b8ee6",
-  "test_sha256": "eb6be05c7a52aa0895df50db2c4b7b4fd725000fee4fbdfcd482fdde1b0d9961",
-  "seconds": 403.282,
-  "source_index_unchanged": true,
-  "near_duplicate_cosine": 0.985,
-  "test_metrics_not_computed": true
-}
